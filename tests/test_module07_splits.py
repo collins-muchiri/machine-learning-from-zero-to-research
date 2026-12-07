@@ -37,7 +37,7 @@ def test_group_kfold_diagnostics_have_no_group_overlap():
 
 
 def test_group_separation_assertion_detects_overlap():
-    groups = np.array(["a", "a", "b", "c"])
+    groups = np.array(["a", "b", "c", "d"])
     assert assert_group_separation([0, 2], [1, 3], groups) is True
     with pytest.raises(AssertionError):
         assert_group_separation([0, 1], [1, 2], groups)
