@@ -1,5 +1,7 @@
 # Module 03 lessons: Calculus and Optimisation Foundations
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 This guide contains the ten core lessons. Work through the mathematical example before using code. In each lesson, write down the meaning of every symbol and check dimensions when vectors or matrices appear.
 
 ---

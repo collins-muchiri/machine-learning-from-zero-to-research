@@ -37,6 +37,69 @@ Use this structure for every lesson. A short lesson may combine sections, but it
 8. **Application and reflection:** connect the concept to a case study, operational decision or research question.
 9. **Further study:** references and the next lesson or lab.
 
+
+
+## Beginner-first explanation standard
+
+A lesson is not beginner-friendly merely because it contains a definition and an equation. A first-time learner should be able to explain what is happening and why without guessing what an unexplained symbol or step means.
+
+For every new concept, teach the following sequence. Short lessons may combine headings, but they must cover the questions.
+
+1. **What is it?** Give a plain-language definition before specialist vocabulary.
+2. **Why do we need it?** Identify the question, problem or limitation that led to the concept.
+3. **Where does it come from?** State whether the expression is a definition, an algebraic derivation, a modelling assumption, an empirical estimate or an algorithm rule. Do not present an assumption as a mathematical fact.
+4. **How does it work?** Explain the operations or reasoning in the order they happen. Do not skip an algebraic step that a beginner would need to reproduce.
+5. **How do I recognise it?** Give visible clues in an equation, data table, graph, output or code. Explain at least one common look-alike or misconception where useful.
+6. **When is it useful, and when is it not?** State the conditions, assumptions and main limitations.
+7. **Can I follow a complete example?** Substitute actual values, show intermediate calculations or code output, and explain the result in ordinary words with units where relevant.
+8. **Can I try it myself?** Include a guided task and knowledge check. Provide a worked answer on the same page, in a collapsible answer, or through a clearly labelled solution link.
+
+### Formula and notation requirements
+
+Every formula introduced to learners must:
+
+- Be introduced in words before it is shown.
+- Define every symbol, subscript, superscript, parameter and unit close to the formula.
+- Explain the meaning of the left-hand side and right-hand side.
+- Explain the source of the formula. If it is derived, show the intermediate steps. If it is a definition or modelling assumption, say so explicitly.
+- Be followed by a small numerical example with all substitutions visible.
+- Be interpreted in the context of the problem. Explain what the result means, not only what number was calculated.
+- Include domain, shape, sign or other restrictions that affect whether the expression is valid.
+
+A statement such as "using matrix differentiation" or "by Bayes' theorem" is not a derivation for a beginner. Briefly show the important intermediate step, then link to the deeper derivation if it is outside the lesson's scope.
+
+### Code and algorithm requirements
+
+For a new code pattern or algorithm:
+
+- Explain what each input represents and what output should be produced.
+- Walk through one small input by hand before or alongside the code.
+- Explain unfamiliar syntax, function arguments, array shapes and important intermediate values.
+- Show the expected output or describe it precisely.
+- Explain why the code implements the mathematical or conceptual rule.
+- Include a common error or edge case so the learner can recognise when the method is being misused.
+
+### Vocabulary and visual requirements
+
+- Define specialist vocabulary when first introduced. Avoid using a new technical word to explain another new technical word without an explanation.
+- Expand acronyms at first use.
+- Use one consistent example through a lesson where possible, then show how the idea transfers to another setting.
+- Use a diagram when the learner needs to see a sequence, dependency or structure. Use a chart when the learner needs to see values, distributions, change or comparisons.
+- A caption must tell the learner what to notice. A visual must never replace the written explanation or the reasoning steps.
+
+### Beginner acceptance test
+
+A learner who has completed the stated prerequisites should be able to answer these questions after reading a lesson:
+
+- Can I describe the concept without repeating the formal definition?
+- Can I explain why it is useful?
+- Can I identify where the formula or method comes from?
+- Can I define every symbol and reproduce the worked calculation?
+- Can I recognise a suitable example and a common misuse?
+- Can I explain what the result means in this context?
+
+If any answer is no, the lesson needs more teaching before it is considered complete.
+
 ## Practical laboratory standard
 
 Each lab must state its learning outcomes, prerequisites, estimated time, environment setup, input data, task sequence, expected outputs and interpretation questions. Notebooks should run from a clean kernel in documented order. Avoid dependence on private files, unlicensed datasets, hidden network calls or undocumented local paths.
@@ -60,35 +123,40 @@ Assess both understanding and application. Include a rubric with observable crit
 
 ## Reusable lesson page template
 
+Use this template as a guide. Combine sections only when the learner can still find each part of the explanation.
+
 ```markdown
 # Lesson N: [Concept]
 
 ## Learning objectives
-By the end of this lesson, you can...
+State what the learner can do by the end.
 
-## Why this matters
-Describe the decision or practical problem.
+## Start with the idea
+Explain it in ordinary language and state why it matters.
 
-## Concept and intuition
-Explain the idea, define terminology and state assumptions.
+## Terms and notation
+Define specialist words, symbols, inputs, outputs and units.
 
-## Formal treatment
-Derive the relevant equation or algorithm and define each symbol.
+## Where the idea or formula comes from
+Explain whether it is a definition, derivation, assumption, estimate or algorithm rule.
+
+## How it works
+Walk through the logic or steps in order.
 
 ## Worked example
-Show the steps, intermediate calculations and interpretation.
+Use actual values, show every important step and interpret the result.
+
+## How to recognise and use it
+Give cues, a suitable use case, assumptions and one common mistake.
 
 ## Guided practice
-Give the learner a task, starter code or structured prompts.
+Give the learner a task or starter code.
 
-## Knowledge check
-Ask questions that test understanding. Link to the answer key.
+## Check your understanding
+Ask questions and provide answers or link to a clearly labelled solution.
 
-## Application and reflection
-Connect the lesson to the case study or capstone.
-
-## Further study
-Link the next lesson, notebook and references.
+## Apply and continue
+Connect to the case study, notebook, assessment and next lesson.
 ```
 
 ## Status vocabulary

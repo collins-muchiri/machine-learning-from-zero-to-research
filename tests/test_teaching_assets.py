@@ -118,3 +118,78 @@ def test_modules_05_and_06_have_a_worked_example_in_every_lesson():
 
     module06 = (DOCS / "module-06" / "lessons.md").read_text(encoding="utf-8")
     assert module06.count('??? question "Check your understanding"') == 11
+
+
+def _lesson_sections(module_number):
+    lesson_path = DOCS / f"module-{module_number:02d}" / "lessons.md"
+    text = lesson_path.read_text(encoding="utf-8")
+    headings = list(
+        re.finditer(
+            r"^#{2,4}\s+Lesson\s+\d+[^\n]*",
+            text,
+            re.MULTILINE,
+        )
+    )
+    return [
+        text[
+            match.start():
+            headings[index + 1].start() if index + 1 < len(headings) else len(text)
+        ]
+        for index, match in enumerate(headings)
+    ]
+
+
+def test_every_published_lesson_teaches_demonstrates_and_checks_the_concept():
+    total_lessons = 0
+    for number in range(9):
+        sections = _lesson_sections(number)
+        assert sections, f"Module {number:02d} has no lesson sections"
+        total_lessons += len(sections)
+        for index, section in enumerate(sections, start=1):
+            assert re.search(r"\bworked example\b", section, re.IGNORECASE), (
+                f"Module {number:02d}, lesson {index} needs a worked example"
+            )
+            assert re.search(
+                r"\bactivity\b|\bpractical task\b|\bpractical activity\b|\bguided practice\b",
+                section,
+                re.IGNORECASE,
+            ), f"Module {number:02d}, lesson {index} needs a learner activity"
+            assert re.search(
+                r"\bcheck your understanding\b|\bknowledge check\b|\*\*check:\*\*",
+                section,
+                re.IGNORECASE,
+            ), f"Module {number:02d}, lesson {index} needs a knowledge check"
+    assert total_lessons == 99
+
+
+def test_beginner_learning_guide_is_linked_from_all_published_modules():
+    guide = DOCS / "beginner-learning-guide.md"
+    assert guide.is_file()
+    mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    study_guide = (DOCS / "study-guide.md").read_text(encoding="utf-8")
+    assert "beginner-learning-guide.md" in mkdocs
+    assert "beginner-learning-guide.md" in study_guide
+
+    for number in range(9):
+        module = DOCS / f"module-{number:02d}"
+        assert "beginner-learning-guide.md" in (module / "index.md").read_text(encoding="utf-8")
+        assert "beginner-learning-guide.md" in (module / "lessons.md").read_text(encoding="utf-8")
+
+
+def test_module03_function_families_explains_origin_and_recognition():
+    lesson = (DOCS / "module-03" / "lessons.md").read_text(encoding="utf-8")
+    section_start = lesson.index("### 1.2 Function families")
+    section_end = lesson.index("### 1.3 Limits", section_start)
+    section = lesson[section_start:section_end]
+
+    for phrase in [
+        "Where do these families exist?",
+        "Where does this formula come from?",
+        "How can you identify",
+        "Try identifying the function form",
+        "Compare the families at a glance",
+    ]:
+        assert phrase in section, f"Function-family lesson is missing: {phrase}"
+
+    assert "module-03-function-families.svg" in section
+    assert (DOCS / "assets" / "learning" / "module-03-function-families.svg").is_file()

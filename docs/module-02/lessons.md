@@ -1,5 +1,7 @@
 # Module 02 lessons: Linear Algebra for Machine Learning
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 Linear algebra provides a compact way to represent data and computations. Each lesson links mathematical notation, geometric meaning and NumPy implementation.
 
 ---

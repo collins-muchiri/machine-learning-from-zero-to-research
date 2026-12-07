@@ -1,5 +1,7 @@
 # Module 03: Calculus and Optimisation Foundations
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 > **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
 
 

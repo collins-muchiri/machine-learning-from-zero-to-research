@@ -1,5 +1,7 @@
 # Module 04 lessons: Probability and Statistics
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 This guide develops probability and statistical reasoning for machine learning. Work through the ideas in order, complete the calculations by hand before using code, and interpret every result in the context of the question being asked.
 
 **Study sequence:** Lessons 1–6 build probability models and random-variable reasoning. Lessons 7–9 explain sampling and frequentist inference. Lesson 10 introduces likelihood and Bayesian updating. Lessons 11–12 address interpretation, bias and the reliability of statistical conclusions.

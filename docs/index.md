@@ -9,6 +9,7 @@
 <div class="course-hero__actions">
 <a class="md-button md-button--primary" href="roadmap.md">Explore the learning roadmap</a>
 <a class="md-button" href="visual-learning-gallery.md">Browse visual learning aids</a>
+<a class="md-button" href="beginner-learning-guide.md">Read the beginner guide</a>
 </div>
 
 <div class="course-stats">

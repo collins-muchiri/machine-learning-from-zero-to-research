@@ -1,5 +1,7 @@
 # Module 01 lessons: Python Programming for Machine Learning
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 The lessons move from the Python runtime to data structures, scientific libraries and tested data workflows. Run the companion notebooks as you progress.
 
 ---

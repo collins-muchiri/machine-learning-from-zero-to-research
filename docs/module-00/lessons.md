@@ -1,5 +1,7 @@
 # Module 00 lessons: Introduction to Machine Learning
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 These eight lessons are designed to be read in sequence. Each includes the central idea, worked reasoning, an activity and a check for understanding.
 
 ---

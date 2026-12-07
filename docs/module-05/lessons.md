@@ -1,5 +1,7 @@
 # Module 05 lessons
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 Each lesson includes a concept, an applied task and evidence of learning. Learners should retain the raw data, record important transformations and explain why a chosen method is appropriate.
 
 
