@@ -69,12 +69,12 @@ flowchart TD
 - [Case study: forecasting essential supply demand](case-study.md)
 - [Quiz, answer key and marking rubric](assessment.md)
 - [Portfolio assignment](portfolio.md)
-- [Notebook 00: problem framing and regression baseline](../../notebooks/00_framing_and_regression_baseline.ipynb)
-- [Notebook 01: data splits and leakage](../../notebooks/01_data_splits_and_leakage.ipynb)
+- [Notebook 00: problem framing and regression baseline](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/00_framing_and_regression_baseline.ipynb)
+- [Notebook 01: data splits and leakage](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/01_data_splits_and_leakage.ipynb)
 
-## Getting started with the practicals
+## Run the practicals locally
 
-Use Python 3.10 or later. Install the lab environment from the repository root:
+Use Python 3.10 or later. From the repository root:
 
 ~~~bash
 python -m venv .venv

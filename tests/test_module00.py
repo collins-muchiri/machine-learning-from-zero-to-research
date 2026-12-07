@@ -35,13 +35,9 @@ def test_classification_metrics_zero_division_returns_zero():
     result = classification_metrics([0, 0, 0], [0, 0, 0], positive_label=1)
     assert result["precision"] == 0
     assert result["recall"] == 0
+    assert result["accuracy"] == 1
 
 
 def test_classification_metrics_rejects_multiclass_data():
     with pytest.raises(ValueError, match="binary labels"):
         classification_metrics([0, 1, 2], [0, 1, 2], positive_label=1)
-
-
-def test_classification_metrics_requires_positive_label():
-    with pytest.raises(ValueError, match="positive_label"):
-        classification_metrics([0, 0], [0, 0], positive_label=1)

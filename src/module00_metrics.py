@@ -25,13 +25,15 @@ def classification_metrics(
     predicted: Sequence[Hashable],
     positive_label: Hashable,
 ) -> dict[str, float | int]:
-    """Return accuracy, precision, recall and binary confusion counts."""
+    """Return accuracy, precision, recall and binary confusion counts.
+
+    If the positive class is absent from both arrays, precision and recall are
+    returned as zero rather than raising an exception.
+    """
     _check_equal_nonempty(actual, predicted)
     labels = set(actual) | set(predicted)
     if len(labels) > 2:
         raise ValueError("classification_metrics supports binary labels only")
-    if positive_label not in labels:
-        raise ValueError("positive_label must occur in actual or predicted")
 
     tp = sum(y == positive_label and p == positive_label for y, p in zip(actual, predicted))
     fp = sum(y != positive_label and p == positive_label for y, p in zip(actual, predicted))
