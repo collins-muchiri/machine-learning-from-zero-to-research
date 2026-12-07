@@ -451,6 +451,8 @@ Complete the integrated capstone. Write a concise model report for each target, 
 - I can create a reproducible scikit-learn pipeline.
 - I can explain the limits of observational prediction and document intended use.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
