@@ -13,14 +13,14 @@
 </div>
 
 <div class="course-stats">
-<div><strong>9</strong><span>published modules</span></div>
-<div><strong>99</strong><span>sequenced lessons</span></div>
-<div><strong>26</strong><span>executable notebooks</span></div>
+<div><strong>10</strong><span>published modules</span></div>
+<div><strong>111</strong><span>sequenced lessons</span></div>
+<div><strong>29</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
 
-**Course status:** Modules 00–08 have published teaching packages. Modules 09–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–09 have published teaching packages. Modules 10–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -47,7 +47,7 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     ---
 
-    Review labelled teaching charts and concept maps for Modules 00–08 in one place.
+    Review labelled teaching charts and concept maps for Modules 00–09 in one place.
 
 -   :material-flask-outline: **Build a portfolio**
 
