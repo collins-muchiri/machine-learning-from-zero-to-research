@@ -23,7 +23,7 @@ The next development phase must convert those 22 outlines into complete teaching
 | 05 | 12 | Lesson guide, worked examples, exercise solutions, case study, assessment, data-investigation capstone, three notebooks, synthetic/raw datasets and tested pipeline code | Good end-to-end data workflow, provenance and reproducibility coverage |
 | 06 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, capstone, three notebooks, synthetic datasets and tested model utilities | Strong supervised-learning package with regression and classification work |
 
-The first seven modules contain 75 sequenced lessons and 19 notebooks. The course also has reusable Python packages and unit tests for the principal practical modules.
+The first seven modules contain 75 sequenced lessons and 20 notebooks. The course also has reusable Python packages and unit tests for the principal practical modules.
 
 ## What works well
 
@@ -32,7 +32,7 @@ The first seven modules contain 75 sequenced lessons and 19 notebooks. The cours
 - Worked examples and answer keys support independent study.
 - Practical notebooks connect mathematical and conceptual material to executable work.
 - Case studies and portfolio projects use applied contexts rather than relying only on textbook exercises.
-- The GitHub Actions workflow runs the unit tests and executes all 19 notebooks.
+- The GitHub Actions workflow runs the unit tests and executes all 20 notebooks.
 - The Pages workflow uses `mkdocs build --strict`, then deploys the generated site.
 
 ## Gaps and risks

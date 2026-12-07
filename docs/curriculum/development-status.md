@@ -46,7 +46,7 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 The Module 06 release was checked on 7 December 2026:
 
-- The test workflow completed successfully, including unit tests and execution of all 19 notebooks for Modules 00–06.
+- The test workflow completed successfully, including unit tests and execution of all 20 notebooks for Modules 00–06.
 - The GitHub Pages workflow completed successfully, including the strict MkDocs build and deployment.
 - The current published release is commit `0be2989e6ba3431cbd743802fe4895571a339bed`.
 
