@@ -1,5 +1,8 @@
 # Module 01: Python Programming for Machine Learning
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Programming and mathematical foundations  
 **Suggested duration:** 4–5 weeks | **Study effort:** 35–45 hours  
 **Level:** Beginner to early intermediate  
@@ -119,3 +122,8 @@ On macOS or Linux, create the environment with \`python3 -m venv .venv\` and act
 A learner completes Module 01 when their project can load a dataset, validate expected columns and types, quantify missing values and duplicates, check configured ranges and categories, produce useful visual summaries, export a report, and pass automated tests. The submission must document assumptions and must never silently replace unknown values with zero or delete records without an explicit rationale.
 
 **Responsible practice:** all course data are synthetic. Do not commit personal, health, financial or confidential organisational records to a public repository.
+
+
+## Next step
+
+Continue to [Module 02: Linear Algebra for Machine Learning](../module-02/index.md). Review the completion standard above before progressing.

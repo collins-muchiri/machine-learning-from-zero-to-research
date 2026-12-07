@@ -1,5 +1,8 @@
 # Module 00: Introduction to Machine Learning
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Orientation | **Duration:** 2 weeks | **Level:** Beginner with optional mathematical extensions
 
 ## Purpose
@@ -94,3 +97,8 @@ Open the notebooks from JupyterLab. The examples use generated synthetic data; n
 You are ready for Module 01 when you can describe the decision before naming an algorithm; identify the unit of analysis, target and prediction time; select a metric that reflects the consequences of error; protect the test set; compare with a baseline; and explain who could be harmed by an incorrect or poorly governed prediction.
 
 **Instructor note:** Use local examples, but do not ask learners to disclose personal or confidential information. Reward sound problem definitions and explicit limitations, not model complexity.
+
+
+## Next step
+
+Continue to [Module 01: Python Programming for Machine Learning](../module-01/index.md). Review the completion standard above before progressing.

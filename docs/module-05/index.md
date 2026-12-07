@@ -1,5 +1,8 @@
 # Module 05: Data Science and Scientific Computing
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Programming and mathematical foundations  
 **Duration:** 4 weeks | **Estimated effort:** 36–44 hours  
 **Level:** Beginner to intermediate, with advanced extensions  
@@ -114,3 +117,8 @@ Suggested pass threshold: 70/100, with the capstone acceptance criteria satisfie
 Learners acquire and audit synthetic service records, clean and join the data, calculate defensible summaries, produce visualisations, test a reusable pipeline and communicate findings in a concise evidence brief.
 
 See the [project brief](project.md), [case study](case-study.md), [assessment rubric](assessment.md) and [all lessons](lessons.md).
+
+
+## Next step
+
+Continue to [Module 06: Supervised Learning](../module-06/index.md). Review the completion standard above before progressing.

@@ -1,5 +1,8 @@
 # Module 04: Probability and Statistics
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Mathematical foundations  
 **Suggested duration:** 3–4 weeks | **Study effort:** 30–40 hours  
 **Level:** Beginner to advanced  
@@ -129,3 +132,8 @@ PYTHONPATH=src python -m pytest tests/test_module04_*.py -q
 ~~~
 
 Run the notebooks with JupyterLab. The course CI workflow executes notebooks 00–12 and runs the full test suite.
+
+
+## Next step
+
+Continue to [Module 05: Data Science and Scientific Computing](../module-05/index.md). Review the completion standard above before progressing.

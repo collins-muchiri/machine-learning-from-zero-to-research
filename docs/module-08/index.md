@@ -1,5 +1,8 @@
 # Module 08: Unsupervised Learning
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 ## Purpose
 
 Unsupervised learning seeks useful structure in data when a target label is not supplied to the learning algorithm. This module teaches clustering, density estimation concepts, representation learning, dimensionality reduction, anomaly detection and the difficult task of evaluating discoveries when no definitive ground truth is available.
@@ -114,3 +117,8 @@ Submit a reproducible project containing:
 - [scikit-learn unsupervised dimensionality reduction](https://scikit-learn.org/stable/modules/unsupervised_reduction.html)
 - [scikit-learn novelty and outlier detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
 - [Module development standard](../module-development-standard.md)
+
+
+## Next step
+
+**Module 09: Ensemble Learning is planned, not yet published.** Complete this module's capstone, exercises and assessment before advancing. The [development status](../curriculum/development-status.md) identifies what is currently available.
