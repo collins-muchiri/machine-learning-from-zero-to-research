@@ -93,16 +93,16 @@ print(classification_metrics(truth, predictions, positive_label=1))
 
 ### Walkthrough A: Build and score a simple baseline
 
-A team wants to forecast weekly requests. The training observations are 10, 12, 14 and 16 requests. A mean baseline predicts the training mean for every future week.
+A team wants to forecast weekly requests. Its training observations are 10, 12, 14 and 16 requests. The validation observations for the next three weeks are 11, 14 and 15 requests.
 
-1. Calculate the mean: (10 + 12 + 14 + 16) / 4 = 13.
-2. Predict 13 for each of the four observations in this teaching example.
-3. Calculate absolute errors: |10 - 13| = 3, |12 - 13| = 1, |14 - 13| = 1 and |16 - 13| = 3.
-4. Calculate mean absolute error: (3 + 1 + 1 + 3) / 4 = 2 requests.
+1. Calculate the training mean: (10 + 12 + 14 + 16) / 4 = 13.
+2. Predict 13 for each validation week. Do not use the validation outcomes to calculate the baseline.
+3. Calculate absolute validation errors: |11 - 13| = 2, |14 - 13| = 1 and |15 - 13| = 2.
+4. Calculate validation MAE: (2 + 1 + 2) / 3 = 1.67 requests (rounded).
 
-The baseline is not expected to understand seasonality or site differences. Its purpose is to set a transparent reference. A complex model should be compared with this baseline using the same prediction task and evaluation data.
+The baseline is not expected to understand seasonality or site differences. Its purpose is to set a transparent reference. A complex model should be compared with this baseline using the same validation observations and prediction task.
 
-**Check:** If the fitted model has MAE 2.4 on the same evaluation records, has it improved on the baseline? No. The lower baseline MAE is better.
+**Check:** If a fitted model has validation MAE 2.4 on these same three weeks, it has not improved on the baseline. The lower MAE is better.
 
 ### Walkthrough B: Interpret a confusion matrix
 
