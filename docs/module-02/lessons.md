@@ -82,6 +82,18 @@ Use ndim, shape, size and dtype to inspect an array. The shape is not merely cos
 
 A feature matrix is often denoted by X, a target vector by y, and model weights by w. A linear prediction can be written as Xw, with dimensions chosen so each observation receives one prediction.
 
+### Worked example
+
+A dataset with 3 observations and 2 measurements can be written as a matrix with 3 rows and 2 columns:
+
+[
+X=egin{bmatrix}10&2\12&3\15&4end{bmatrix}
+]
+
+One row represents one observation; one column represents one feature. Its shape is (3, 2). A single measurement such as 12 is a scalar; the first column [10, 12, 15] is a vector; the full table is a matrix.
+
+Shape tells you what an operation can accept. It is not the same thing as the number of values in the array.
+
 **Activity:** Create a matrix with four observations and three features. State what each row represents and verify the shape.
 
 **Common pitfall:** Do not confuse the number of elements with the number of axes. A 3-by-2 matrix has six elements but two dimensions.
@@ -158,6 +170,12 @@ projection = (a @ b) / (b @ b) * b
 print(projection)  # [3. 0.]
 ~~~
 
+### Worked example
+
+Take vectors (a=[3,4]) and (b=[0,0]). Their sum is [3,4]. The Euclidean length of (a) is (sqrt{3^2+4^2}=5). The distance from (a) to (b) is also 5 because the difference vector is [3,4].
+
+A norm measures the size of one vector. A distance measures the separation between two vectors. They use related calculations, but answer different questions.
+
 **Activity:** Calculate the distance between two points, then repeat after scaling one feature by 100. Explain why preprocessing may matter.
 
 **Common pitfall:** A zero vector has no direction, so projection onto it is undefined. Check the denominator before implementing the formula.
@@ -216,6 +234,12 @@ For weights w=[2,0.5], features x=[10,4], and intercept b=3:
 For many observations stored in rows, X @ w + b calculates all predictions in one operation.
 
 **Machine learning connection:** dot products are used in linear regression, logistic regression, neural network layers, attention scores and similarity calculations.
+
+### Worked example
+
+Suppose a model uses two features: number of training days and distance in kilometres. The values are (x=[5,4]), with weights (w=[2,3]). The weighted sum is (x^Tw=5(2)+4(3)=22). If the model has an intercept of 1, its prediction is 23.
+
+The dot product multiplies matching entries and adds the products. It is the basic operation behind a linear prediction.
 
 **Activity:** Create three features and three weights. Calculate the prediction manually and verify it with the at operator.
 
@@ -277,6 +301,12 @@ Applying B and then A gives A(Bx)=(AB)x. The order matters because transformatio
 
 **Machine learning connection:** A dense neural network layer uses an affine transformation such as XW+b. Linear regression uses matrix multiplication to calculate predictions for many rows at once.
 
+### Worked example
+
+Consider (A=egin{bmatrix}1&0\0&2end{bmatrix}) and (x=egin{bmatrix}3\4end{bmatrix}). Then (Ax=egin{bmatrix}3\8end{bmatrix}). The first coordinate remains 3; the second doubles from 4 to 8.
+
+The matrix represents a transformation: it takes one vector and returns another. The shape check is (2 by 2) times (2 by 1), giving a (2 by 1) output.
+
 **Activity:** Multiply a 2-by-3 matrix by a 3-by-2 matrix by hand. Verify with NumPy and explain why the reverse product may have a different shape.
 
 **Common pitfall:** Always inspect shapes before multiplying. Do not use the element-wise multiplication operator when you intend matrix multiplication.
@@ -330,6 +360,12 @@ centred = batch - feature_mean
 np.tensordot and np.einsum express sums over selected axes. For example, the dot product of two vectors can be written with np.einsum("i,i->", a, b). Einstein notation is concise but requires careful axis reasoning.
 
 **Machine learning connection:** image batches, sequence models, embeddings and neural network activations are represented as tensors. Understanding axis order prevents silent mistakes in preprocessing and model inputs.
+
+### Worked example
+
+A batch of 10 grayscale images, each 28 pixels high and 28 pixels wide, can be stored with shape (10, 28, 28). The first axis selects the image; the second selects a row of pixels; the third selects a column of pixels.
+
+A single image has shape (28, 28), while the batch has three axes. In this module, tensor order means the number of axes. Matrix rank is a different idea: it measures the number of linearly independent rows or columns.
 
 **Activity:** Create a batch of 10 RGB images of size 16-by-16. Calculate the mean across the batch axis and explain the output shape.
 
@@ -409,6 +445,12 @@ np.linalg.solve is for square systems with a unique solution. np.linalg.lstsq su
 
 Linear regression estimates weights by minimising residual error. Feature collinearity, rank deficiency and poor conditioning affect the stability and interpretation of coefficients.
 
+### Worked example
+
+Solve the pair (2x+y=5) and (x-y=1). Add the equations: (3x=6), so (x=2). Substitute into (x-y=1): (2-y=1), so (y=1). Check the first equation: (2(2)+1=5).
+
+The solution is the point where both equations are true. Writing the same system as (Ax=b) organises the coefficients and unknowns so that linear algebra methods can solve larger systems.
+
 **Activity:** Solve the two-equation system by hand and with np.linalg.solve. Then add a third inconsistent equation and calculate a least-squares solution.
 
 **Common pitfall:** Do not use matrix inversion as the default way to solve a system. Prefer solve or lstsq according to the mathematical problem.
@@ -466,6 +508,12 @@ Eigenvectors are not unique in sign: v and -v represent the same direction. If e
 
 **Machine learning connection:** eigen-decomposition helps explain PCA, covariance structure, spectral methods and stability analysis.
 
+### Worked example
+
+Let (A=egin{bmatrix}2&0\0&3end{bmatrix}) and (v=egin{bmatrix}1\0end{bmatrix}). Multiplication gives (Av=egin{bmatrix}2\0end{bmatrix}=2v). The direction of (v) has not changed; its length has doubled. Therefore, (v) is an eigenvector and 2 is its eigenvalue.
+
+An eigenvector is a non-zero direction that a square matrix transforms by stretching, shrinking or reversing, without turning it into a different direction.
+
 **Activity:** Calculate eigenpairs for a diagonal matrix and a symmetric 2-by-2 matrix. Verify the defining equation numerically.
 
 **Common pitfall:** Eigenvectors are defined for square matrices. General non-symmetric matrices can have complex eigenvalues and non-orthogonal eigenvectors.
@@ -517,6 +565,16 @@ SVD is widely used in compression, denoising, latent semantic analysis and low-r
 
 For a centred data matrix X-centred, SVD produces principal directions in the rows of V-transpose. The eigenvectors of X-centred-transpose multiplied by X-centred are the right singular vectors; the eigenvalues are singular values squared. If sample covariance uses division by n-1, its eigenvalues are sigma_i squared divided by n-1.
 
+### Worked example
+
+Consider (X=egin{bmatrix}3&0\0&1end{bmatrix}). Its two singular values are 3 and 1. A rank-one approximation keeps the component associated with the largest singular value and removes the smaller one:
+
+[
+X_1=egin{bmatrix}3&0\0&0end{bmatrix}
+]
+
+This retains the dominant structure but loses the second direction. SVD tells us which directions carry more magnitude, making it useful for compression and low-rank approximation.
+
 **Activity:** Reconstruct a matrix using all singular values, then retain only the largest two. Calculate the Frobenius reconstruction error.
 
 **Common pitfall:** SVD singular values are sorted from largest to smallest by standard NumPy routines. Always check shapes when slicing factors.
@@ -559,6 +617,12 @@ scores = Xc @ Vt[:1].T
 The cumulative explained variance helps choose a dimension, but no universal threshold guarantees that the retained components preserve task-relevant information. PCA is unsupervised: it does not use target labels and may discard low-variance information useful for prediction.
 
 **Machine learning connection:** PCA supports feature compression, visualisation, denoising and preprocessing. It is not a substitute for feature selection informed by the prediction task.
+
+### Worked example
+
+Imagine points measured by height and arm span. People with larger height may also tend to have larger arm span, so the two columns vary together. PCA first centres the measurements, then finds new perpendicular directions that capture as much variation as possible. The first component follows the strongest shared pattern.
+
+PCA changes the coordinate system; it does not establish that height causes arm span. The component is a statistical direction, not a causal explanation.
 
 **Activity:** Apply PCA to correlated features. Plot cumulative explained variance and compare reconstruction error for one, two and three components.
 
@@ -606,6 +670,12 @@ print(np.linalg.cond(A))
 | Least squares | Linear regression |
 | Eigenvectors | Principal directions and spectral methods |
 | SVD | PCA, compression and low-rank approximations |
+
+### Worked example
+
+Suppose two columns of a design matrix are almost duplicates. Small changes in the data can then cause large changes in the fitted coefficients, even if predictions change only slightly. This is poor conditioning.
+
+A stable approach is to inspect the singular values and use a least-squares solver such as `numpy.linalg.lstsq`, rather than explicitly calculating a matrix inverse. Scaling features can also help when units differ greatly.
 
 **Activity:** Create a design matrix with two nearly identical feature columns. Compare its condition number with a version where one redundant column is removed. Discuss coefficient stability.
 

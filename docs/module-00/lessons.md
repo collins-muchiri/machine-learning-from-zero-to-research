@@ -61,6 +61,18 @@ A low training error is not enough: the model may have memorised training exampl
 
 **When ML is not appropriate:** a deterministic rule may be better when the rule is known, stable and auditable. A database query is better for retrieving an exact stored fact. A spreadsheet formula may be sufficient for a small transparent process. Use ML when patterns are difficult to specify manually, relevant examples exist, errors can be measured, and expected benefit justifies the cost and risk.
 
+### Worked example
+
+A logistics team wants to estimate next week's hygiene-kit demand.
+
+1. **Task:** predict a number of kits needed per service point.
+2. **Experience:** historical weekly demand records and information known before the forecast.
+3. **Performance measure:** mean absolute error (MAE), measured in kits.
+4. **Model:** a rule such as predicted demand = 2 × recent average + 5.
+5. **Learning procedure:** use historical examples to estimate the model's coefficients.
+
+This example separates the task, data, score, model and fitting method. It also shows why a model is not the same thing as the algorithm used to train it.
+
 **Activity:** Pick a familiar operational process. Write the decision, a possible prediction and one reason a rule-based method may be sufficient.
 
 **Check:** What are T, E and P in the supply-demand example? Why does low training error not prove reliability?
@@ -95,6 +107,12 @@ The diagram is a conceptual map, not a rigid taxonomy. A digital assistant may c
 | Estimate an intervention effect with uncertainty | Statistical learning / causal inference | The goal is estimation and inference |
 
 Choose methods by task, data volume and quality, interpretability, latency, hardware, maintenance, licensing, privacy and error costs. For a small tabular dataset, a linear or tree-based model may be more suitable than a neural network. If a rule solves the problem, ML may add unnecessary complexity.
+
+### Worked example
+
+A fixed rule that rejects an expired registration is ordinary rule-based software: the condition is written by a person. A spam classifier trained on labelled messages is machine learning. A deep neural network that reads images is deep learning, a subset of machine learning. Statistical learning studies how relationships are estimated and how uncertainty and generalisation are understood.
+
+One product can combine all four ideas. For example, an application might use a learned image classifier, a search routine and a fixed rule that routes an approved result to the right queue.
 
 **Activity:** List five digital tools and hypothesise whether each uses rules, ML, deep learning or a combination. Mark uncertain answers as hypotheses.
 
@@ -142,6 +160,12 @@ Reward is a designed proxy for what matters. Poorly designed rewards can encoura
 
 Paradigms can be combined, for example self-supervised pretraining followed by supervised fine-tuning.
 
+### Worked example
+
+Suppose we have 1,000 old service requests, each labelled as completed or not completed. Learning from these input-label pairs is supervised learning. If the labels are removed and we ask a method to group similar requests, the task is unsupervised learning. If a model learns to predict a hidden word from surrounding text, it uses a self-created learning signal. If a simulated agent learns by trying actions and receiving rewards, it is reinforcement learning.
+
+The key question is: **what signal teaches the method?** Labels, structure without labels, a prediction task created from data, or rewards from interaction.
+
 **Activity:** Map four scenarios to paradigms: labelled message classification; grouping unlabelled service centres; predicting missing text tokens; learning actions in a simulator.
 
 **Check:** Why is a cluster not necessarily a natural category? Why can reward design be difficult?
@@ -171,6 +195,12 @@ flowchart TB
 Before choosing an algorithm, define the unit of analysis, input available at prediction time, exact output, prediction time, intended user, error costs and evaluation method.
 
 Examples: number of calls next week is regression; sorting requests into predefined queues is classification; prioritising requests for review is ranking; finding groups of similar districts is clustering; drafting a public information notice is generation followed by human verification.
+
+### Worked example
+
+Consider five questions: "How many requests will arrive?" needs a number, so it is regression. "Will this request be urgent?" needs one of two labels, so it is classification. "Which five requests should staff review first?" needs an ordered list, so it is ranking. "Which sites have similar service patterns?" asks for unlabelled groups, so it is clustering. "Draft a reminder message" asks for new content, so it is generation.
+
+The output you need determines the task. Naming the algorithm first can lead to solving the wrong problem.
 
 **Activity:** Write five problem statements and map each to an output type. For two, explain the harm caused by an incorrect output.
 
@@ -210,6 +240,12 @@ Training data fits model parameters. Validation data informs choices. Test data 
 
 Record data versions, code versions, configurations, metrics, assumptions, intended use, limitations and approvals. If a result cannot be reproduced or audited, it cannot be reliably governed.
 
+### Worked example
+
+A team wants a monthly demand forecast. First it defines the decision and the forecast period. Next it checks the source and whether records cover all sites. It cleans missing dates, creates a simple mean baseline, trains candidate models using earlier months, evaluates on later months, and asks a planner to review errors before any deployment. After deployment it monitors forecast error and changes in reporting coverage.
+
+The order matters: a deployment decision should not be made before the team has checked whether the model works for the intended setting.
+
 **Activity:** Draw the lifecycle for spare-parts forecasting. Mark a technical risk and a governance risk at every stage.
 
 **Check:** Why should task framing precede algorithm selection? What should be monitored after deployment?
@@ -247,6 +283,12 @@ Fit imputation, scaling, feature selection and dimensionality reduction on train
 
 Missing does not mean zero. It may mean unknown, not collected, not applicable or withheld. Missingness can differ across groups. Labels can be noisy or inconsistent; document who assigned them and what they actually represent.
 
+### Worked example
+
+At intake, a team wants to predict whether a referral will be completed. Available fields are referral type, intake date and distance to the service point. The target is final completion status. Final closure date is recorded after the outcome is known, so using it as an input would reveal future information. That is target leakage.
+
+A safe feature must be available at the moment the prediction would actually be made, not merely present somewhere in the completed database.
+
 **Activity:** Audit these proposed delivery features: planned distance, planned departure time, forecast weather, actual arrival time, reason recorded after delivery, vehicle type. Which are available at dispatch?
 
 **Check:** Why fit a scaler after splitting? Why might a group split be needed when people contribute multiple rows?
@@ -279,6 +321,12 @@ The **no-free-lunch** perspective says no single algorithm is best for every pos
 
 A benchmark requires documented data, split, metric, preprocessing and baseline. Repeated tuning against a public test set turns it into a de facto validation set and weakens the final estimate.
 
+### Worked example
+
+Suppose training demand counts are 8, 10 and 12. Their mean is 10, so a mean baseline predicts 10 for each future week. If the held-out actual values are 11, 13 and 14, the absolute errors are 1, 3 and 4. The MAE is (1 + 3 + 4) / 3 = 2.67 kits.
+
+A candidate model must be evaluated on the same held-out weeks. Comparing its training error with the baseline's test error would be an unfair comparison.
+
 **Activity:** Invent a classification task with 98% of examples in one class. Calculate the majority baseline and explain why additional metrics are needed.
 
 **Check:** What does a baseline reveal? Does no-free-lunch mean model choice is random? Why should benchmark protocols be documented?
@@ -307,6 +355,12 @@ Responsibility is not a final checklist. Data collection, target selection, depl
 | Automation bias | Staff accept every suggestion | Training, override, audit and review |
 | Distribution shift | Policy changes demand patterns | Monitor, revalidate and define rollback |
 | Security | Unauthorised access or manipulated input | Threat modelling, access controls and tests |
+
+### Worked example
+
+A model is proposed to automatically deny assistance to applicants with a high predicted risk. Even a technically accurate model could harm people if the data omit eligible groups, encode historical exclusion, or expose sensitive information. A responsible process checks whether the use is lawful and necessary, measures error across relevant groups, limits access, provides a human review and appeal route, and monitors outcomes.
+
+Accuracy is evidence about prediction, not proof that an automated decision is fair, appropriate or safe.
 
 **Activity:** Identify three groups affected by your case study model. For each, specify a potential benefit, potential harm and safeguard.
 

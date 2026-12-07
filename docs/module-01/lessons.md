@@ -64,6 +64,17 @@ print("Python environment is ready")
 
 Run with \`python hello_ml.py\`. In JupyterLab, choose the kernel created from the same virtual environment. A common failure is installing a package into one interpreter while the notebook uses another. Compare \`sys.executable\` inside the notebook with the active environment's Python path.
 
+### Worked example
+
+Create a project environment and check which Python it uses.
+
+1. Run `py -3.12 -m venv .venv` to create a separate environment.
+2. Activate it with `.venv\Scripts\Activate.ps1`.
+3. Install a package using `python -m pip install numpy`.
+4. In Python, run `import sys; print(sys.executable)`.
+
+The printed path should point inside the project's `.venv` folder. This confirms that the notebook or terminal is using the project's interpreter rather than another Python installation.
+
 **Activity:** Create an environment, install the lab dependencies, start JupyterLab and run a cell that prints \`sys.version\` and \`sys.executable\`.
 
 **Pitfall:** Do not use \`sudo pip\` or install into the operating system's managed Python. Use a project environment.
@@ -120,6 +131,12 @@ for position, count in enumerate(missing_counts):
 ~~~
 
 A loop should have a clear termination condition. An accidental infinite \`while\` loop can consume resources.
+
+### Worked example
+
+Let `valid = 126` and `total = 135`. Python evaluates `valid / total` as approximately `0.9333`. Multiplying by 100 gives about 93.33 percent. An `if` statement can compare that value with a 95 percent rule and print `"review required"`.
+
+The code works because Python stores values under names, evaluates the expression first, then chooses the matching branch. The comparison is `<`, while assignment uses `=`.
 
 **Activity:** Given a list of reported and valid rows, calculate a validity percentage. Add a condition that prints "review required" when the rate is below 95%.
 
@@ -178,6 +195,12 @@ lookup = {name: len(name) for name in ["Python", "NumPy"]}
 
 Do not use a set if order or repeated values are meaningful. Do not use mutable lists or dictionaries as default function arguments. Do not rely on a dictionary key being present without validating it.
 
+### Worked example
+
+Suppose one service point has daily counts [18, 21, 17]. A **list** is suitable because the values form an ordered sequence that may change. Its fixed GPS coordinate can be a **tuple** such as (-1.28, 36.82). Its named attributes can be a **dictionary** with keys such as `"site_id"` and `"county"`. A **set** can hold unique county names when duplicates should be removed.
+
+Choose a data structure based on what the data represent and which operations you need.
+
 **Activity:** Convert a list of site dictionaries into a dictionary keyed by unique site ID. Detect duplicate identifiers before overwriting records.
 
 **Pitfall:** Assigning \`copy = original\` does not make an independent list; both names refer to the same mutable object. Use \`original.copy()\` for a shallow copy or a deliberate deep copy for nested structures.
@@ -217,6 +240,22 @@ def main():
 if __name__ == "__main__":
     main()
 ~~~
+
+### Worked example
+
+A function can wrap a repeated calculation:
+
+~~~python
+def validity_rate(valid_count, total_count):
+    if total_count <= 0:
+        raise ValueError("total_count must be positive")
+    return valid_count / total_count
+
+rate = validity_rate(126, 135)
+print(f"{rate:.1%}")
+~~~
+
+The function receives two arguments, checks that the denominator is valid, calculates the ratio and returns it. The call prints approximately 93.3%. A function does not have to print: returning a value makes it easier to reuse and test.
 
 **Activity:** Implement \`safe_mean(values)\`, raising a clear error for an empty sequence. Write two test cases.
 
@@ -265,6 +304,12 @@ except ValueError as error:
 ~~~
 
 For machine learning, file handling is also a data provenance issue: document the source, licence, date, schema and transformations. Do not silently overwrite raw source data. Write cleaned data to a separate output location.
+
+### Worked example
+
+A CSV file contains the rows `site_id,county` and `S01,Nakuru`. Use `Path("sites.csv")` to describe the file location. Open it with `encoding="utf-8"` and a context manager, then pass the open file to `csv.DictReader`. The reader gives each row as a dictionary, for example `{"site_id": "S01", "county": "Nakuru"}`.
+
+The `with` block closes the file even if an error occurs. Catch `FileNotFoundError` when the file is absent, and explain which path the program expected instead of silently returning an empty dataset.
 
 **Activity:** Read a CSV file, count its rows and write a JSON summary. Add a clear error message when the file does not exist.
 
@@ -321,6 +366,12 @@ NumPy supports slicing, boolean masks, reductions such as \`sum\`, \`mean\`, \`m
 
 For a matrix \(X\) with observations in rows, \`X.mean(axis=0)\` computes a mean for each column; \`axis=1\` computes a mean for each row. Axis mistakes are common in ML preprocessing.
 
+### Worked example
+
+Let `measurements = np.array([10.0, 20.0, 30.0])`. Its shape is `(3,)`, meaning one axis with three values. Subtracting the mean, 20, gives [-10, 0, 10] in one array operation. NumPy applies the same operation to each element without a Python loop.
+
+The result is still three values and has shape `(3,)`. Check shapes before combining arrays: vectorised operations are concise, but incompatible shapes can produce errors or unintended broadcasting.
+
 **Activity:** Create a 5-by-3 array, compute column means and standard deviations, and standardise each column using broadcasting.
 
 **Pitfall:** NumPy slices can be views that share memory with the original array. Use \`.copy()\` when an independent array is required. Check shape before matrix operations.
@@ -366,6 +417,12 @@ summary = (
 
 Set dtypes intentionally, parse dates with \`pd.to_datetime\`, and use \`to_csv(index=False)\` to avoid accidentally exporting the DataFrame index as an extra column.
 
+### Worked example
+
+A DataFrame contains three requests: A has quantity 2, B has quantity 4, and C has a missing quantity. First inspect `df.shape` and `df.dtypes`. Use `df["quantity"].isna().sum()` to count missing values. Group complete records by service type with `groupby` to calculate totals.
+
+Do not replace the missing quantity with zero unless the data definition says that missing means zero. A missing report and a true zero delivery are different facts.
+
 **Activity:** Load the synthetic service dataset from Notebook 02. Create a missingness summary, identify duplicate site-week keys, and calculate total kits by county.
 
 **Pitfall:** Avoid chained assignment such as \`df[df["x"] > 0]["flag"] = True\`. Use \`df.loc[df["x"] > 0, "flag"] = True\` or create an explicit copy.
@@ -393,6 +450,12 @@ plt.show()
 ~~~
 
 Every chart should answer a question. Use informative titles, axis labels and units. State filters and time windows. Use readable fonts and avoid decorative effects that distort comparison. A truncated y-axis can exaggerate differences in a bar chart. Do not infer causation from a scatter plot.
+
+### Worked example
+
+Suppose monthly counts are [5, 7, 4, 9]. A line chart is suitable because month order matters. A histogram is useful for seeing the distribution of many numerical counts. A bar chart is better for comparing named categories. A scatter plot helps examine the relationship between two numerical variables.
+
+Every chart should state what is counted, the period, units and population. A chart is an argument made with visual evidence, not decoration.
 
 **Activity:** Produce a histogram of kit quantities, a bar chart of records by county and a line chart of weekly reporting volume. Write one observation and one limitation for each.
 
@@ -433,6 +496,12 @@ logger.warning("Found %s missing values", int(df.isna().sum().sum()))
 
 Use \`logger.exception()\` inside an exception handler when you need the traceback. Avoid logging private record contents, credentials or sensitive identifiers.
 
+### Worked example
+
+A program raises `TypeError: can only concatenate str (not "int") to str` because it tries to calculate `"12" + 3`. First reproduce the failure with the same input. The traceback identifies the line. Check the types with `type(value)`; then decide whether the text is intended to represent a number. If so, convert it with `int("12")` before addition.
+
+Do not patch the line blindly. Understand whether the input should be a number or text, fix the source of the mismatch and rerun the relevant tests.
+
 **Activity:** Intentionally request a missing dictionary key, inspect the traceback, then fix the code using validation or \`.get()\`.
 
 **Pitfall:** Do not catch every exception and continue as if the output were valid. Fail clearly when a required condition is not met.
@@ -464,6 +533,12 @@ Run tests using \`python -m pytest -q\`. Pytest discovers files named \`test_*.p
 Test normal cases, boundary values and invalid inputs. A function that validates non-negative counts should be tested with zero, a normal value, a negative value and an impossible count larger than the total. Test functions should not depend on external services or a particular execution order.
 
 Keep reusable code in a package under \`src/\` and tests under \`tests/\`. Store configuration and dependency declarations in version control. Keep generated outputs and local virtual environments out of source control.
+
+### Worked example
+
+Assume `validity_rate(126, 135)` should return approximately 0.9333. A pytest test arranges those values, calls the function, and asserts the result with a tolerance. A second test passes a zero denominator and expects `ValueError`.
+
+The first test checks normal behaviour; the second checks a boundary condition. A test should fail when the implementation is wrong, so it needs a meaningful assertion rather than simply checking that the function ran.
 
 **Activity:** Write tests for a function that returns missing-value percentages. Include an empty DataFrame, a fully populated column and a fully missing column.
 
@@ -502,6 +577,12 @@ flowchart TD
 ~~~
 
 A robust audit separates detection from correction. Flag invalid values before changing them. Do not delete duplicates unless the key and resolution policy are understood. Do not impute missing measurements automatically. Keep raw input unchanged and write any cleaned output to a separate location with a documented transformation log.
+
+### Worked example
+
+A synthetic table has 100 service requests. A quality audit finds 4 missing dates, 2 duplicate identifiers and 3 invalid categories. These counts may overlap, so the report should say "4 missing dates, 2 duplicate IDs and 3 invalid categories" rather than claiming that exactly 9 unique rows are defective.
+
+A reproducible pipeline preserves the raw file, validates the schema, records the rules used, flags affected rows, produces a summary and runs tests. The report should retain the denominator and explain the treatment of each issue.
 
 **Activity:** Complete Notebook 03 and implement the project requirements in the companion portfolio specification.
 
