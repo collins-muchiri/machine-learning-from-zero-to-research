@@ -50,7 +50,7 @@ Module 09 was merged to `main` on 7 December 2026, followed by Module 10.
 - **Pull request:** [#14: Publish Module 09: Ensemble Learning](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/14)
 - **Pull-request CI:** passed unit tests for Modules 00–09, executed all 29 course notebooks and completed a strict MkDocs build.
 - **GitHub Pages deployment:** the deployment workflow for the merge commit completed successfully.
-- **Post-merge test workflow:** a push-triggered test workflow was still running when this status page was refreshed; its completion is not implied by the pull-request CI result.
+- **Post-merge test workflow:** [run 47843098584](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/47843098584) completed successfully.
 
 **Module 10 release evidence:**
 
