@@ -1,5 +1,7 @@
 # Module 09 lessons: Ensemble Learning
 
+> New to this topic? Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with formulas, technical terms and practical examples.
+
 > **Beginner-first approach:** Every new term is introduced in plain language, connected to a problem, explained with a small example, and then linked to code. If a formula appears unfamiliar, consult the [beginner learning guide](../beginner-learning-guide.md).
 
 ## Visual roadmap
@@ -40,6 +42,8 @@ $Y$ is the observed outcome, $X$ the inputs and $\hat f$ the fitted prediction r
 
 **Check:** Explain bias without using the word. Why can a deep tree have low training error but unstable test performance? Which part of error cannot be removed merely by increasing complexity?
 
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
 ## Lesson 2. Model diversity: why different errors matter
 
 **Diversity** means component models do not make exactly the same predictions or errors. If every model makes the same mistake, averaging them does not remove that mistake.
@@ -52,6 +56,10 @@ Do not confuse disagreement with quality. A random model can disagree with a str
 
 **Practice:** In Notebook 27, compare pairwise prediction correlations and residual correlations. Ask whether models are competent and complementary.
 
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 3. Bootstrap sampling and bagging
 
 **Bootstrap sampling** creates a new training sample by drawing rows from the original dataset *with replacement*. With replacement means the same row can be selected more than once, while another row may not be selected.
@@ -72,6 +80,10 @@ $$
 
 **Limitations:** Bagging does not automatically fix high bias, poor features, label errors or distribution shift. More estimators increase compute and memory.
 
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 4. Random forests
 
 A **random forest** is a bagging ensemble of decision trees with an additional source of randomness: at each split, a tree considers only a random subset of candidate features.
@@ -91,6 +103,10 @@ A forest prediction averages tree outputs for regression or aggregates class pro
 
 **Limitations:** Forests can be large, are less transparent than a single tree, may extrapolate poorly in regression and can favour features with many possible split points in impurity-based importance.
 
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 5. Extremely randomised trees
 
 **Extra Trees** (Extremely Randomised Trees) increase split randomness. Instead of searching for the best threshold for each selected feature in the same way as a standard tree, candidate split thresholds are randomised and the best among those random candidates is selected. The ensemble averages or votes across many trees.
@@ -99,6 +115,12 @@ This can reduce correlation between trees and lower variance, sometimes at the c
 
 **Practice:** Compare RandomForestRegressor and ExtraTreesRegressor using the same training split and comparable tree counts. Compare test error, fit time, prediction time and stability across seeds.
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 6. Boosting: learn sequentially
 
 Bagging fits models independently and combines them. **Boosting** fits a sequence of weak or modest learners, where later learners are guided by the errors or residual structure left by earlier learners.
@@ -109,6 +131,12 @@ Boosting can reduce bias by building a more expressive combined predictor. It ca
 
 **Contrast:** Bagging primarily reduces variance by averaging diverse fits. Boosting builds a sequence to improve the current fit. These are tendencies, not guarantees.
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 7. AdaBoost
 
 AdaBoost stands for Adaptive Boosting. In its classic classification form, it repeatedly increases the influence of training examples that earlier learners misclassified. Later weak learners therefore focus more on difficult examples. Learners are combined with weights related to their performance.
@@ -117,6 +145,12 @@ Intuition: if a learner gets a case wrong, the next learner is encouraged to pay
 
 **Practice:** Fit an AdaBoost classifier and compare its errors with a decision stump. Inspect how learning rate and number of estimators affect validation performance.
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 8. Gradient boosting
 
 Gradient boosting builds an additive model one stage at a time. Each new learner is fitted to a signal related to the negative gradient of the chosen loss function. For squared-error regression, that signal is the residual: observed value minus current prediction.
@@ -133,6 +167,10 @@ $F_{m-1}$ is the current model, $h_m$ is the new learner and $\eta$ is the learn
 
 Modern gradient-boosting libraries include XGBoost, LightGBM and CatBoost. They add engineering and algorithmic improvements such as regularisation, efficient split finding, missing-value handling or categorical-feature support. They are related methods, not identical implementations.
 
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 9. Stacking and blending
 
 **Stacking** trains several different base models, then trains a second-level model (the **meta-learner**) to combine their predictions.
@@ -150,6 +188,10 @@ Blending is related but commonly uses a separate holdout subset to train the com
 
 **Check:** Why should the final test set never be used to train the meta-learner?
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
 ## Lesson 10. Feature importance and interpretation
 
 Feature importance asks how much a fitted model's predictions or performance depend on a feature under a chosen importance definition.
@@ -160,6 +202,12 @@ Feature importance asks how much a fitted model's predictions or performance dep
 
 **Important:** Importance is not causation. Correlated features can substitute for one another, and shuffling one can make the data unrealistic. Report the metric, dataset, repeats and uncertainty.
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 11. Measuring diversity and comparing ensembles
 
 Compare model skill and diversity together. Useful diagnostics include pairwise prediction correlation for regression, pairwise residual correlation, disagreement rate for classification, double-fault rate (how often two classifiers are both wrong), and ensemble score versus the strongest individual model.
@@ -168,6 +216,12 @@ A useful ensemble needs component models that perform reasonably and make comple
 
 Use the same train/test split, preprocessing, tuning budget and evaluation metric across candidates. Tune only on training/validation data. Report predictive performance alongside fit time, prediction latency, model size and interpretability.
 
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 12. Responsible selection and reporting
 
 Select an ensemble because evidence supports it for the intended use, not because it is more sophisticated. Consider predictive performance and uncertainty, subgroup performance and error costs, calibration, feature-importance stability, fit time, memory, latency, energy, maintenance and distribution shift.
@@ -177,3 +231,32 @@ A model report should state the target, unit of analysis, data provenance, split
 ## Module checkpoint
 
 You should now be able to explain the difference between bagging, random forests, boosting and stacking; derive the logic of a bootstrap average and a gradient-boosting update; identify leakage in stacking; and defend an ensemble choice using performance, diversity and operational evidence.
+
+**Worked example:** Consider a small training sample and a new observation. Fit the learner on the sample, obtain its prediction for the new observation, and compare that prediction with the known outcome. Record the error before combining this learner with others.
+
+**Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
+
+**Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
+
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 10: Advanced Statistical and Probabilistic Learning](../curriculum/classical-ml.md#module-10-advanced-statistical-and-probabilistic-learning)
+
+</div>
+
+</div>
