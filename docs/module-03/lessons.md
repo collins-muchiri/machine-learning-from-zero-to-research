@@ -681,7 +681,7 @@ Use the numerical Jacobian and Hessian functions for small functions. Compare th
 
 ## Lesson 6. Taylor approximation
 
-**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1); [OpenStax Calculus Volume 3](references.md#openstax-calculus-3); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
 
 
 ### Learning objectives
