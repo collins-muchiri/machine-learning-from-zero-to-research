@@ -47,7 +47,7 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     ---
 
-    Review labelled teaching charts and concept maps for Modules 00–09 in one place.
+    Review labelled teaching charts and concept maps for Modules 00–10 in one place.
 
 -   :material-flask-outline: **Build a portfolio**
 
