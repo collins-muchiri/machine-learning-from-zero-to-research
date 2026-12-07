@@ -625,6 +625,8 @@ A reproducible pipeline preserves the raw file, validates the schema, records th
 
 **Check:** Why does data quality depend on intended use? Why should raw data remain unchanged?
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
