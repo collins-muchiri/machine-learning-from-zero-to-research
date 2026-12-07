@@ -23,6 +23,9 @@ An ensemble is like asking several analysts to estimate the same quantity, then 
 
 ## Lesson 1. Bias, variance and prediction error
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Breiman (2001)](references.md#breiman-random-forests-2001).
+
+
 Imagine estimating the same service demand from repeated samples of historical data. A very simple model may consistently miss important patterns. A very flexible model may fit each sample differently and produce unstable predictions.
 
 **Bias** is systematic error: the model's average prediction is consistently away from the true relationship. **Variance** is sensitivity to the training sample: refitting the model on another sample changes its predictions substantially. **Irreducible noise** is variation in outcomes that the available inputs cannot explain.
@@ -48,6 +51,9 @@ $Y$ is the observed outcome, $X$ the inputs and $\hat f$ the fitted prediction r
 **Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
 ## Lesson 2. Model diversity: why different errors matter
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Breiman (2001)](references.md#breiman-random-forests-2001).
+
+
 **Diversity** means component models do not make exactly the same predictions or errors. If every model makes the same mistake, averaging them does not remove that mistake.
 
 For two estimators with prediction errors $e_1$ and $e_2$, the error of their average is $(e_1+e_2)/2$. If errors are strongly positively correlated, averaging gives limited benefit. If their errors are less correlated and their individual quality is reasonable, averaging can reduce variance.
@@ -63,6 +69,9 @@ Do not confuse disagreement with quality. A random model can disagree with a str
 
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 3. Bootstrap sampling and bagging
+
+**Source basis:** [Breiman (1996)](references.md#breiman-bagging-1996); [James et al. (2023)](references.md#james-2023).
+
 
 **Bootstrap sampling** creates a new training sample by drawing rows from the original dataset *with replacement*. With replacement means the same row can be selected more than once, while another row may not be selected.
 
@@ -88,6 +97,9 @@ $$
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 4. Random forests
 
+**Source basis:** [Breiman (2001)](references.md#breiman-random-forests-2001); [James et al. (2023)](references.md#james-2023).
+
+
 A **random forest** is a bagging ensemble of decision trees with an additional source of randomness: at each split, a tree considers only a random subset of candidate features.
 
 Why add feature randomness? If one feature is overwhelmingly strong, many bagged trees may choose it near the root and become similar. Restricting candidate features can make trees less correlated, so averaging has more opportunity to reduce variance.
@@ -111,6 +123,9 @@ A forest prediction averages tree outputs for regression or aggregates class pro
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 5. Extremely randomised trees
 
+**Source basis:** [James et al. (2023)](references.md#james-2023).
+
+
 **Extra Trees** (Extremely Randomised Trees) increase split randomness. Instead of searching for the best threshold for each selected feature in the same way as a standard tree, candidate split thresholds are randomised and the best among those random candidates is selected. The ensemble averages or votes across many trees.
 
 This can reduce correlation between trees and lower variance, sometimes at the cost of higher bias. Implementations often fit trees on the full training sample by default, unlike the common random-forest bootstrap setting. Check estimator parameters rather than relying on the name.
@@ -124,6 +139,9 @@ This can reduce correlation between trees and lower variance, sometimes at the c
 
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 6. Boosting: learn sequentially
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Friedman (2001)](references.md#friedman-2001).
+
 
 Bagging fits models independently and combines them. **Boosting** fits a sequence of weak or modest learners, where later learners are guided by the errors or residual structure left by earlier learners.
 
@@ -141,6 +159,9 @@ Boosting can reduce bias by building a more expressive combined predictor. It ca
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 7. AdaBoost
 
+**Source basis:** [James et al. (2023)](references.md#james-2023).
+
+
 AdaBoost stands for Adaptive Boosting. In its classic classification form, it repeatedly increases the influence of training examples that earlier learners misclassified. Later weak learners therefore focus more on difficult examples. Learners are combined with weights related to their performance.
 
 Intuition: if a learner gets a case wrong, the next learner is encouraged to pay more attention to it. This can improve the combined decision, but mislabeled observations and outliers may receive too much attention.
@@ -154,6 +175,9 @@ Intuition: if a learner gets a case wrong, the next learner is encouraged to pay
 
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 8. Gradient boosting
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Friedman (2001)](references.md#friedman-2001).
+
 
 Gradient boosting builds an additive model one stage at a time. Each new learner is fitted to a signal related to the negative gradient of the chosen loss function. For squared-error regression, that signal is the residual: observed value minus current prediction.
 
@@ -174,6 +198,9 @@ Modern gradient-boosting libraries include XGBoost, LightGBM and CatBoost. They 
 
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 9. Stacking and blending
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Wolpert (1992)](references.md#wolpert-1992).
+
 
 **Stacking** trains several different base models, then trains a second-level model (the **meta-learner**) to combine their predictions.
 
@@ -196,6 +223,9 @@ Blending is related but commonly uses a separate holdout subset to train the com
 **Guided practice:** Run the matching experiment in the notebook. Change one parameter, predict how the output will change, run the experiment and record whether your explanation was correct.
 ## Lesson 10. Feature importance and interpretation
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Breiman (2001)](references.md#breiman-random-forests-2001).
+
+
 Feature importance asks how much a fitted model's predictions or performance depend on a feature under a chosen importance definition.
 
 **Impurity-based importance** in tree models sums the improvement in split criterion attributed to each feature. It is fast but can be biased towards continuous or high-cardinality features and can distribute importance unpredictably among correlated variables.
@@ -212,6 +242,9 @@ Feature importance asks how much a fitted model's predictions or performance dep
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 11. Measuring diversity and comparing ensembles
 
+**Source basis:** [James et al. (2023)](references.md#james-2023).
+
+
 Compare model skill and diversity together. Useful diagnostics include pairwise prediction correlation for regression, pairwise residual correlation, disagreement rate for classification, double-fault rate (how often two classifiers are both wrong), and ensemble score versus the strongest individual model.
 
 A useful ensemble needs component models that perform reasonably and make complementary errors. There is no single diversity score that proves an ensemble is better.
@@ -225,6 +258,9 @@ Use the same train/test split, preprocessing, tuning budget and evaluation metri
 
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 ## Lesson 12. Responsible selection and reporting
+
+**Source basis:** [James et al. (2023)](references.md#james-2023).
+
 
 Select an ensemble because evidence supports it for the intended use, not because it is more sophisticated. Consider predictive performance and uncertainty, subgroup performance and error costs, calibration, feature-importance stability, fit time, memory, latency, energy, maintenance and distribution shift.
 
