@@ -1,5 +1,7 @@
 # Module 06 lessons
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 The module uses one consistent sequence: define the prediction problem, understand the learning principle, study the assumptions, fit a model, inspect its behaviour and communicate limits. The held-out test examples here are introductory; Module 07 develops rigorous validation.
 
 

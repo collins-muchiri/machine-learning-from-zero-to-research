@@ -1,5 +1,7 @@
 # How to study this course
 
+**New to the course?** Start with the [Beginner learning guide](beginner-learning-guide.md). It explains how to read formulas, mathematical symbols, Python examples and technical terms, and how to follow each lesson.
+
 ## A repeatable weekly routine
 
 1. **Preview:** Read the lesson objectives and prerequisite list.

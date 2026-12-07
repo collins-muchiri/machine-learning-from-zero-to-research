@@ -1,5 +1,7 @@
 # Module 08 lessons: Unsupervised Learning
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 Unsupervised analysis is exploratory and assumption-dependent. It can reveal patterns worth investigating, but a clustering algorithm does not prove that natural groups exist. Work through the data representation and validation decisions before interpreting any cluster.
 
 Use the notebooks after the corresponding lessons. Keep an experiment log containing the feature set, scaling method, distance, algorithm, parameters, random seed, validation measures and interpretation limits.

@@ -1,5 +1,7 @@
 # Module 03 lessons: Calculus and Optimisation Foundations
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 This guide contains the ten core lessons. Work through the mathematical example before using code. In each lesson, write down the meaning of every symbol and check dimensions when vectors or matrices appear.
 
 ---
@@ -55,16 +57,169 @@ $$
 
 The loss function then maps a choice of parameters to a single number measuring prediction error.
 
-### 1.2 Function families
+### 1.2 Function families: what they mean and how to recognise them
 
-- Linear: $f(x)=ax+c$.
-- Quadratic: $f(x)=ax^2+bx+c$.
-- Polynomial: a finite sum of powers of the input.
-- Exponential: $f(x)=a^x$ for suitable $a$.
-- Logarithmic: the inverse of an exponential function.
-- Multivariable: $f(x_1,\\ldots,x_p)$, where several inputs affect one output.
+A **function** is a rule that takes an input and returns one output for that input. For example, a rule might take the number of items produced and return the total cost. We write \(C(q)\): read this as "the cost function of quantity \(q\)".
 
-For a quadratic function, the coefficient of the squared term controls curvature. A positive coefficient opens upward; a negative coefficient opens downward.
+A **function family** groups functions with a similar mathematical form and pattern. The family tells us how the output changes when the input changes.
+
+First learn the parts of an equation:
+
+- **Variable:** a letter representing a value that can change, such as \(x\), \(q\), or \(t\).
+- **Function value:** \(f(x)\) is the output produced when the input is \(x\).
+- **Coefficient:** a number multiplying a variable or term. In \(5x\), the coefficient of \(x\) is 5.
+- **Constant:** a number that does not depend on the variable. In \(5x+8\), the constant is 8.
+- **Exponent or power:** the raised number. In \(x^2\), the exponent 2 means \(x\) is multiplied by itself.
+- **Base:** the number being raised to a power. In \(2^x\), 2 is the base and \(x\) is the exponent.
+
+For example, in \(f(3)=2(3)+4=10\), the input is 3, the coefficient is 2, the constant is 4, and the output is 10.
+
+#### Why do these families exist? Where do the formulas come from?
+
+They describe different ways quantities can change. Linear relationships describe the same added amount each step. Quadratics describe patterns where the rate of change itself changes. Polynomials combine powers. Exponentials describe repeated multiplication. Logarithms reverse exponential questions. Multivariable functions describe outputs that depend on several inputs.
+
+In practice, a function is proposed from a known mechanism, subject knowledge or a pattern in data. A small number of observations does not prove which formula is correct: several families may fit the same points. We check the proposal against more observations, graphs, residuals and the real process.
+
+#### 1.2.1 Linear functions: a constant change for each step
+
+A common form is:
+
+\[
+f(x)=mx+c
+\]
+
+The **slope** \(m\) says how much the output changes when the input increases by one. The **intercept** \(c\) is the output when \(x=0\).
+
+**Derivation from a simple situation:** a service point has a fixed opening cost of KES 100 and spends another KES 20 for every item handled.
+
+| Items \(q\) | Total cost \(C\) |
+|---:|---:|
+| 0 | 100 |
+| 1 | 120 |
+| 2 | 140 |
+| 3 | 160 |
+
+The output increases by 20 every time the input increases by one, so the slope is \(m=20\). At zero items the cost is 100, so \(c=100\). Therefore \(C(q)=20q+100\). For 5 items, \(C(5)=20(5)+100=200\) KES.
+
+**How to identify it:** the input has power 1; the first differences are constant for equally spaced inputs; and the graph is a straight line.
+
+**Terminology note:** strictly, \(f(x)=mx\) is linear because it passes through the origin. \(f(x)=mx+c\) is affine when \(c\ne0\). Introductory machine learning commonly calls the latter a linear model or linear regression model.
+
+#### 1.2.2 Quadratic functions: a squared input and a parabola
+
+A quadratic has the form:
+
+\[
+f(x)=ax^2+bx+c,\qquad a\ne0
+\]
+
+The highest power is 2. The graph is a parabola.
+
+**Where the squared term comes from:** the area of a square is side multiplied by side. If the side is \(s\), then \(A=s\times s=s^2\). A square with side 3 m has area 9 m². Doubling the side to 6 m gives area 36 m², four times as large. The output therefore does not rise by a fixed amount for each extra metre.
+
+In \(ax^2+bx+c\), \(a\) controls the opening direction: positive opens upward, negative opens downward. Its absolute size affects how narrow the curve is. \(b\) also affects the turning point, while \(c\) is the output at \(x=0\).
+
+For \(f(x)=x^2-4x+3\), values at \(x=0,1,2,3,4\) are 3, 0, -1, 0, 3. The output falls, reaches a minimum, then rises. That U-shape is a clue that the function is quadratic.
+
+**How to identify it:** the highest non-zero power is 2, the graph is a parabola, and the second differences are constant for equally spaced inputs.
+
+#### 1.2.3 Polynomial functions: combinations of powers
+
+A polynomial is a finite sum of terms made from constants and non-negative whole-number powers:
+
+\[
+p(x)=a_nx^n+\cdots+a_2x^2+a_1x+a_0
+\]
+
+For \(p(x)=3x^3-2x^2+4x-1\), the highest power is 3, so its degree is 3. Polynomials are built by adding simpler power terms. Linear and quadratic functions are also polynomials of degree 1 and 2.
+
+**How to identify it:** there are finitely many terms; variable powers are non-negative whole numbers; and the largest non-zero exponent gives the degree. The variable is not in a denominator or exponent.
+
+#### 1.2.4 Exponential functions: repeated multiplication
+
+An exponential function has the variable in the exponent:
+
+\[
+f(x)=Ab^x,\qquad b>0,\ b\ne1
+\]
+
+\(A\) is the starting amount and \(b\) is the repeated multiplication factor. When \(b>1\), the function grows; when \(0<b<1\), it decays.
+
+Suppose KES 1,000 grows by 10% each month. Each month the amount is multiplied by 1.10. After two months it is \(1000(1.10)(1.10)=1000(1.10)^2\). After \(n\) months it is \(S(n)=1000(1.10)^n\). This repeated multiplication is why the variable is in the exponent.
+
+**How to identify it:** the input is in the exponent, and the ratio between outputs for equal input steps is constant. Do not confuse \(x^2\) (input is the base) with \(2^x\) (input is the exponent).
+
+#### 1.2.5 Logarithmic functions: asking which power is needed
+
+A logarithm reverses an exponential operation:
+
+\[
+y=\log_b(x)\quad\Longleftrightarrow\quad b^y=x
+\]
+
+For example, \(\log_2(8)=3\) because \(2^3=8\). It asks, "To what power must I raise 2 to get 8?"
+
+A logarithmic function is defined only for positive inputs \(x>0\). The variable appears inside the logarithm, as in \(\log(x)\), \(\ln(x)\), or \(\log_{10}(x)\). The notation \(\ln(x)\) means logarithm with base \(e\), approximately 2.718.
+
+#### 1.2.6 Multivariable functions: more than one input
+
+A multivariable function takes two or more inputs and returns one output:
+
+\[
+f(x,y)=x^2+3y
+\]
+
+For \(x=2\) and \(y=4\), \(f(2,4)=2^2+3(4)=4+12=16\). Both inputs affect the output. In a service-demand example, inputs might be the number of open days and average requests per day; the output is total requests.
+
+**How to identify it:** look at the input list. If the function needs both \(x\) and \(y\), it is multivariable. With two inputs and one output, its graph is a three-dimensional surface; a contour plot shows lines with the same output value.
+
+"Multivariable" describes the number of inputs, while "quadratic", "polynomial", "exponential" and "logarithmic" describe mathematical forms. They can overlap. For example, \(f(x,y)=x^2+3y\) is both multivariable and quadratic in \(x\).
+
+#### Compare the families at a glance
+
+| Family | Example | What to look for | Typical pattern |
+|---|---|---|---|
+| Linear / affine | \(3x+2\) | Input to the first power | Constant change; straight line |
+| Quadratic | \(x^2-4x+3\) | Highest power is 2 | Parabola; turning point |
+| Polynomial | \(3x^3-2x+1\) | Finite sum of whole-number powers | Smooth curve with possible turning points |
+| Exponential | \(1.1^x\) | Variable is in the exponent | Constant ratio for equal input steps |
+| Logarithmic | \(\log_2(x)\) | Variable is inside a logarithm | Inverse of exponential; slow increase |
+| Multivariable | \(x^2+3y\) | Two or more inputs | Output depends on several quantities |
+
+![Six labelled examples of linear, quadratic, polynomial, exponential, logarithmic and multivariable function forms.](../assets/learning/module-03-function-families.svg)
+
+*Use equations and shapes together. The plotted curves illustrate typical forms; they do not prove what generated real data.*
+
+#### Try identifying the function form
+
+1. \(g(x)=5x-7\)
+2. \(h(x)=2x^2+3x+1\)
+3. \(r(x)=3^x\)
+4. \(u(x)=\log_{10}(x)\)
+5. \(v(x,y)=x^2+2y\)
+
+**Answers and reasoning**
+
+1. Linear / affine: the highest power is 1.
+2. Quadratic polynomial: the highest power is 2.
+3. Exponential: the variable is in the exponent.
+4. Logarithmic: the variable is inside a logarithm, so \(x\) must be positive.
+5. Multivariable and quadratic in \(x\): the rule requires both \(x\) and \(y\).
+
+#### How function families connect to machine learning
+
+A linear regression model often has the form:
+
+\[
+\hat y=w_0+w_1x_1+\cdots+w_px_p
+\]
+
+Here \(x_1,\ldots,x_p\) are input features, \(w_1,\ldots,w_p\) are coefficients learned from data, \(w_0\) is the intercept, and \(\hat y\) is the prediction. The model is linear in its coefficients.
+
+We can also create new features such as \(x^2\) or \(x^3\), then fit a linear model using those features. This is called polynomial feature expansion. The prediction can curve with respect to the original input even though the model is still linear in the learned coefficients.
+
+The important idea is this: understand the relationship the function describes, then learn how calculus measures its rate of change and how optimisation adjusts its parameters.
+
 
 ### 1.3 Limits
 
@@ -316,6 +471,12 @@ The weight gradient has one component for each feature weight. The bias is a sep
 
 For $X$ shaped $(m,p)$, $w$ has shape $(p,)$, predictions and residuals have shape $(m,)$, and $X^Tr$ has shape $(p,)$. Shape checks are part of mathematical correctness in a NumPy implementation.
 
+### Worked example
+
+Let (f(x,y)=x^2+3xy+y^2). To find the partial derivative with respect to (x), hold (y) fixed: (f_x=2x+3y). To find the partial derivative with respect to (y), hold (x) fixed: (f_y=3x+2y).
+
+At (2, 1), the gradient is [7, 8]. This means the function's local rate of change is 7 in the x direction and 8 in the y direction. The gradient combines these partial derivatives into one vector.
+
 ### Practical activity
 
 Calculate a two-variable gradient by hand, verify it with numerical partial derivatives and check the output shapes. Then derive and verify the regression gradients.
@@ -382,6 +543,16 @@ $$
 $$
 
 Similarly, $\\partial J/\\partial b=e$. Summing over observations and dividing by $m$ produces the gradients in Lesson 3.
+
+### Worked example
+
+Let (u=x^2+1) and (y=3u). The output (y) depends on (x) through the intermediate value (u). First differentiate the outer rule: (dy/du=3). Then differentiate the inner rule: (du/dx=2x). Multiply the two rates:
+
+[
+rac{dy}{dx}=rac{dy}{du}rac{du}{dx}=3(2x)=6x
+]
+
+At x=2, the derivative is 12. The chain rule multiplies the rate at each link of a sequence of dependent operations.
 
 ### Practical activity
 
@@ -469,6 +640,18 @@ $$
 
 For any vector $v$, $v^THv=\\|Av\\|^2/m\\ge0$. Therefore the least-squares objective is convex. If $A$ has full column rank, the Hessian is positive definite and the minimiser is unique.
 
+### Worked example
+
+Let (F(x,y)=[x^2+y,xy]^T). There are two inputs and two outputs. Its Jacobian is:
+
+[
+J_F(x,y)=egin{bmatrix}2x&1\y&xend{bmatrix}
+]
+
+At (2,3), this becomes [[4,1],[3,2]]. The first row describes how the first output changes with x and y; the second row does the same for the second output.
+
+For a scalar function (g(x,y)=x^2+3xy+y^2), the Hessian is [[2,3],[3,2]]. It records second derivatives and therefore describes local curvature.
+
 ### Practical activity
 
 Use the numerical Jacobian and Hessian functions for small functions. Compare the numerical Hessian with the analytic quadratic Hessian and inspect its eigenvalues with NumPy.
@@ -520,6 +703,14 @@ The Hessian term describes local curvature.
 ### 6.3 Why optimisation uses local models
 
 Gradient descent uses first-order information to select a descent direction. Newton-type methods use both gradient and Hessian information to construct a local quadratic model. A local approximation is not guaranteed to remain accurate far from its expansion point.
+
+### Worked example
+
+Use (f(x)=x^2) near (x=3). The function value is 9, the first derivative is 6, and the second derivative is 2. Move a small distance (h=0.1).
+
+The first-order approximation is (9+6(0.1)=9.6). The second-order approximation also includes (rac12(2)(0.1)^2=0.01), giving 9.61. The true value is (3.1^2=9.61).
+
+The example shows why curvature improves a local straight-line approximation.
 
 ### Practical activity
 
@@ -575,6 +766,16 @@ Mini-batches are common in large-scale learning because they balance computation
 
 Common criteria include maximum iteration count, small gradient norm, small change in loss or lack of improvement over a patience window. A small gradient norm is evidence of a stationary point, not by itself proof of a global minimum for a non-convex function.
 
+### Worked example
+
+Minimise (J(w)=(w-4)^2), starting with (w_0=0) and learning rate (alpha=0.1). The derivative is (J'(w)=2(w-4)). At zero, the gradient is -8. The update is:
+
+[
+w_1=0-0.1(-8)=0.8
+]
+
+The starting loss is 16. The new loss is ((0.8-4)^2=10.24), which is smaller. Subtracting a negative gradient moves the weight to the right, towards 4.
+
 ### Practical activity
 
 Train the same regression model with several learning rates. Plot the loss histories. Record convergence, update count and any divergence. Compare the learned parameters to a least-squares reference.
@@ -617,6 +818,12 @@ The least-squares Hessian is $A^TA/m$, which is positive semidefinite. This esta
 ### 8.4 Conditioning
 
 Even a convex objective can be difficult to optimise when curvature varies substantially by direction. Poor conditioning can make gradient descent zigzag and progress slowly. Scaling features and examining singular values can help diagnose this behaviour.
+
+### Worked example
+
+The function (f(x)=x^2) has second derivative 2, which is positive everywhere. Its graph is a bowl opening upward and its minimum at zero is also its global minimum. By contrast, (g(x)=-x^2) has second derivative -2 and opens downward.
+
+For a twice-differentiable function of one variable, a non-negative second derivative throughout an interval indicates convexity there. For multiple variables, the equivalent test uses the Hessian matrix and its eigenvalues.
 
 ### Practical activity
 
@@ -682,6 +889,12 @@ Inequality constraints introduce boundary conditions. The Karush-Kuhn-Tucker con
 
 A resource allocation plan might minimise travel cost subject to a total budget and minimum service coverage. A model might constrain coefficients to be non-negative where the application requires non-negative effects. Such constraints must be justified by the problem, not imposed merely because they are easy to code.
 
+### Worked example
+
+Minimise (f(x,y)=x^2+y^2) while requiring (x+y=2). The constraint says the chosen point must lie on a straight line. Without the constraint, the smallest value is at (0,0), but that point is not allowed because its coordinates sum to zero.
+
+On the allowed line, the symmetric point (1,1) gives (f=1+1=2). It is the constrained minimum. The constraint changes which points are eligible, so the best allowed point can differ from the unconstrained minimum.
+
 ### Practical activity
 
 Solve a two-variable quadratic objective under a linear equality constraint. Draw the feasible line, find the unconstrained minimum and then identify the constrained minimum using substitution or a Lagrangian.
@@ -746,6 +959,17 @@ $$
 $$
 
 A passing check does not prove every aspect of the model is correct. It checks consistency of the gradient and objective near the tested point.
+
+### Worked example
+
+Estimate the derivative of (f(x)=x^2) at x=3 using central difference with h=0.1:
+
+[
+rac{f(3+0.1)-f(3-0.1)}{2(0.1)}
+=rac{9.61-8.41}{0.2}=6
+]
+
+The exact derivative is (2x), which is also 6 at x=3. A numerical derivative uses nearby function values to approximate the slope. It is useful for checking code, but its accuracy depends on the step size and floating-point precision.
 
 ### Practical activity
 

@@ -1,5 +1,7 @@
 # Module 07 lessons: Model Evaluation and Validation
 
+> **New to this material?** Start with the [Beginner learning guide](../beginner-learning-guide.md) for help with mathematical notation, formulas, technical vocabulary and code examples.
+
 The goal of these lessons is to develop evaluation judgement. Every reported score is conditional on a question, a sample, a split strategy, a metric and a set of modelling decisions. A high score from an invalid experiment is not evidence of reliable deployment performance.
 
 Use the companion notebooks after reading each lesson. Keep a short evaluation log: write down the prediction unit, target, prediction time, split design, metric and limitations before running a model comparison.
