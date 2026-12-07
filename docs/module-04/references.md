@@ -43,7 +43,7 @@ Cohen, J. (1988). *Statistical Power Analysis for the Behavioral Sciences* (2nd 
 | 9 | Regression and association | [1], [2] |
 | 10 | Sampling design and statistical reasoning | [1], [2] |
 | 11 | Correlation, confounding and uncertainty | [1], [2] |
-| 12 | Multiple comparisons and statistical power | [1], [2], [3] |
+| 12 | Multiple comparisons and statistical power | [1], [2], [3], [4] |
 
 ## Audit note
 
