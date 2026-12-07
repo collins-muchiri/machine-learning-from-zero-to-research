@@ -31,6 +31,9 @@ flowchart TD
 
 ## Lesson 1. What machine learning is
 
+**Source basis:** [Mitchell (1997)](references.md#mitchell-1997); [Domingos (2012)](references.md#domingos-2012).
+
+
 **Objectives:** Define machine learning; identify task, experience, performance measure, model and learning procedure; explain why unseen-data evaluation matters.
 
 Imagine a regional organisation wants to estimate how many hygiene kits each service point may need next week. A fixed rule might send the same amount every week. A data-driven approach could learn a relationship between historical demand and factors such as service days, recent usage and calendar effects. The output is an estimate to support a planner, not an automatic instruction.
@@ -83,6 +86,9 @@ This example separates the task, data, score, model and fitting method. It also 
 
 ## Lesson 2. AI, machine learning, deep learning and statistical learning
 
+**Source basis:** [Mitchell (1997)](references.md#mitchell-1997); [Domingos (2012)](references.md#domingos-2012); [James et al. (2023)](references.md#james-2023).
+
+
 **Objectives:** Explain the relationships among these fields and identify the method behind examples.
 
 Artificial intelligence (AI) is the broad field concerned with systems that perform tasks associated with intelligent behaviour, including reasoning, planning, perception and language. Not every AI system learns from data. A rule engine, search algorithm or constraint solver can be an AI system without being an ML model.
@@ -123,6 +129,9 @@ One product can combine all four ideas. For example, an application might use a 
 ---
 
 ## Lesson 3. Learning paradigms
+
+**Source basis:** [Mitchell (1997)](references.md#mitchell-1997); [James et al. (2023)](references.md#james-2023).
+
 
 **Objectives:** Compare supervised, unsupervised, self-supervised and reinforcement learning, and identify the training signal each needs.
 
@@ -176,6 +185,9 @@ The key question is: **what signal teaches the method?** Labels, structure witho
 
 ## Lesson 4. Types of machine learning tasks
 
+**Source basis:** [James et al. (2023)](references.md#james-2023).
+
+
 **Objectives:** Distinguish regression, classification, ranking, clustering and generation by their outputs and evaluation needs.
 
 - **Regression** predicts a number, such as demand, travel time or energy use. MAE is in the original unit; RMSE penalises large errors more strongly.
@@ -211,6 +223,9 @@ The output you need determines the task. Naming the algorithm first can lead to 
 ---
 
 ## Lesson 5. The machine learning lifecycle
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [NIST AI RMF (2023)](references.md#nist-ai-rmf-2023).
+
 
 **Objectives:** Describe the lifecycle and explain why deployment does not end the work.
 
@@ -256,6 +271,9 @@ The order matters: a deployment decision should not be made before the team has 
 
 ## Lesson 6. Data, features, targets and leakage
 
+**Source basis:** [Domingos (2012)](references.md#domingos-2012); [James et al. (2023)](references.md#james-2023).
+
+
 **Objectives:** Identify observations, features, targets, labels and data splits; detect leakage.
 
 A dataset represents part of the world. Each row is an observation; the **unit of analysis** might be one delivery, person, facility-month, transaction or image. Each column is a variable. A **feature** is an input; the **target** is the outcome to predict. A data dictionary describes definitions, units, source, timing, allowed values and missing-value meaning.
@@ -299,6 +317,9 @@ A safe feature must be available at the moment the prediction would actually be 
 
 ## Lesson 7. Baselines, benchmarks and generalisation
 
+**Source basis:** [Domingos (2012)](references.md#domingos-2012); [James et al. (2023)](references.md#james-2023).
+
+
 **Objectives:** Explain baselines, generalisation, underfitting, overfitting and the no-free-lunch perspective.
 
 A **baseline** is a simple reference for judging whether extra complexity adds value. Regression may use the training mean or median. Classification may predict the most frequent class. An operational baseline can be the existing human process.
@@ -336,6 +357,9 @@ A candidate model must be evaluated on the same held-out weeks. Comparing its tr
 ---
 
 ## Lesson 8. Responsible machine learning
+
+**Source basis:** [NIST AI RMF (2023)](references.md#nist-ai-rmf-2023).
+
 
 **Objectives:** Identify key risks and propose practical safeguards throughout the lifecycle.
 
