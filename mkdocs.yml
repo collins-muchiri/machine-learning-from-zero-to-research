@@ -133,6 +133,14 @@ nav:
           - Case study: module-06/case-study.md
           - Assessment: module-06/assessment.md
           - Supervised learning project: module-06/project.md
+      - Module 07:
+          - Overview: module-07/index.md
+          - Lessons 1–12: module-07/lessons.md
+          - Worked examples: module-07/worked-examples.md
+          - Exercises and solutions: module-07/exercises-solutions.md
+          - Case study: module-07/case-study.md
+          - Assessment: module-07/assessment.md
+          - Evaluation capstone: module-07/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md

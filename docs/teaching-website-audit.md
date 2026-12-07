@@ -1,15 +1,15 @@
 # Teaching website audit
 
 **Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
-**Reviewed release:** `0be2989e6ba3431cbd743802fe4895571a339bed`  
+**Reviewed release:** `Module 07 release pending merge`  
 **Review date:** 7 December 2026  
 **Scope:** Curriculum map, module pages, lessons, examples, exercises, notebooks, datasets, reusable code, tests, navigation and deployment workflow.
 
 ## Executive finding
 
-The website is a working learning site for the first seven modules, not merely a syllabus. Those modules have dedicated teaching pages and practical assets. However, the full 29-module roadmap is not yet a complete course: Modules 07–28 currently appear as topic and lesson outlines in the curriculum pages. They do not yet have the equivalent module landing pages, full lesson guides, labs, answer keys, assessments and capstones.
+The website is a working learning site for the first eight modules, not merely a syllabus. Those modules have dedicated teaching pages and practical assets. However, the full 29-module roadmap is not yet a complete course: Modules 08–28 currently appear as topic and lesson outlines in the curriculum pages. They do not yet have the equivalent module landing pages, full lesson guides, labs, answer keys, assessments and capstones.
 
-The next development phase must convert those 22 outlines into complete teaching packages. The course should describe them as planned until that work is published.
+The next development phase must convert those 21 outlines into complete teaching packages. The course should describe them as planned until that work is published.
 
 ## Evidence by published module
 
@@ -22,12 +22,13 @@ The next development phase must convert those 22 outlines into complete teaching
 | 04 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, Bayesian capstone, three notebooks, probability utilities and tests | Previously the thinnest lesson guide relative to the rest of the foundation stage; expanded in this release and still requires lesson-to-notebook review |
 | 05 | 12 | Lesson guide, worked examples, exercise solutions, case study, assessment, data-investigation capstone, three notebooks, synthetic/raw datasets and tested pipeline code | Good end-to-end data workflow, provenance and reproducibility coverage |
 | 06 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, capstone, three notebooks, synthetic datasets and tested model utilities | Strong supervised-learning package with regression and classification work |
+| 07 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, three validation/evaluation notebooks, synthetic data generators, split/metric/calibration/bootstrap utilities and tests | Full evaluation package covering grouped and temporal validation, leakage, metrics, calibration, uncertainty and subgroup robustness |
 
-The first seven modules contain 75 sequenced lessons and 20 notebooks. The course also has reusable Python packages and unit tests for the principal practical modules.
+The first eight modules contain 87 sequenced lessons and 23 notebooks. The course also has reusable Python packages and unit tests for the principal practical modules.
 
 ## What works well
 
-- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–06.
+- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–07.
 - Module landing pages explain intended outcomes and study sequence.
 - Worked examples and answer keys support independent study.
 - Practical notebooks connect mathematical and conceptual material to executable work.
@@ -70,8 +71,8 @@ Every module also needs a clear assessment rubric and portfolio-ready evidence. 
 | Priority | Work | Completion evidence |
 |---|---|---|
 | 1 | Keep Modules 00–06 consistent and maintain their working examples, notebooks and tests | Strict docs build, passing tests, all notebooks execute |
-| 2 | Complete Module 07: Model Evaluation and Validation | Full lessons, leakage-safe validation labs, examples, exercises and solutions, assessment, capstone and tests |
-| 3 | Complete Modules 08–13: classical machine learning | Complete teaching package for every module, linked and tested |
+| 2 | Complete Module 08: Unsupervised Learning | Full lessons, leakage-safe validation labs, examples, exercises and solutions, assessment, capstone and tests |
+| 3 | Complete Modules 09–13: classical machine learning | Complete teaching package for every module, linked and tested |
 | 4 | Complete Modules 14–20: deep learning and modern model families | Theory-to-code lessons, suitable datasets, practical labs, evaluations and projects |
 | 5 | Complete Modules 21–23: engineering and deployment | Reproducible pipelines, APIs, Docker, CI/CD, benchmarking, monitoring and deployment assessments |
 | 6 | Complete Modules 24–28: advanced theory and research | Mathematical problem sets, paper-reading guides, reproduction projects and research-writing assessments |

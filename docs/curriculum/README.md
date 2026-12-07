@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–06 have published teaching packages. Modules 07–28 are roadmap outlines and are not yet complete teaching modules.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–07 have published teaching packages. Modules 08–28 are roadmap outlines and are not yet complete teaching modules.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -35,7 +35,7 @@ The roadmap contains 29 modules across six stages. **Modules 00–06 have publis
 | Module | Title | Main competency |
 |---:|---|---|
 | 06 | [Supervised Learning](classical-ml.md#module-06-supervised-learning) | Train regression and classification models |
-| 07 | [Model Evaluation and Validation](classical-ml.md#module-07-model-evaluation-and-validation) | Design valid experiments and evaluate models |
+| 07 | [Model Evaluation and Validation](../module-07/index.md) | Design valid experiments, prevent leakage and assess robustness |
 | 08 | [Unsupervised Learning](classical-ml.md#module-08-unsupervised-learning) | Discover structure in unlabelled data |
 | 09 | [Ensemble Learning](classical-ml.md#module-09-ensemble-learning) | Combine models and analyse ensemble behaviour |
 | 10 | [Advanced Statistical and Probabilistic Learning](classical-ml.md#module-10-advanced-statistical-and-probabilistic-learning) | Model uncertainty and probabilistic predictions |
@@ -44,6 +44,8 @@ The roadmap contains 29 modules across six stages. **Modules 00–06 have publis
 | 13 | [Causal Machine Learning](classical-ml.md#module-13-causal-machine-learning) | Distinguish prediction from causal reasoning |
 
 **Module 06:** [Twelve lessons, three executable notebooks, synthetic regression and classification datasets, model comparison utilities and a supervised-learning capstone](../module-06/index.md).
+
+**Module 07:** [Twelve lessons, three executable validation and evaluation notebooks, leakage-safe split utilities, metric and calibration functions, bootstrap uncertainty tools, synthetic grouped/time-indexed datasets and a model-evaluation capstone](../module-07/index.md).
 
 ## Stage 3: Deep learning and modern model families
 

@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Module 06 has a published teaching package. Modules 07–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+> **Teaching status:** Modules 06 and 07 have published teaching packages. Modules 08–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -38,21 +38,34 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 07: Model Evaluation and Validation
 
+**Status:** Published teaching package.  
+**Prerequisites:** Module 06: Supervised Learning.  
+**Duration:** Four weeks (40–48 hours).  
+**Purpose:** Design leakage-safe evaluation experiments that reflect the target deployment setting, and communicate performance, calibration, uncertainty and robustness honestly.
+
 ### Lessons
-1. Train, validation and test partitions
-2. Cross-validation and stratification
-3. Grouped, temporal and spatial validation
-4. Data leakage and target leakage
-5. Regression metrics and residual diagnostics
-6. Confusion matrix, precision, recall and F-scores
-7. ROC and precision-recall curves
-8. Calibration, proper scoring rules and threshold selection
-9. Bootstrap uncertainty and confidence intervals
-10. Error analysis, subgroup evaluation and robustness
+1. Evaluation goals, prediction units and generalisation
+2. Holdout design and the roles of train, validation and test sets
+3. K-fold, repeated and nested cross-validation
+4. Grouped, temporal and spatial validation
+5. Leakage mechanisms and safe preprocessing pipelines
+6. Regression metrics and residual diagnostics
+7. Classification metrics, ROC and precision-recall analysis
+8. Decision thresholds, costs and utility
+9. Probability calibration and proper scoring rules
+10. Bootstrap uncertainty and paired model comparison
+11. Subgroup robustness, sensitivity and distribution shift
+12. Reproducible evaluation reports and capstone defence
 
-**Lab:** Design different validation strategies for independent observations, repeated subjects and time-dependent data.
+**Practical notebooks:** Validation designs; metrics and calibration; robustness evaluation capstone.
 
-**Exit evidence:** A defensible evaluation plan that prevents leakage and reflects intended deployment.
+**Core methods:** KFold, StratifiedKFold, GroupKFold, TimeSeriesSplit, leakage-safe pipelines, MAE, RMSE, R-squared, precision, recall, specificity, F1, ROC-AUC, average precision, Brier score, log loss, reliability diagrams and bootstrap intervals.
+
+**Capstone:** Evaluate synthetic service-demand and referral-completion models under group-aware and future-period designs. Compare metrics, fit calibration without test leakage, choose thresholds on validation data, quantify uncertainty and investigate subgroup performance.
+
+**Teaching materials:** [Complete Module 07 lessons, worked examples, exercises, case study, assessment and capstone](../module-07/index.md).
+
+**Exit evidence:** A reproducible evaluation dossier with a justified split design, leakage audit, metric rationale, calibration analysis, uncertainty estimates, subgroup results and explicit limitations.
 
 ## Module 08: Unsupervised Learning
 
