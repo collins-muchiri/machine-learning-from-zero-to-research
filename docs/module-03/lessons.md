@@ -55,16 +55,154 @@ $$
 
 The loss function then maps a choice of parameters to a single number measuring prediction error.
 
-### 1.2 Function families
+### 1.2 Function families: what they are, where they come from and how to recognise them
 
-- Linear: $f(x)=ax+c$.
-- Quadratic: $f(x)=ax^2+bx+c$.
-- Polynomial: a finite sum of powers of the input.
-- Exponential: $f(x)=a^x$ for suitable $a$.
-- Logarithmic: the inverse of an exponential function.
-- Multivariable: $f(x_1,\\ldots,x_p)$, where several inputs affect one output.
+A **function** is a rule that takes an input and produces exactly one output for that input. Think of it as a machine: put a value in, apply the rule, and get a result.
 
-For a quadratic function, the coefficient of the squared term controls curvature. A positive coefficient opens upward; a negative coefficient opens downward.
+For example, the rule "multiply by 2, then add 3" is written:
+
+$$
+f(x)=2x+3
+$$
+
+Here, $x$ is the input, $f(x)$ is the output, 2 is the multiplier and 3 is added afterwards. If $x=4$, then $f(4)=2(4)+3=11$. A graph shows what happens to the output as the input changes.
+
+#### A. Linear functions
+
+**Meaning:** A linear relationship changes at a constant rate. Every one-unit increase in the input produces the same change in the output.
+
+A common form is:
+
+$$
+f(x)=mx+c
+$$
+
+- $x$ is the input.
+- $f(x)$ is the output.
+- $m$ is the slope or rate of change: how much the output changes when the input increases by one.
+- $c$ is the intercept: the output when the input is zero.
+
+**Where it comes from:** Suppose a programme spends KES 500 for every activity and also pays a fixed KES 2,000 setup cost. The variable cost is $500x$ and the fixed cost is 2,000. Add them to get $C(x)=500x+2000$. The formula is simply fixed amount plus constant cost per activity.
+
+**Worked example:** With 4 activities, $C(4)=500(4)+2000=4000$. One extra activity always adds KES 500.
+
+**How to recognise it:** The input appears only to power 1. Its graph is a straight line, and equal increases in $x$ produce equal changes in the output.
+
+**Terminology note:** In everyday machine-learning teaching, $mx+c$ is often called a linear model. Strictly, a mathematical linear function has no intercept and passes through the origin: $f(x)=mx$. The form $mx+c$ is an *affine* function. Both terms are common in books and software.
+
+#### B. Quadratic functions
+
+**Meaning:** A quadratic function contains an input squared, $x^2$:
+
+$$
+f(x)=ax^2+bx+c,\qquad a\ne0
+$$
+
+It describes a relationship whose rate of change changes steadily. Its graph is a U-shape or upside-down U, called a **parabola**.
+
+**Where it comes from:** Squaring appears when a quantity is multiplied by itself, such as the area of a square with side $x$: $A=x\times x=x^2$. It also appears in machine learning because squared prediction error is $(\hat y-y)^2$.
+
+**Worked example:** Let $f(x)=x^2-4x+3$.
+
+| Input $x$ | Calculation | Output |
+|---:|---|---:|
+| 0 | $0^2-4(0)+3$ | 3 |
+| 1 | $1^2-4(1)+3$ | 0 |
+| 2 | $2^2-4(2)+3$ | -1 |
+| 3 | $3^2-4(3)+3$ | 0 |
+| 4 | $4^2-4(4)+3$ | 3 |
+
+The output falls, reaches -1 at $x=2$, then rises. Because $a=1$ is positive, the parabola opens upward. If $a$ were negative, it would open downward.
+
+**How to recognise it:** Look for an $x^2$ term and no higher power such as $x^3$. If $a>0$, the graph opens upward and has a minimum. If $a<0$, it opens downward and has a maximum. A larger absolute value of $a$ makes the curve narrower.
+
+**How to find the turning point:** For $ax^2+bx+c$, the vertex input is $x=-b/(2a)$. Here, $a=1$ and $b=-4$, so $x=2$ and $f(2)=-1$. Later lessons derive turning points using derivatives; completing the square gives another derivation.
+
+#### C. Polynomial functions
+
+**Meaning:** A polynomial is a sum of terms in which the input is raised to non-negative whole-number powers and multiplied by constants.
+
+$$
+f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0
+$$
+
+Examples are $3x+2$, $x^2-4x+3$ and $2x^3-x+5$. Linear and quadratic functions are therefore special cases of polynomials.
+
+**Where it comes from:** Polynomials are built by adding and scaling powers of an input. They can represent straight trends, curves and more complex smooth shapes, while remaining relatively easy to calculate and differentiate.
+
+**How to recognise it:** Find the highest power of $x$. Power 1 is linear/affine, power 2 is quadratic, and power 3 is cubic. The input is not in an exponent: $x^2$ is polynomial, while $2^x$ is exponential.
+
+#### D. Exponential functions
+
+**Meaning:** In an exponential function, the input appears in the exponent:
+
+$$
+f(x)=a^x,\qquad a>0,\ a\ne1
+$$
+
+The base is repeatedly multiplied by itself. For example, $2^3=2\times2\times2=8$. When $x$ increases by one, the output is multiplied by 2, rather than having 2 added to it.
+
+**Where it comes from:** Exponential relationships describe repeated percentage growth or decay. If a quantity grows by 10% each period, multiply by $1.10$ each period. Starting at 100 gives $Q(t)=100(1.10)^t$.
+
+**Worked example:** $Q(0)=100$, $Q(1)=110$, and $Q(2)=121$. The increases are 10 and then 11 because each period adds 10% of the current amount.
+
+**How to recognise it:** The variable is in the exponent. For base $a>1$, it grows; for $0<a<1$, it decays.
+
+#### E. Logarithmic functions
+
+**Meaning:** A logarithm asks: "To what power must I raise the base to get this number?"
+
+$$
+y=\log_a(x)\quad\Longleftrightarrow\quad a^y=x
+$$
+
+For example, $\log_2(8)=3$ because $2^3=8$. A logarithm reverses exponentiation, so logarithmic and exponential functions are inverses.
+
+**Where it comes from:** It helps find how many repeated growth periods were needed to reach a value. Logarithms also turn multiplication into addition: $\log(ab)=\log(a)+\log(b)$ for positive inputs and a consistent base.
+
+**How to recognise it:** Look for $\log(x)$ or $\ln(x)$. For real-valued logarithms, the input must be positive. The graph of $\log_a(x)$ for $a>1$ increases slowly and passes through $(1,0)$.
+
+#### F. Multivariable functions
+
+**Meaning:** A multivariable function uses two or more inputs to calculate one output.
+
+$$
+C(q,d)=100q+20d+500
+$$
+
+Here, $q$ might be the number of activities and $d$ the number of delivery trips. Both affect total cost $C$.
+
+**Where it comes from:** Real decisions depend on several factors. A machine-learning prediction may use age, distance, price and previous activity together. We represent these inputs as $x_1,x_2,\ldots,x_p$ and write $f(x_1,x_2,\ldots,x_p)$.
+
+**How to recognise it:** More than one independent input appears. In a dataset, each row may contain several feature columns, which the model combines to produce one prediction.
+
+#### Quick comparison: identify the family
+
+| Expression | Family | Recognition clue |
+|---|---|---|
+| $3x+2$ | Linear/affine | Input to power 1 |
+| $x^2-4x+3$ | Quadratic | Highest power is 2 |
+| $2x^3-x+5$ | Polynomial (cubic) | Highest power is 3 |
+| $2^x$ | Exponential | Input is the exponent |
+| $\log_2(x)$ | Logarithmic | Log reverses exponentiation |
+| $3x+2y+5$ | Multivariable affine | Two inputs |
+
+#### Visual recognition guide
+
+~~~mermaid
+flowchart TD
+ A[Look at the function rule] --> B{Where is the input?}
+ B -->|Power 1| C[Linear or affine]
+ B -->|Power 2| D[Quadratic]
+ B -->|Several whole-number powers| E[Polynomial]
+ B -->|In the exponent| F[Exponential]
+ B -->|Inside log| G[Logarithmic]
+ B -->|Two or more inputs| H[Multivariable]
+~~~
+
+**Before moving on, ask:** What is the input? What is the output? Which operation is applied? What changes when the input increases by one? Can I calculate an output by hand and recognise the same relationship in a graph?
+
+**Machine-learning connection:** A model is a function. Linear regression combines features using a weighted sum; polynomial terms can represent curved relationships; exponential and logarithmic transformations can describe multiplicative patterns; and a loss function maps model parameters to a measure of error. Knowing the function family helps you understand which patterns a model can represent.
 
 ### 1.3 Limits
 
