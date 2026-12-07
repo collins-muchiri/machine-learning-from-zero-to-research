@@ -2,6 +2,8 @@
 
 Use this standard for every published lesson, worked example, diagram, notebook, dataset and research project. The goal is to let a learner identify the original source, locate the exact version used and understand what has been changed.
 
+The first-pass review of published Modules 00–10 is tracked in the [citation audit](citation-audit.md).
+
 ## 1. Cite claims where they appear
 
 Cite material claims close to the paragraph, equation, table or figure they support. Include a **References** section at the end of each substantial lesson or project page. Do not rely on a general reading list to support a specific technical claim.
