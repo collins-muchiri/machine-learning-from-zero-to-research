@@ -24,9 +24,9 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 
 ## Module 01: Python Programming for Machine Learning
 
-![Illustrative counts of quality issues before and after review.](assets/learning/module-01-quality-checks.svg)
+![Illustrative counts of flagged quality issues and the subset with a review action recorded.](assets/learning/module-01-quality-checks.svg)
 
-**What to notice:** Quality checks should be reported by rule. Missing values, duplicate identifiers and invalid values are different defects, and their counts may overlap.
+**What to notice:** Quality checks should be reported by rule. The actioned count is a subset of flagged issues, not a post-cleaning defect count. Missing values, duplicate identifiers and invalid values are different defects, and their counts may overlap.
 
 **Revision prompt:** Which checks would you run before joining a requests table to a site register?
 
