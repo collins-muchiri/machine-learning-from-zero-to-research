@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Six common function families</title>
+<desc id="desc">Six coordinate plots showing a linear function, upward-opening quadratic, cubic polynomial, exponential growth, logarithmic growth, and a plane representing a two-input function.</desc>
+<rect width="1200" height="680" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="600" y="42" text-anchor="middle" font-size="28" font-weight="700">Recognising common function families</text>
+<text x="600" y="72" text-anchor="middle" font-size="16">Each panel shows the general shape or input structure, not a universal scale.</text>
+</g>
+<g stroke="#94a3b8" stroke-width="2" fill="none">
+<path d="M80 280 H520 M300 105 V455"/><path d="M680 280 H1120 M900 105 V455"/>
+<path d="M80 600 H520 M300 425 V655"/><path d="M680 600 H1120 M900 425 V655"/>
+</g>
+<g stroke="#2563eb" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M110 400 L490 160"/>
+<path d="M120 165 Q300 520 480 165"/>
+<path d="M110 570 C200 570 235 620 300 600 C365 580 400 485 490 455"/>
+<path d="M710 430 C790 425 840 400 875 350 C910 300 950 220 1090 125"/>
+<path d="M710 445 C790 380 860 330 930 290 C1000 250 1050 220 1090 200"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="300" y="112" text-anchor="middle" font-size="22" font-weight="700">1. Linear / affine</text>
+<text x="300" y="475" text-anchor="middle" font-size="17">f(x) = mx + c</text>
+<text x="900" y="112" text-anchor="middle" font-size="22" font-weight="700">2. Quadratic</text>
+<text x="900" y="475" text-anchor="middle" font-size="17">f(x) = ax² + bx + c</text>
+<text x="300" y="510" text-anchor="middle" font-size="22" font-weight="700">3. Polynomial (illustrative cubic)</text>
+<text x="300" y="650" text-anchor="middle" font-size="17">f(x) = ax³ + bx² + cx + d</text>
+<text x="900" y="510" text-anchor="middle" font-size="22" font-weight="700">4. Exponential growth</text>
+<text x="900" y="650" text-anchor="middle" font-size="17">f(x) = aˣ, for a &gt; 1</text>
+<text x="600" y="675" text-anchor="middle" font-size="14">A logarithmic curve grows slowly and is the inverse of an exponential curve; a multivariable function has multiple inputs.</text>
+</g>
+</svg>
