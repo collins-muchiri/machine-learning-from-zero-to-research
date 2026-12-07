@@ -98,6 +98,14 @@ nav:
           - Case study: module-02/case-study.md
           - Assessment: module-02/assessment.md
           - NumPy linear algebra project: module-02/project.md
+      - Module 03:
+          - Overview: module-03/index.md
+          - Lessons 1–10: module-03/lessons.md
+          - Worked examples: module-03/worked-examples.md
+          - Exercises and solutions: module-03/exercises-solutions.md
+          - Case study: module-03/case-study.md
+          - Assessment: module-03/assessment.md
+          - Gradient descent project: module-03/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md

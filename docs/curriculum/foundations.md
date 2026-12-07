@@ -75,8 +75,8 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 ## Module 03: Calculus and Optimisation Foundations
 
-**Prerequisites:** Algebra, functions and introductory trigonometry.  
-**Purpose:** Understand how model parameters are adjusted to minimise objective functions.
+**Prerequisites:** Modules 00, 01 and 02; algebra, functions, vectors, matrices and least-squares regression.  
+**Purpose:** Understand how derivatives and gradients quantify changes in model error and how iterative optimisation uses this information to learn model parameters.
 
 ### Lessons
 1. Functions, limits and continuity
@@ -90,11 +90,13 @@ This stage builds the conceptual, computational and mathematical foundations use
 9. Constrained optimisation and Lagrange multipliers
 10. Numerical differentiation and gradient checking
 
-**Lab:** Implement gradient descent for a one-dimensional and a multivariable objective. Compare learning rates and convergence.
+**Practical notebooks:** Functions and derivatives; gradients and computational graphs; gradient descent and a NumPy linear regression capstone.
 
-**Assessment:** Derive gradients for simple loss functions and diagnose divergence or slow convergence.
+**Capstone:** Derive and implement linear regression loss and gradients, train with gradient descent, compare learning rates, verify the gradients numerically and benchmark against Module 02 least squares.
 
-**Exit evidence:** Explain the role of a gradient, learning rate and objective function in model training.
+**Assessment:** Mathematical derivations, optimisation diagnostics, convexity analysis, numerical gradient checking and a tested implementation.
+
+**Teaching materials:** [Complete Module 03 lessons, worked examples, exercises, assessment and NumPy project](../module-03/index.md).
 
 ## Module 04: Probability and Statistics
 
