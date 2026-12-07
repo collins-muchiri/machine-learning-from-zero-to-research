@@ -12,7 +12,7 @@ A case review classifies records as urgent with probability 0.2. What is the pro
 
 Use the screening example in the worked examples. Calculate the positive predictive value.
 
-**Solution:** P(+)=0.90(0.02)+0.05(0.98)=0.089. Therefore P(D|+)=0.018/0.089≈0.202.
+**Solution:** P(+)=0.90(0.02)+0.05(0.98)=0.067. Therefore P(D|+)=0.018/0.067≈0.269.
 
 ## Exercise 3: Distribution selection
 

@@ -8,11 +8,11 @@ Let D mean condition present and + mean positive result.
 
 P(D)=0.02, P(+|D)=0.90, and P(+|not D)=0.05.
 
-P(+)=0.90(0.02)+0.05(0.98)=0.089.
+P(+)=0.90(0.02)+0.05(0.98)=0.067.
 
-Therefore P(D|+)=0.90(0.02)/0.089 ≈ 0.202.
+Therefore P(D|+)=0.90(0.02)/0.067 ≈ 0.269.
 
-A positive result gives a posterior probability of about 20.2% in this hypothetical example. The result is not a diagnosis. The example illustrates why base rates matter.
+A positive result gives a posterior probability of about 26.9% in this hypothetical example. The result is not a diagnosis. The example illustrates why base rates matter.
 
 ## 2. Binomial probability
 
