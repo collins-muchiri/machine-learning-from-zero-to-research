@@ -1,0 +1,155 @@
+# Stage 2: Classical machine learning
+
+This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
+
+## Module 06: Supervised Learning
+
+**Prerequisites:** Modules 01–05.
+
+### Lessons
+1. Learning objectives, empirical risk and generalisation
+2. Linear regression and least squares
+3. Regularised regression: ridge, lasso and elastic net
+4. Logistic regression and probabilistic classification
+5. k-nearest neighbours
+6. Naive Bayes
+7. Decision trees
+8. Support vector machines and kernels
+9. Generalised linear models
+10. Calibration and decision thresholds
+
+**Lab:** Compare regression and classification baselines on public datasets. Explain model assumptions and inspect residuals or classification errors.
+
+**Exit evidence:** A model comparison report with justified metrics and a reproducible baseline.
+
+## Module 07: Model Evaluation and Validation
+
+### Lessons
+1. Train, validation and test partitions
+2. Cross-validation and stratification
+3. Grouped, temporal and spatial validation
+4. Data leakage and target leakage
+5. Regression metrics and residual diagnostics
+6. Confusion matrix, precision, recall and F-scores
+7. ROC and precision-recall curves
+8. Calibration, proper scoring rules and threshold selection
+9. Bootstrap uncertainty and confidence intervals
+10. Error analysis, subgroup evaluation and robustness
+
+**Lab:** Design different validation strategies for independent observations, repeated subjects and time-dependent data.
+
+**Exit evidence:** A defensible evaluation plan that prevents leakage and reflects intended deployment.
+
+## Module 08: Unsupervised Learning
+
+### Lessons
+1. Clustering objectives and distance functions
+2. k-means and its limitations
+3. Hierarchical clustering
+4. Density-based clustering
+5. Gaussian mixture models and expectation maximisation
+6. Principal component analysis
+7. Manifold learning and visualisation
+8. Anomaly and novelty detection
+9. Cluster validation and stability
+10. Interpretation and responsible use of discovered groups
+
+**Lab:** Compare clustering methods and evaluate stability, sensitivity and interpretability.
+
+**Exit evidence:** A clustering analysis that explains why discovered groups may not represent natural or meaningful categories.
+
+## Module 09: Ensemble Learning
+
+### Lessons
+1. Bias, variance and model diversity
+2. Bagging and bootstrap aggregation
+3. Random forests
+4. Extremely randomised trees
+5. Boosting principles
+6. Gradient boosting
+7. XGBoost, LightGBM and CatBoost concepts
+8. Stacking and blending
+9. Feature importance and permutation methods
+10. Ensemble calibration and computational trade-offs
+
+**Lab:** Compare a linear baseline, a single tree, a random forest and a boosting model.
+
+**Exit evidence:** Explain the performance, complexity and interpretability trade-offs in an ensemble comparison.
+
+## Module 10: Advanced Statistical and Probabilistic Learning
+
+### Lessons
+1. Generative and discriminative modelling
+2. Bayesian decision theory
+3. Naive Bayes and graphical model foundations
+4. Gaussian processes
+5. Hidden Markov models
+6. Latent-variable models
+7. Expectation maximisation in detail
+8. Probabilistic calibration and predictive uncertainty
+9. Conformal prediction foundations
+10. Model criticism and posterior predictive checks
+
+**Lab:** Produce probabilistic predictions and evaluate calibration and uncertainty.
+
+**Exit evidence:** Distinguish uncertainty about parameters, data and model specification.
+
+## Module 11: Advanced Optimisation
+
+### Lessons
+1. Numerical conditioning and stability
+2. Stochastic and mini-batch gradient descent
+3. Momentum and adaptive optimisers
+4. Learning-rate schedules and warm-up
+5. Coordinate descent and proximal methods
+6. Second-order optimisation
+7. Constrained and regularised optimisation
+8. Multi-objective optimisation
+9. Hyperparameter optimisation
+10. Reproducible optimisation experiments
+
+**Lab:** Compare optimisation algorithms on controlled objectives and a learning task.
+
+**Exit evidence:** Diagnose optimisation behaviour using loss curves, gradient norms and computational cost.
+
+## Module 12: Feature Engineering and Representation Learning
+
+### Lessons
+1. Feature types and domain-informed design
+2. Missing values and categorical encoding
+3. Scaling, transformations and discretisation
+4. Interaction and polynomial features
+5. Feature selection and regularisation
+6. Text and time-series feature construction
+7. Leakage-safe preprocessing pipelines
+8. Embeddings and learned representations
+9. Representation evaluation and drift
+10. Feature stores and reproducibility concepts
+
+**Lab:** Build a leakage-safe preprocessing and modelling pipeline.
+
+**Exit evidence:** Demonstrate that feature transformations are fitted only on training data and are reusable at inference time.
+
+## Module 13: Causal Machine Learning
+
+### Lessons
+1. Prediction versus causal inference
+2. Potential outcomes and treatment effects
+3. Directed acyclic graphs and causal assumptions
+4. Confounding, selection bias and collider bias
+5. Randomised experiments
+6. Matching and propensity scores
+7. Instrumental variables
+8. Difference-in-differences
+9. Regression discontinuity
+10. Heterogeneous treatment effects and causal forests
+11. Sensitivity analysis and unmeasured confounding
+12. Communicating causal limitations
+
+**Lab:** Analyse a carefully documented observational or experimental dataset. State the estimand and identification assumptions before fitting a model.
+
+**Exit evidence:** A causal analysis that separates observed association, model-based adjustment and defensible causal claims.
+
+## Stage 2 integrated project: Model selection under constraints
+
+Build a predictive system for a clearly defined task. Compare a simple baseline with at least two alternatives, choose a valid evaluation design, perform error analysis, assess calibration or uncertainty where appropriate, and explain deployment constraints. Include a model card or equivalent documentation.
