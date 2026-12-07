@@ -136,7 +136,7 @@ nav:
               - Case study: module-05/case-study.md
               - Assessment: module-05/assessment.md
               - Data investigation project: module-05/project.md
-      - Classical ML (Modules 06–08):
+      - Classical ML (Modules 06–09):
           - Module 06:
               - Overview: module-06/index.md
               - Lessons 1–12: module-06/lessons.md
@@ -161,6 +161,14 @@ nav:
               - Case study: module-08/case-study.md
               - Assessment: module-08/assessment.md
               - Unsupervised learning capstone: module-08/project.md
+          - Module 09:
+              - Overview: module-09/index.md
+              - Lessons 1–12: module-09/lessons.md
+              - Worked examples: module-09/worked-examples.md
+              - Exercises and solutions: module-09/exercises-solutions.md
+              - Case study: module-09/case-study.md
+              - Assessment: module-09/assessment.md
+              - Ensemble model-selection project: module-09/project.md
       - Future curriculum outlines:
           - Classical machine learning: curriculum/classical-ml.md
           - Deep learning: curriculum/deep-learning.md
