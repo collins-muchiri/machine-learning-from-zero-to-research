@@ -1,0 +1,144 @@
+# Stage 1: Orientation, programming and foundations
+
+This stage builds the conceptual, computational and mathematical foundations used throughout the course.
+
+## Module 00: Introduction to Machine Learning
+
+**Purpose:** Understand what machine learning can and cannot do, how learning problems are formulated and how evidence is used to evaluate systems.
+
+### Lessons
+1. What machine learning is: tasks, models, data and objectives
+2. AI, machine learning, deep learning and statistical learning
+3. Supervised, unsupervised, self-supervised and reinforcement learning
+4. Regression, classification, ranking, clustering and generation
+5. The ML lifecycle: problem framing to monitoring
+6. Data, labels, features, targets and leakage
+7. Baselines, benchmarks and the no-free-lunch perspective
+8. Responsible ML: privacy, fairness, safety, transparency and accountability
+
+**Lab:** Frame a real problem as an ML task. Define the unit of analysis, target, intended user, baseline and evaluation metric.
+
+**Assessment:** Explain when a rule-based system is preferable to ML and identify at least five risks in a proposed predictive system.
+
+**Exit evidence:** A one-page problem framing document with a testable objective and limitations.
+
+## Module 01: Python Programming for Machine Learning
+
+**Prerequisites:** None.  
+**Purpose:** Develop reliable programming skills for data analysis and model development.
+
+### Lessons
+1. Python installation, environments and notebooks
+2. Variables, types, operators and control flow
+3. Functions, scope, modules and packages
+4. Data structures: lists, tuples, sets and dictionaries
+5. Files, exceptions and context managers
+6. Object-oriented programming and data classes
+7. NumPy arrays, broadcasting and vectorisation
+8. pandas Series, DataFrames and data transformations
+9. Visualisation with Matplotlib
+10. Testing, debugging, logging and code organisation
+
+**Lab:** Build a reusable data quality and summary-report script.
+
+**Assessment:** Implement tested functions for missing-value summaries, type checks, descriptive statistics and export.
+
+**Exit evidence:** A small Python package with tests, README and reproducible environment.
+
+## Module 02: Linear Algebra for Machine Learning
+
+**Prerequisites:** Algebra and basic functions.  
+**Purpose:** Understand the geometry and computation behind data representations and many learning algorithms.
+
+### Lessons
+1. Scalars, vectors, matrices and tensors
+2. Vector operations, norms and distances
+3. Dot products, angles and projections
+4. Matrix operations and matrix multiplication
+5. Linear systems and rank
+6. Linear independence, bases and subspaces
+7. Eigenvalues and eigenvectors
+8. Singular value decomposition
+9. Positive semidefinite matrices and quadratic forms
+10. Geometric interpretation of linear transformations
+
+**Lab:** Implement vector operations and least-squares regression with NumPy, then inspect a low-rank approximation.
+
+**Assessment:** Solve small matrix problems by hand and verify results computationally.
+
+**Exit evidence:** Explain how matrix multiplication represents a linear transformation and why rank matters for learning.
+
+## Module 03: Calculus and Optimisation Foundations
+
+**Prerequisites:** Algebra, functions and introductory trigonometry.  
+**Purpose:** Understand how model parameters are adjusted to minimise objective functions.
+
+### Lessons
+1. Functions, limits and continuity
+2. Derivatives and rates of change
+3. Partial derivatives and gradients
+4. Chain rule and computational graphs
+5. Jacobians and Hessians
+6. Taylor approximation
+7. Gradient descent and learning rates
+8. Convexity and local versus global minima
+9. Constrained optimisation and Lagrange multipliers
+10. Numerical differentiation and gradient checking
+
+**Lab:** Implement gradient descent for a one-dimensional and a multivariable objective. Compare learning rates and convergence.
+
+**Assessment:** Derive gradients for simple loss functions and diagnose divergence or slow convergence.
+
+**Exit evidence:** Explain the role of a gradient, learning rate and objective function in model training.
+
+## Module 04: Probability and Statistics
+
+**Prerequisites:** Algebra and basic calculus recommended.  
+**Purpose:** Develop the language of uncertainty, sampling and statistical evidence.
+
+### Lessons
+1. Events, sample spaces and probability axioms
+2. Conditional probability and Bayes' theorem
+3. Independence and dependence
+4. Random variables and common distributions
+5. Expectation, variance and covariance
+6. Joint, marginal and conditional distributions
+7. Sampling, estimators and sampling distributions
+8. Law of large numbers and central limit theorem
+9. Confidence intervals and hypothesis testing
+10. Likelihood, maximum likelihood and Bayesian inference
+11. Correlation, confounding and uncertainty
+12. Multiple comparisons and statistical power
+
+**Lab:** Simulate sampling distributions and compare frequentist and Bayesian reasoning on a simple problem.
+
+**Assessment:** Interpret confidence intervals, p-values and posterior probabilities without conflating their meanings.
+
+**Exit evidence:** Produce a short statistical analysis with assumptions and uncertainty clearly stated.
+
+## Module 05: Data Science and Scientific Computing
+
+**Prerequisites:** Module 01 and introductory statistics.  
+**Purpose:** Build robust workflows for data acquisition, cleaning, exploration and communication.
+
+### Lessons
+1. Data formats, schemas and data provenance
+2. Data collection and sampling design
+3. Missingness mechanisms and missing-data strategies
+4. Duplicates, inconsistent values and outliers
+5. Exploratory data analysis
+6. Visualisation for comparison, distribution and relationships
+7. Data transformations and feature types
+8. Reproducible notebooks and scripts
+9. Data quality checks and validation
+10. Communicating findings and uncertainty
+
+**Lab:** Produce a reproducible exploratory analysis using a public, licensed dataset.
+
+**Assessment:** Submit a data dictionary, quality report, exploratory notebook and concise findings brief.
+
+**Exit evidence:** A documented dataset analysis that another learner can reproduce.
+
+## Stage 1 integrated project: Data investigation
+
+Select a public dataset with clear provenance and licence. Formulate a question, create a data dictionary, assess missingness and quality, perform exploratory analysis, visualise relevant patterns and write a limitations section. Do not infer causality from observational association.
