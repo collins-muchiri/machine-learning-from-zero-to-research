@@ -32,6 +32,9 @@ flowchart TD
 
 ## Lesson 1: Events, sample spaces and probability axioms
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
+
 ### Learning objectives
 - Define a random experiment, outcome, sample space and event.
 - Apply non-negativity, normalisation and additivity.
@@ -54,6 +57,9 @@ Define a sample space for a two-stage referral process: a case is received, then
 3. Explain why two overlapping categories cannot be added without accounting for their intersection.
 
 ## Lesson 2: Conditional probability and Bayes' theorem
+
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics).
+
 
 ### Learning objectives
 - Calculate conditional probability and use the multiplication rule.
@@ -82,6 +88,9 @@ Create the four cells of a confusion table for a hypothetical screening programm
 
 ## Lesson 3: Independence and dependence
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 ### Learning objectives
 - Distinguish independence from mutual exclusivity.
 - Test independence using joint and marginal probabilities.
@@ -104,6 +113,9 @@ Draw a directed acyclic graph connecting rainfall, road disruption, travel time 
 3. Give an example of a common cause that could create an observed association.
 
 ## Lesson 4: Random variables and common distributions
+
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
 
 ### Learning objectives
 - Distinguish discrete and continuous random variables.
@@ -136,6 +148,9 @@ Choose a variable from a service-delivery setting, state whether it is discrete 
 
 ## Lesson 5: Expectation, variance and covariance
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
+
 ### Learning objectives
 - Calculate and interpret expected value and variance.
 - Distinguish variance from standard deviation.
@@ -158,6 +173,9 @@ Compare two service centres with the same average daily demand but different var
 3. Does positive covariance prove that one variable causes another?
 
 ## Lesson 6: Joint, marginal and conditional distributions
+
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics).
+
 
 ### Learning objectives
 - Obtain marginal probabilities from a joint distribution.
@@ -182,6 +200,9 @@ Recreate the table in pandas, calculate row and column totals, then calculate ma
 
 ## Lesson 7: Sampling, estimators and sampling distributions
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
+
 ### Learning objectives
 - Distinguish a population parameter from a sample statistic.
 - Explain bias, variance, consistency and standard error.
@@ -205,6 +226,9 @@ Generate a synthetic population with different waiting-time distributions across
 
 ## Lesson 8: Law of Large Numbers and Central Limit Theorem
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
+
 ### Learning objectives
 - Explain the Law of Large Numbers and the Central Limit Theorem.
 - State why independence and finite-variance assumptions matter.
@@ -225,6 +249,9 @@ Use NumPy to draw repeated samples at n = 5, 30, 100 and 500 from a skewed synth
 3. Name two data problems that neither theorem automatically fixes.
 
 ## Lesson 9: Confidence intervals and hypothesis testing
+
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
 
 ### Learning objectives
 - Construct and interpret a confidence interval for a mean.
@@ -266,6 +293,9 @@ print({"mean": mean, "95_percent_interval": interval})
 
 ## Lesson 10: Likelihood, maximum likelihood and Bayesian inference
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 ### Learning objectives
 - Interpret likelihood as a function of parameters given observed data.
 - Explain maximum likelihood estimation.
@@ -290,6 +320,9 @@ Calculate a Beta-Binomial update by hand and verify it in the companion Bayesian
 
 ## Lesson 11: Correlation, confounding and uncertainty
 
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook).
+
+
 ### Learning objectives
 - Explain why association is not the same as causation.
 - Identify confounding, selection bias and measurement error.
@@ -312,6 +345,9 @@ Draw a causal diagram for training attendance, baseline capacity, case complexit
 3. What is the difference between an observed association and an identified causal effect?
 
 ## Lesson 12: Multiple comparisons and statistical power
+
+**Source basis:** [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook); [Benjamini and Hochberg (1995)](references.md#benjamini-hochberg-1995).
+
 
 ### Learning objectives
 - Explain family-wise error and false discovery rate.
