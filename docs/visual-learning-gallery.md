@@ -12,6 +12,8 @@ This gallery brings together the main teaching visuals from the published Module
 
 The diagrams in each module's lesson page show the reasoning sequence. The charts below provide a visual anchor for revision. Neither replaces the complete lesson notes, worked examples, exercises or assessment.
 
+<section class="visual-learning-card" markdown>
+
 ## Module 00: Introduction to Machine Learning
 
 ![Two common prediction tasks: regression produces a numeric estimate, while classification produces a class.](assets/learning/module-00-task-types.svg)
@@ -21,6 +23,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 **Revision prompt:** Could the same source table support two different prediction tasks? Define a different target for each.
 
 [Open the module notes](module-00/index.md) · [Read the lessons](module-00/lessons.md) · [Work through examples](module-00/worked-examples.md)
+
+</section>
+
+<section class="visual-learning-card" markdown>
 
 ## Module 01: Python Programming for Machine Learning
 
@@ -32,6 +38,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 
 [Open the module notes](module-01/index.md) · [Read the lessons](module-01/lessons.md) · [Run the data-quality project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/03_data_quality_project.ipynb)
 
+</section>
+
+<section class="visual-learning-card" markdown>
+
 ## Module 02: Linear Algebra for Machine Learning
 
 ![A synthetic point cloud with its first principal component aligned to the direction of greatest variance.](assets/learning/module-02-pca-directions.svg)
@@ -41,6 +51,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 **Revision prompt:** What information might be lost when observations are projected onto fewer components?
 
 [Open the module notes](module-02/index.md) · [Read the lessons](module-02/lessons.md) · [Run the PCA project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/06_regression_and_pca_project.ipynb)
+
+</section>
+
+<section class="visual-learning-card" markdown>
 
 ## Module 03: Calculus and Optimisation Foundations
 
@@ -52,6 +66,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 
 [Open the module notes](module-03/index.md) · [Read the lessons](module-03/lessons.md) · [Run the gradient descent project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/09_gradient_descent_linear_regression.ipynb)
 
+</section>
+
+<section class="visual-learning-card" markdown>
+
 ## Module 04: Probability and Statistics
 
 ![Binomial probability mass function for ten trials with a success probability of 0.30.](assets/learning/module-04-binomial-distribution.svg)
@@ -61,6 +79,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 **Revision prompt:** How would the distribution change if the number of trials increased while the success probability stayed the same?
 
 [Open the module notes](module-04/index.md) · [Read the lessons](module-04/lessons.md) · [Run the probability notebooks](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/tree/main/notebooks)
+
+</section>
+
+<section class="visual-learning-card" markdown>
 
 ## Module 05: Data Science and Scientific Computing
 
@@ -72,6 +94,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 
 [Open the module notes](module-05/index.md) · [Read the lessons](module-05/lessons.md) · [Run the reproducible pipeline](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/15_reproducible_scientific_data_pipeline.ipynb)
 
+</section>
+
+<section class="visual-learning-card" markdown>
+
 ## Module 06: Supervised Learning
 
 ![Two illustrative classes separated by a linear decision boundary.](assets/learning/module-06-classification-boundary.svg)
@@ -82,6 +108,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 
 [Open the module notes](module-06/index.md) · [Read the lessons](module-06/lessons.md) · [Run the supervised learning capstone](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/18_supervised_learning_capstone.ipynb)
 
+</section>
+
+<section class="visual-learning-card" markdown>
+
 ## Module 07: Model Evaluation and Validation
 
 ![Calibration diagram comparing an illustrative reliability curve to the ideal diagonal.](assets/learning/module-07-calibration-curve.svg)
@@ -91,6 +121,10 @@ The diagrams in each module's lesson page show the reasoning sequence. The chart
 **Revision prompt:** Why is a calibrated probability useful when decisions depend on risk or expected cost?
 
 [Open the module notes](module-07/index.md) · [Read the lessons](module-07/lessons.md) · [Run the calibration notebook](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/20_metrics_and_calibration.ipynb)
+
+</section>
+
+<section class="visual-learning-card" markdown>
 
 ## Module 08: Unsupervised Learning
 
@@ -112,3 +146,6 @@ For every module, finish with a four-line note:
 - **Next action:** Identify the next lesson, notebook or exercise that will close your biggest knowledge gap.
 
 Continue from [Module 00](module-00/index.md) in order, or use the [learning pathways](learning-pathways.md) to revisit prerequisites before advancing.
+
+</section>
+
