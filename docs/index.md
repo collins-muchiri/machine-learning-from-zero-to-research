@@ -34,8 +34,14 @@ Welcome to a free, open curriculum for learning machine learning through mathema
 
     ---
 
-    Learn [Python Programming for Machine Learning](module-01/index.md), from virtual environments and core syntax to NumPy, pandas, testing and a data-quality project.
+    Learn [Python Programming for Machine Learning](module-01/index.md), from environments and core syntax to NumPy, pandas, testing and a data-quality project.
 
+-   :material-math-integral: **Start Module 02**
+
+    ---
+
+    Study [Linear Algebra for Machine Learning](module-02/index.md), with NumPy implementations, regression, SVD and PCA.
+    
 </div>
 
 ## The learning cycle
@@ -61,6 +67,6 @@ flowchart LR
 
 ## Where to begin
 
-New to the field? Begin with [Module 00](module-00/index.md), then learn the programming foundations in [Module 01](module-01/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
+New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), then study [Linear Algebra in Module 02](module-02/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
 
 **Principle:** A model is not successful merely because it runs. It must be evaluated against a meaningful problem, tested with appropriate evidence and documented honestly.

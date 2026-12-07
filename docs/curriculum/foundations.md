@@ -42,38 +42,36 @@ This stage builds the conceptual, computational and mathematical foundations use
 10. Unit testing with pytest and maintainable code organisation
 11. Integrated data-quality validation and reporting workflow
 
-**Practical notebooks:** Python foundations; NumPy, pandas and visualisation; end-to-end data-quality audit.
-
 **Capstone:** Build a reusable data-quality audit toolkit that checks schema, missingness, duplicates, numeric ranges and approved categories; produces charts and a machine-readable report; preserves raw source data; and includes automated tests.
 
-**Assessment:** Implement tested functions for schema checks, missing-value profiling, duplicate-key detection, range validation, category validation and report export.
-
-**Exit evidence:** A reproducible Python package with tests, documentation, notebooks and a data-quality interpretation brief.
-
-**Teaching materials:** [Complete Module 01 lessons, notebooks, solutions and data-quality project](../module-01/index.md).
+**Teaching materials:** [Complete Module 01 lessons, notebooks, solutions and data-quality capstone](../module-01/index.md).
 
 ## Module 02: Linear Algebra for Machine Learning
 
-**Prerequisites:** Algebra and basic functions.  
-**Purpose:** Understand the geometry and computation behind data representations and many learning algorithms.
+**Prerequisites:** Modules 00 and 01; algebra and basic functions.  
+**Purpose:** Understand the geometry and computation behind data representations, regression and dimensionality reduction.
 
 ### Lessons
-1. Scalars, vectors, matrices and tensors
-2. Vector operations, norms and distances
-3. Dot products, angles and projections
-4. Matrix operations and matrix multiplication
-5. Linear systems and rank
-6. Linear independence, bases and subspaces
-7. Eigenvalues and eigenvectors
-8. Singular value decomposition
-9. Positive semidefinite matrices and quadratic forms
-10. Geometric interpretation of linear transformations
+1. Scalars, vectors, matrices and array shapes
+2. Vector operations, norms, distances and projections
+3. Dot products, angles and weighted sums
+4. Matrix operations, multiplication and linear transformations
+5. Tensors, reshaping, transposition, broadcasting and contractions
+6. Linear systems, rank, linear independence and least squares
+7. Eigenvalues, eigenvectors and symmetric covariance matrices
+8. Singular value decomposition and low-rank approximation
+9. Principal component analysis and dimensionality reduction
+10. Numerical conditioning, stability and ML applications
 
-**Lab:** Implement vector operations and least-squares regression with NumPy, then inspect a low-rank approximation.
+**Practical notebooks:** Vector and matrix operations; linear systems and decompositions; an integrated regression and PCA project.
 
-**Assessment:** Solve small matrix problems by hand and verify results computationally.
+**Capstone:** Implement reusable NumPy linear algebra utilities, fit a least-squares regression model, perform SVD-based PCA, compare low-rank reconstructions and document numerical limitations.
 
-**Exit evidence:** Explain how matrix multiplication represents a linear transformation and why rank matters for learning.
+**Assessment:** Solve small matrix problems by hand and verify computationally; implement regression and PCA; explain rank, residuals, singular values and explained variance.
+
+**Exit evidence:** A reproducible notebook or package that demonstrates linear regression and dimensionality reduction with documented mathematics, tests and interpretation.
+
+**Teaching materials:** [Complete Module 02 lessons, notebooks, worked examples and portfolio project](../module-02/index.md).
 
 ## Module 03: Calculus and Optimisation Foundations
 

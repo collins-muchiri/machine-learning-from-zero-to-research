@@ -34,6 +34,6 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/src
         run: |
           mkdir -p /tmp/course-notebooks
-          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb; do
+          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb notebooks/04_linear_algebra_basics.ipynb notebooks/05_linear_systems_eigen_svd.ipynb notebooks/06_regression_and_pca_project.ipynb; do
             jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 --output-dir=/tmp/course-notebooks "$notebook"
           done
