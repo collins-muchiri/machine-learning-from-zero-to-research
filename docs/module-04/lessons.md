@@ -346,7 +346,7 @@ Draw a causal diagram for training attendance, baseline capacity, case complexit
 
 ## Lesson 12: Multiple comparisons and statistical power
 
-**Source basis:** [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook); [Benjamini and Hochberg (1995)](references.md#benjamini-hochberg-1995).
+**Source basis:** [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook); [Benjamini and Hochberg (1995)](references.md#benjamini-hochberg-1995); [Cohen (1988)](references.md#cohen-power-1988).
 
 
 ### Learning objectives
