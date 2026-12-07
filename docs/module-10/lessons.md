@@ -213,6 +213,11 @@ Do not turn a model interval into a guaranteed operational range. Pair probabili
 
 **Practice:** Write a five-sentence uncertainty note for a decision-maker. Include what the model knows, what it does not know and what would trigger a reassessment.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
+
 ## Further study
 
 Continue with the [worked examples](worked-examples.md), [exercises and solutions](exercises-solutions.md), [case study](case-study.md), [assessment](assessment.md) and [portfolio project](project.md).
@@ -239,6 +244,3 @@ Continue with the [worked examples](worked-examples.md), [exercises and solution
 
 </div>
 
-**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
-
-**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
