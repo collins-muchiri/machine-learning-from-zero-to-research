@@ -9,7 +9,11 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import pytest
-from playwright.sync_api import Browser, sync_playwright
+
+try:
+    from playwright.sync_api import Browser, sync_playwright
+except ImportError:
+    pytest.skip("Install requirements-browser-tests.txt to run browser checks.", allow_module_level=True)
 
 SITE_DIR = Path(os.environ.get("COURSE_SITE_DIR", "/tmp/course-site")).resolve()
 SITE_PATHS = (
