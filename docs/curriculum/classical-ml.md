@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–09 have published teaching packages. Module 10 is in review with a complete draft teaching package; Modules 11–13 remain curriculum outlines only. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–10 have published teaching packages. Modules 11–13 remain curriculum outlines only. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -131,7 +131,7 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 10: Advanced Statistical and Probabilistic Learning
 
-**Status:** In review. See the [complete Module 10 teaching package](../module-10/index.md).  
+**Status:** Published teaching package. See the [complete Module 10 teaching package](../module-10/index.md).  
 **Prerequisites:** Modules 04, 06, 07 and 09.  
 **Duration:** Four weeks (40–48 hours).  
 **Purpose:** Estimate probability models, update beliefs with evidence, generate predictive distributions, evaluate calibration and communicate uncertainty.
