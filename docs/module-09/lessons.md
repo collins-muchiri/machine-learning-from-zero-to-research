@@ -4,6 +4,8 @@
 
 > **Beginner-first approach:** Every new term is introduced in plain language, connected to a problem, explained with a small example, and then linked to code. If a formula appears unfamiliar, consult the [beginner learning guide](../beginner-learning-guide.md).
 
+![Diagram comparing bagging, boosting and stacking, including independent fits, sequential corrections and out-of-fold meta-learning.](../assets/learning/module-09-ensemble-methods.svg)
+
 ## Visual roadmap
 
 ~~~mermaid
