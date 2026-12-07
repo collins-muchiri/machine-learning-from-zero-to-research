@@ -1,5 +1,7 @@
 # Stage 5: Advanced theory and research
 
+> **Teaching status:** Modules 24–28 are curriculum outlines only. Their complete lesson guides, research exercises, reproducibility projects and assessments are still to be developed. See the [development status](development-status.md).
+
 These modules are designed for advanced independent study. They introduce research-level ideas but do not substitute for supervised postgraduate training, a formal degree or specialist domain expertise.
 
 ## Module 24: Statistical Learning Theory

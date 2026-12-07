@@ -1,0 +1,57 @@
+# Curriculum development status
+
+The programme roadmap contains 29 modules. This page distinguishes material that learners can study now from module outlines that still need to be developed into teaching experiences.
+
+## Current release
+
+**Published teaching packages:** Modules 00–06 have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has received an additional lesson-guide expansion in this release; its supporting examples, exercises, notebooks and capstone should still be reviewed together as one learning path.
+
+**Roadmap outlines only:** Modules 07–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
+
+## Module-by-module status
+
+| Module | Topic | Status | Current evidence or next development requirement |
+|---:|---|---|---|
+| 00 | Introduction to Machine Learning | Teaching package published | Eight lessons, worked examples, quiz and answer key, case study, portfolio assignment and introductory notebooks |
+| 01 | Python Programming for Machine Learning | Teaching package published | Eleven lessons, three notebooks, worked examples, exercises and solutions, case study, assessment and tested data-quality project |
+| 02 | Linear Algebra for Machine Learning | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment, case study and NumPy project |
+| 03 | Calculus and Optimisation Foundations | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment and tested gradient-descent project |
+| 04 | Probability and Statistics | Published, improvement required | Twelve expanded lessons, examples, exercises and solutions, three notebooks, case study, Bayesian capstone and tested utilities; validate lesson-to-lab alignment during the next quality pass |
+| 05 | Data Science and Scientific Computing | Teaching package published | Twelve lessons, three notebooks, synthetic data, worked examples, exercises and solutions, tested data pipeline, case study and capstone |
+| 06 | Supervised Learning | Teaching package published | Twelve lessons, three notebooks, synthetic regression and classification datasets, tested model utilities, examples, exercises, assessment and capstone |
+| 07 | Model Evaluation and Validation | Roadmap outline only | Build lessons, validation-design labs, reusable evaluation examples, leakage exercises, solutions, assessment and capstone |
+| 08 | Unsupervised Learning | Roadmap outline only | Build clustering and dimensionality-reduction lessons, datasets, labs, stability exercises and assessment |
+| 09 | Ensemble Learning | Roadmap outline only | Build ensemble lessons, comparative experiments, model interpretation labs and project |
+| 10 | Advanced Statistical and Probabilistic Learning | Roadmap outline only | Build probabilistic modelling lessons, uncertainty labs, worked derivations and assessment |
+| 11 | Advanced Optimisation | Roadmap outline only | Build numerical optimisation lessons, controlled experiments, diagnostics and project |
+| 12 | Feature Engineering and Representation Learning | Roadmap outline only | Build preprocessing lessons, leakage-safe labs, feature-design case study and assessment |
+| 13 | Causal Machine Learning | Roadmap outline only | Build causal reasoning lessons, identification exercises, reproducible case study and safeguards |
+| 14 | Neural Network Foundations | Roadmap outline only | Build mathematics, backpropagation lessons, implementation labs, exercises and capstone |
+| 15 | Computer Vision | Roadmap outline only | Build image-data lessons, vision labs, datasets, evaluation tasks and project |
+| 16 | Sequence Models and Natural Language Processing | Roadmap outline only | Build sequence and language lessons, text-processing labs, model comparisons and assessment |
+| 17 | Generative Modelling | Roadmap outline only | Build generative-model lessons, sampling experiments, evaluation labs and project |
+| 18 | Reinforcement Learning | Roadmap outline only | Build agent-environment lessons, simulation labs, policy evaluation and capstone |
+| 19 | Graph Machine Learning | Roadmap outline only | Build graph representation lessons, graph-learning labs, datasets and assessment |
+| 20 | Multimodal Machine Learning | Roadmap outline only | Build modality-alignment lessons, fusion labs, evaluation and project |
+| 21 | Data Engineering for Machine Learning | Roadmap outline only | Build data-pipeline lessons, orchestration labs, quality gates and production project |
+| 22 | MLOps and Production Deployment | Roadmap outline only | Build deployment, monitoring, versioning, CI/CD and rollback teaching materials |
+| 23 | Model Compression and Inference Optimisation | Roadmap outline only | Build benchmarking, quantisation, serving labs, performance tests and deployment project |
+| 24 | Statistical Learning Theory | Roadmap outline only | Build generalisation theory lessons, derivations, simulations and problem sets |
+| 25 | Advanced Deep Learning Theory | Roadmap outline only | Build advanced theory lessons, mathematical exercises, paper discussions and research tasks |
+| 26 | Probabilistic and Information-Theoretic Learning | Roadmap outline only | Build information theory and probabilistic learning lessons, derivations and labs |
+| 27 | Advanced Research Frontiers | Roadmap outline only | Build guided literature reviews, reproducibility exercises and critical research briefs |
+| 28 | Research Methodology and Scientific Writing | Roadmap outline only | Build research-design lessons, writing workshops, reproducibility templates and final dissertation-style project |
+
+## Release evidence
+
+The Module 06 release was checked on 7 December 2026:
+
+- The test workflow completed successfully, including unit tests and execution of all 20 notebooks for Modules 00–06.
+- The GitHub Pages workflow completed successfully, including the strict MkDocs build and deployment.
+- The current published release is commit `0be2989e6ba3431cbd743802fe4895571a339bed`.
+
+See the [teaching website audit](../teaching-website-audit.md) for the findings and [module development standard](../module-development-standard.md) for the publication checklist.
+
+## Build order
+
+Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 07 is the next priority because it follows supervised learning and establishes sound evaluation practice for later modelling modules. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).

@@ -1,5 +1,7 @@
 # Stage 2: Classical machine learning
 
+> **Teaching status:** Module 06 has a published teaching package. Modules 07–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
 ## Module 06: Supervised Learning

@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The curriculum contains 29 modules across six stages. Modules 00 through 06 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
+The roadmap contains 29 modules across six stages. **Modules 00–06 have published teaching packages. Modules 07–28 are roadmap outlines and are not yet complete teaching modules.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
