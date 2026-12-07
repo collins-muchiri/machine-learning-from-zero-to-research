@@ -43,6 +43,7 @@ Every substantial lesson should include:
 - [ ] The change has a clear learning purpose.
 - [ ] Technical claims and references have been checked.
 - [ ] Code examples run or limitations are stated.
-- [ ] Links and navigation work.
+- [ ] Links and navigation work, including source references.
 - [ ] No credentials or restricted data are included.
-- [ ] The website builds successfully.
+- [ ] Layout is checked at phone, tablet and desktop widths; code and tables remain usable.
+- [ ] The website builds successfully and relevant automated tests pass.
