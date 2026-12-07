@@ -53,6 +53,12 @@ Welcome to a free, open curriculum for learning machine learning through mathema
     ---
 
     Study [Probability and Statistics](module-04/index.md), model uncertainty, simulate distributions and conduct statistical and Bayesian inference.
+
+-   :material-database-search: **Start Module 05**
+
+    ---
+
+    Learn [Data Science and Scientific Computing](module-05/index.md), acquire, validate, explore and communicate data through reproducible workflows.
     
 </div>
 
@@ -79,6 +85,6 @@ flowchart LR
 
 ## Where to begin
 
-New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
+New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md), followed by [Data Science and Scientific Computing in Module 05](module-05/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
 
 **Principle:** A model is not successful merely because it runs. It must be evaluated against a meaningful problem, tested with appropriate evidence and documented honestly.
