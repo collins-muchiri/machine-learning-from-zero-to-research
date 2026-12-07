@@ -277,6 +277,8 @@ You should now be able to explain the difference between bagging, random forests
 **Knowledge check:** Explain the central idea in your own words, identify one assumption, and state one limitation. What evidence would convince you that the method is useful on unseen data?
 
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
