@@ -191,7 +191,7 @@ Lower scores are better. Log loss penalises confident wrong predictions heavily.
 
 For regression, split conformal prediction uses separate training and calibration data. Fit a model on the training part. On the calibration part, calculate absolute residuals |y - prediction|. Choose a high quantile of these residuals and add/subtract it from a future point prediction.
 
-For n calibration residuals and target miscoverage α, use the ordered residual at rank ceil((n+1)(1-α)), capped at n. The resulting interval is [prediction - q, prediction + q].
+For n calibration residuals and target miscoverage α, use the ordered residual at the one-based rank ceil((n+1)(1-α)). If that rank is greater than n, the required order statistic is +∞, so set q=+∞ and return an unbounded interval. Do not cap the rank at n: doing so creates an artificially finite interval and can break the finite-sample coverage guarantee. Otherwise, q is the residual at the stated rank and the interval is [prediction - q, prediction + q].
 
 **Worked example:** Suppose sorted calibration residuals are [1, 1, 2, 2, 3, 4, 5, 6, 8]. For 80% target coverage, α=0.2 and rank=ceil(10×0.8)=8, so q=6. A prediction of 20 becomes [14,26].
 
