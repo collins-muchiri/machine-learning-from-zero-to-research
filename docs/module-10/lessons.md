@@ -28,6 +28,10 @@ A **probability distribution** assigns probabilities to possible outcomes. For a
 
 **Practice:** Change the probability of two requests to 0.4 and adjust the other probabilities so the total remains one. Recalculate the expected count.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 2. Likelihood: how data support parameter values
 
 A **parameter** is a fixed but unknown quantity in a model, such as the probability p that a request is completed on its first attempt. A **likelihood** measures how compatible observed data are with a proposed parameter value. It is not the probability that the parameter itself is true.
@@ -39,6 +43,10 @@ Suppose we observe 7 first-attempt completions in 10 independent cases. Under a 
 **Why log likelihood?** Products of many small probabilities can underflow numerically. Taking the logarithm turns products into sums and preserves which parameter value is best because logarithm is increasing.
 
 **Practice:** Calculate the log likelihood for p=0.7 and p=0.5. Explain why maximising the log likelihood gives the same answer as maximising the likelihood.
+
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 3. Maximum likelihood estimation
 
@@ -57,6 +65,10 @@ p-hat = s/n
 
 **Practice:** If 18 of 30 cases succeed, calculate the MLE. State the assumptions that make the calculation appropriate.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 4. Bayesian inference: prior, likelihood and posterior
 
 Bayesian inference updates a starting distribution for an unknown quantity using observed data. The **prior** represents uncertainty before the new data. The **likelihood** describes how the data relate to a proposed parameter. The **posterior** is the updated distribution after seeing the data.
@@ -73,6 +85,10 @@ A prior is not automatically subjective guesswork or objective truth. It must be
 
 **Practice:** Explain what would happen to the posterior if we observed 70 successes and 30 failures instead of 7 and 3.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 5. Beta-Binomial updating by hand
 
 The **Beta distribution** is a flexible probability distribution over a probability p between zero and one. It is useful as a prior for a Bernoulli success probability. The **Binomial distribution** models the number of successes in a fixed number of independent trials with the same success probability.
@@ -85,6 +101,10 @@ For a Beta(a,b) prior and s successes plus f failures, the posterior is Beta(a+s
 
 **Practice:** Start with Beta(1,1), observe 4 successes and 6 failures. Find the posterior parameters and mean.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 6. Posterior predictive distributions
 
 A parameter posterior describes uncertainty about a model parameter. A **posterior predictive distribution** describes uncertainty about a future observation after accounting for uncertainty in that parameter.
@@ -96,6 +116,10 @@ For several future trials, the predictive count follows a Beta-Binomial distribu
 **Worked example:** With posterior Beta(9,5), the probability that the next case succeeds is 9/14. This is a probability for a future outcome, not a claim that 64.3% of every small batch must succeed.
 
 **Practice:** Simulate 1,000 future batches using draws from the posterior. Compare the spread with a simulation that fixes p at 9/14.
+
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 7. Confidence intervals, credible intervals and prediction intervals
 
@@ -111,6 +135,10 @@ Prediction intervals are usually wider than intervals for a mean because an indi
 
 **Practice:** Write one sentence explaining each interval to a non-technical manager. Identify which interval answers "where might the next observation fall?"
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 8. Uncertainty: aleatoric and epistemic
 
 **Aleatoric uncertainty** is outcome variability that remains even if the model parameters were known. **Epistemic uncertainty** comes from limited knowledge, such as having too little training data or uncertainty about model parameters.
@@ -121,6 +149,10 @@ More data can often reduce epistemic uncertainty when the data are representativ
 
 **Practice:** Classify uncertainty from an unstable parameter estimate, a noisy measurement and an unexpected policy change. Explain why the third may be distribution shift rather than ordinary sampling noise.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 9. Probability calibration
 
 A classifier is **calibrated** when predictions made with probability near 0.8 correspond to events occurring about 80% of the time across comparable cases. Calibration concerns probability accuracy, not just ranking.
@@ -130,6 +162,10 @@ A classifier is **calibrated** when predictions made with probability near 0.8 c
 A **reliability diagram** groups predictions into bins and compares average predicted probability with observed event frequency. Bins with few observations have noisy estimates. Report bin counts and avoid treating a small sample as decisive.
 
 **Practice:** Compare a model's calibration curve with the diagonal reference line. State whether probabilities are too high or too low in each region.
+
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 10. Proper scoring rules: log loss and Brier score
 
@@ -145,6 +181,10 @@ Lower scores are better. Log loss penalises confident wrong predictions heavily.
 
 **Practice:** Calculate both scores for y=0 and p=0.3. Explain why p=0 or p=1 needs numerical care for log loss.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 11. Conformal prediction intervals
 
 **Conformal prediction** is a framework for producing prediction sets or intervals with a finite-sample coverage guarantee under exchangeability, a condition that broadly means the calibration examples and future example are drawn in a comparable, order-independent way.
@@ -159,6 +199,10 @@ The guarantee is marginal coverage under exchangeability, not guaranteed coverag
 
 **Practice:** Change α from 0.2 to 0.1. Explain why the interval should generally become wider.
 
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
+
 ## Lesson 12. Communicating uncertainty for decisions
 
 An uncertainty estimate is useful only when its meaning is communicated accurately. State the target, population, time period, method, interval type, coverage or probability interpretation, assumptions and known limitations.
@@ -172,4 +216,29 @@ Do not turn a model interval into a guaranteed operational range. Pair probabili
 ## Further study
 
 Continue with the [worked examples](worked-examples.md), [exercises and solutions](exercises-solutions.md), [case study](case-study.md), [assessment](assessment.md) and [portfolio project](project.md).
-\n## Continue through the course\n\n<div class="module-path-nav" markdown>\n\n<div markdown>\n\n<span class="path-label">PREVIOUS MODULE</span>\n\n[Module 09: Ensemble Learning](../module-09/index.md)\n\n</div>\n\n<div markdown>\n\n<span class="path-label">MODULE OVERVIEW</span>\n\n[Module 10 overview](index.md)\n\n</div>\n\n</div>\n
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 09: Ensemble Learning](../module-09/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">MODULE OVERVIEW</span>
+
+[Module 10 overview](index.md)
+
+</div>
+
+</div>
+
+**Guided practice:** Reproduce the worked example with a different set of small numbers. Write down your expected result before using the matching notebook, then compare the calculation and explain any difference.
+
+**Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
