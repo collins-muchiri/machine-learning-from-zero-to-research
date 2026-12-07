@@ -39,6 +39,12 @@ flowchart LR
 
 A data investigation begins with a question, not a chart or a tool. A clear plan identifies the intended decision, target population, unit of analysis, outcome variables, source systems and known constraints. A workflow should make it possible to trace every reported result to a source and transformation.
 
+**Worked example**
+
+**Worked example**
+
+A programme manager asks, "Which service categories have the highest monthly demand?" The question becomes an analysis plan only after the analyst defines the unit of analysis (one service request), the period (calendar month), the category field and the measure (count of requests). A useful output is a monthly count by category, accompanied by a completeness check for the date and category fields.
+
 **Practical task**
 
 A fictional programme manager asks: "Which service categories have the greatest demand, and how reliably are the records captured?" Write a one-page analysis plan. Define each term that needs a precise operational definition and list the data required.
@@ -60,6 +66,12 @@ A fictional programme manager asks: "Which service categories have the greatest 
 **Core ideas**
 
 CSV is portable but does not preserve rich data types. JSON supports nested structures. Excel workbooks may contain multiple sheets and formulas. Parquet is a columnar format suited to analytical workloads. SQLite stores relational tables in a local database. APIs provide programmatic access but require attention to authentication, pagination, rate limits, terms and timeouts.
+
+**Worked example**
+
+**Worked example**
+
+A CSV cell containing `2026-04-05` is initially read as text, while a JSON record may store a nested address object. Before comparing formats, load both into a common table, parse the date explicitly, flatten only the fields required for analysis, then compare row counts and data types. Equal row counts do not prove equal content.
 
 **Practical task**
 
@@ -85,6 +97,12 @@ Provenance answers where a dataset came from, who created it, when it was acquir
 
 Sensitive service records require data minimisation, access control, lawful authority, secure storage and careful disclosure review. Public availability does not automatically mean unrestricted reuse.
 
+**Worked example**
+
+**Worked example**
+
+A source file is acquired and its SHA-256 checksum is recorded as `hash_A`. After a documented transformation, the output checksum becomes `hash_B`. The different hashes establish that the files differ; they do not establish which file is correct. The provenance record should retain the source identity, access date, transformation script, parameters and output hash.
+
 **Practical task**
 
 Create a provenance register for the supplied synthetic records. Generate SHA-256 checksums and a JSON manifest. State explicitly that the records are synthetic and identify the reuse terms.
@@ -109,6 +127,12 @@ Create a provenance register for the supplied synthetic records. Generate SHA-25
 
 A schema describes structure and expected types. A data dictionary adds meaning, definitions, units, allowed values and missing-value conventions. A primary key identifies a record. A foreign key links a record to another table. Join cardinality matters: an unexpected many-to-many join can multiply rows and distort totals.
 
+**Worked example**
+
+**Worked example**
+
+The request table has three rows with site IDs A, B and A. The site register has two rows for A and one for B. A join produces four rows because each A request matches both site records. The output has more rows than the request input, revealing a broken many-to-one assumption. Resolve the duplicate site key before calculating totals.
+
 **Practical task**
 
 Inspect requests, sites and monthly stock tables. Document each table's grain, primary key, foreign key, units, allowed categories and key constraints. Validate that each request site exists in the site register.
@@ -130,6 +154,12 @@ Inspect requests, sites and monthly stock tables. Document each table's grain, p
 **Core ideas**
 
 Data quality is contextual. Completeness, uniqueness, validity, consistency, timeliness and integrity are related but distinct dimensions. A missing value is not necessarily zero. An outlier is not necessarily an error. A failed validation rule should be investigated and classified, not automatically deleted.
+
+**Worked example**
+
+**Worked example**
+
+A 250-row table has 12 missing service dates. Missing-date rate is 12 / 250 = 4.8%. Five rows have duplicate identifiers and eight have invalid categories. These issue counts may overlap, so they must not be added and reported as 25 distinct bad rows. Preserve a separate row-level flag for each rule.
 
 **Practical task**
 
@@ -153,6 +183,12 @@ Audit the synthetic requests table. Report missingness by column, duplicate rows
 **Core ideas**
 
 Cleaning should be explicit, reversible where possible and traceable. Preserve raw source files. Store a cleaned copy and record the rules applied. Deduplication requires a definition of what makes two records duplicates. Imputation requires a reasoned model of missingness and should not be treated as a purely mechanical step.
+
+**Worked example**
+
+**Worked example**
+
+A category field contains `"Food"`, `"food "` and `"FOOD"`. A documented normalisation step can trim whitespace and standardise case so all three map to `"Food"`. Keep the raw field, save the normalised field separately and record the mapping. Do not merge categories that differ in meaning merely because their spelling is similar.
 
 **Practical task**
 
@@ -178,6 +214,12 @@ Standardise service labels, parse dates, identify and remove duplicate request I
 
 EDA is a process for understanding a dataset and generating questions. It can reveal data issues, skewness, unusual patterns and relationships. Descriptive association does not establish causality. Summary statistics should be interpreted with the unit of analysis, missingness and observation period in view.
 
+**Worked example**
+
+**Worked example**
+
+Monthly request counts are [8, 9, 10, 11, 45]. The mean is 16.6, while the median is 10. The high final value pulls the mean upward. Report both summaries and inspect the observation before interpreting it as a demand surge; it may be a real event, a data-entry error or a change in reporting coverage.
+
 **Practical task**
 
 Summarise request counts and delivered quantities by service type, county and month. Compare mean, median and spread. Investigate any suspicious differences before drawing conclusions.
@@ -199,6 +241,12 @@ Summarise request counts and delivered quantities by service type, county and mo
 **Core ideas**
 
 Use histograms for distributions, box plots for spread and potential outliers, bar charts for category comparisons, line charts for ordered time and scatter plots for relationships between numerical variables. Avoid decorative 3D effects, truncated axes that exaggerate differences and colour choices that obscure meaning.
+
+**Worked example**
+
+**Worked example**
+
+To compare monthly demand, use a line chart because months are ordered in time. To compare total demand across service categories, use a bar chart. A histogram is appropriate for the distribution of request counts, while a scatter plot can show the relationship between two numerical measures. Label the period, units, population and denominator.
 
 **Practical task**
 
@@ -224,6 +272,12 @@ Vectorisation replaces Python-level loops with array operations implemented in o
 
 Chunking can reduce peak memory usage when processing files larger than available memory. A faster approach is not useful if it changes the result or makes the workflow harder to verify.
 
+**Worked example**
+
+**Worked example**
+
+For delivered quantities [10, 20, 30] and planned quantities [20, 25, 40], the delivery rates are [0.50, 0.80, 0.75]. A vectorised NumPy expression `delivered / planned` returns the same rates as a loop. Compare the outputs before benchmarking; a faster calculation with a different result is not an improvement.
+
 **Practical task**
 
 Compute delivered quantity rates using a loop and a vectorised NumPy expression. Compare outputs for equivalence, then measure timings on increasingly large synthetic arrays.
@@ -248,6 +302,12 @@ Compute delivered quantity rates using a loop and a vectorised NumPy expression.
 
 A reproducible workflow documents inputs, software versions, parameters and execution steps. Notebooks are useful for exploration and teaching but should not be the only implementation of a repeatable pipeline. Separate reusable logic into importable functions and keep configuration distinct from processing code.
 
+**Worked example**
+
+**Worked example**
+
+A reproducible analysis records Python and package versions, input file checksums, configuration, random seed and the command used to run the pipeline. A colleague can recreate the environment and execute the same command. The seed helps control random simulation, but it does not replace data provenance or dependency documentation.
+
 **Practical task**
 
 Move repeated cleaning and validation steps into a Python module. Add an execution guide, fixed random seed where simulation is used and a dependency file.
@@ -270,6 +330,12 @@ Move repeated cleaning and validation steps into a Python module. Add an executi
 
 A pipeline is a repeatable sequence of transformations from source to output. Each stage should have defined inputs, outputs and failure conditions. Unit tests check individual functions; integration tests check combined behaviour. Quality reports should show counts, exceptions and unresolved issues.
 
+**Worked example**
+
+**Worked example**
+
+A pipeline expects every `site_id` in the request table to exist in the site register. A validation test checks that the unmatched-key count is zero. When one request refers to site Z, the test fails with a clear message and the pipeline stops before producing a misleading aggregate. A quality report retains the offending key for investigation.
+
 **Practical task**
 
 Run the Module 05 service pipeline. Verify row counts, duplicate handling, join results, output files and provenance checksums. Add one new validation rule and a test for it.
@@ -291,6 +357,12 @@ Run the Module 05 service pipeline. Verify row counts, duplicate handling, join 
 **Core ideas**
 
 A useful report states the question, data sources, unit of analysis, methods, results and limitations. Every chart needs a clear message and context. Recommendations should be traceable to evidence. Distinguish what the data show from what the analyst infers.
+
+**Worked example**
+
+**Worked example**
+
+A one-page report might state: "The synthetic dataset contains 1,240 requests; 4.8% have no service date." That is an observation. "Date completeness should be checked before the monthly timeliness indicator is published" is a recommendation. Keep the two distinct and explain that the synthetic example does not describe a real programme.
 
 **Practical task**
 
