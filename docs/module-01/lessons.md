@@ -30,6 +30,9 @@ flowchart LR
 
 ## Lesson 1. Python installation, environments and notebooks
 
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial).
+
+
 **Objectives:** Explain the role of the Python interpreter; create an isolated environment; install packages; run a script and notebook.
 
 Python is an interpreted, general-purpose programming language. A Python program is a sequence of instructions executed by the interpreter. Libraries provide reusable functionality: NumPy supports numerical arrays, pandas supports labelled tabular data, Matplotlib supports visualisation, and pytest supports automated tests.
@@ -86,6 +89,9 @@ The printed path should point inside the project's `.venv` folder. This confirms
 ---
 
 ## Lesson 2. Syntax, variables, types and control flow
+
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial).
+
 
 **Objectives:** Use indentation, names, core types, expressions, conditional logic and loops.
 
@@ -150,6 +156,9 @@ The code works because Python stores values under names, evaluates the expressio
 
 ## Lesson 3. Built-in data structures
 
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial).
+
+
 **Objectives:** Select and transform lists, tuples, dictionaries and sets.
 
 A list is ordered and mutable. Use it for a sequence that may change:
@@ -213,6 +222,9 @@ Choose a data structure based on what the data represent and which operations yo
 
 ## Lesson 4. Functions, scope, modules and packages
 
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial).
+
+
 **Objectives:** Write reusable functions with clear interfaces, docstrings, return values and type hints.
 
 A function packages a task behind a name and parameter list. Functions reduce repetition, make logic testable and help separate concerns.
@@ -269,6 +281,9 @@ The function receives two arguments, checks that the denominator is valid, calcu
 
 ## Lesson 5. File handling and exceptions
 
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial).
+
+
 **Objectives:** Work safely with paths, text, CSV and JSON; use context managers and handle predictable errors.
 
 Files let a program persist data and exchange information with other tools. Use \`pathlib.Path\` to build paths portably rather than concatenating operating-system path separators manually.
@@ -322,6 +337,9 @@ The `with` block closes the file even if an error occurs. Catch `FileNotFoundErr
 ---
 
 ## Lesson 6. NumPy arrays and vectorised computation
+
+**Source basis:** [NumPy User Guide](references.md#numpy-user-guide).
+
 
 **Objectives:** Create arrays, inspect shape and dtype, index arrays, use broadcasting and perform vectorised numerical calculations.
 
@@ -384,6 +402,9 @@ The result is still three values and has shape `(3,)`. Check shapes before combi
 
 ## Lesson 7. pandas Series, DataFrames and data transformations
 
+**Source basis:** [pandas User Guide](references.md#pandas-user-guide).
+
+
 **Objectives:** Load tabular data, inspect it, select rows and columns, handle missing values, detect duplicates, transform columns, group records and join tables.
 
 A pandas Series is a one-dimensional labelled array. A DataFrame is a two-dimensional table with labelled rows and columns. DataFrames are widely used for tabular data preparation.
@@ -435,6 +456,9 @@ Do not replace the missing quantity with zero unless the data definition says th
 
 ## Lesson 8. Visualisation with Matplotlib
 
+**Source basis:** [Matplotlib Quick Start](references.md#matplotlib-quick-start).
+
+
 **Objectives:** Select a chart for a question, label it clearly and avoid misleading visual design.
 
 Visualisation helps identify distributions, anomalies, trends and relationships. It is part of data quality work because unexpected patterns can signal incorrect units, duplicated records, missing reporting periods or invalid values.
@@ -468,6 +492,9 @@ Every chart should state what is counted, the period, units and population. A ch
 ---
 
 ## Lesson 9. Debugging and defensive programming
+
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial); [pytest documentation](references.md#pytest-docs).
+
 
 **Objectives:** Interpret common exceptions; reproduce and isolate defects; use assertions and logging responsibly.
 
@@ -514,6 +541,9 @@ Do not patch the line blindly. Understand whether the input should be a number o
 
 ## Lesson 10. Unit testing and code organisation
 
+**Source basis:** [pytest documentation](references.md#pytest-docs).
+
+
 **Objectives:** Write small tests with pytest, separate implementation from tests and test both expected and invalid inputs.
 
 A unit test checks one small piece of behaviour independently. Tests make assumptions executable and reduce the chance that a future change silently breaks existing functionality.
@@ -551,6 +581,9 @@ The first test checks normal behaviour; the second checks a boundary condition. 
 ---
 
 ## Lesson 11. Integrated workflow: design a data-quality audit
+
+**Source basis:** [Python Tutorial (3.12)](references.md#python-tutorial); [NumPy User Guide](references.md#numpy-user-guide); [pandas User Guide](references.md#pandas-user-guide); [Matplotlib Quick Start](references.md#matplotlib-quick-start); [pytest documentation](references.md#pytest-docs).
+
 
 **Objectives:** Combine Python, NumPy, pandas, visualisation, exceptions and tests into a reproducible workflow.
 
