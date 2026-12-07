@@ -45,4 +45,4 @@ Strang, G., & Herman, E. J. (2016). *Calculus Volume 3*. OpenStax. <https://open
 
 ## Audit note
 
-The OpenStax book record and Springer DOI metadata were checked on 7 December 2026; the convex optimisation text is linked from the authors' Stanford page. Where a lesson uses a multivariable calculus theorem or convention not covered by Volume 1, add the relevant multivariable-volume section as a more specific citation during the next editorial pass.
+The OpenStax Volume 1 and Volume 3 book records, Springer DOI metadata and the authors' Stanford-hosted convex optimisation text were checked on 7 December 2026. Use Volume 3 for multivariable calculus topics; Volume 1 is not a sufficient source for partial derivatives, Jacobians or Hessians.
