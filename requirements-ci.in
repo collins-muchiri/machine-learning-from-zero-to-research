@@ -1,0 +1,4 @@
+# Single input for the Linux/Python 3.12 CI lock. Keep source ranges in the included files.
+-r requirements-dev.txt
+-r requirements.txt
+-r requirements-browser-tests.txt
