@@ -1,12 +1,14 @@
 # Complete curriculum
 
-The curriculum contains 29 modules across six stages. Each module will be expanded into lesson notes, visual explanations, worked examples, labs, assessments and projects. This index is the authoritative module catalogue.
+The curriculum contains 29 modules across six stages. Each module is being expanded into full lessons, visual explanations, worked examples, labs, assessments and projects.
 
 ## Stage 0: Orientation
 
 | Module | Title | Main competency |
 |---:|---|---|
-| 00 | [Introduction to Machine Learning](foundations.md#module-00-introduction-to-machine-learning) | Frame ML problems and understand the workflow |
+| 00 | [Introduction to Machine Learning](../module-00/index.md) | Frame ML problems, understand the workflow and evaluate evidence |
+
+**Module 00 is available as a complete teaching unit:** [open the lessons and practical materials](../module-00/index.md).
 
 ## Stage 1: Programming and mathematical foundations
 
@@ -63,14 +65,4 @@ The curriculum contains 29 modules across six stages. Each module will be expand
 
 ## Standard module deliverables
 
-Each full module is expected to provide:
-- Module overview, objectives and prerequisites
-- Sequenced lessons and conceptual notes
-- Mathematical derivations and visual explanations
-- Worked examples and annotated implementations
-- Guided and independent labs
-- Knowledge checks and practical assessment
-- A real-world case study
-- Further reading and a module completion checklist
-
-The module pages currently provide the scope and learning outcomes. Detailed lesson materials and executable labs are added in implementation batches.
+Full modules include objectives, prerequisite guidance, sequenced lessons, mathematics and visual explanations, annotated implementations, practical labs, knowledge checks, assessment criteria, case studies and further reading. Module 00 is the reference implementation for this teaching format.

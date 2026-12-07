@@ -43,6 +43,8 @@ markdown_extensions:
   - def_list
   - footnotes
   - md_in_html
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
@@ -58,6 +60,10 @@ markdown_extensions:
   - toc:
       permalink: true
 
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
 nav:
   - Home: index.md
   - Start here:
@@ -69,6 +75,13 @@ nav:
   - Curriculum:
       - Curriculum overview: curriculum/README.md
       - Foundations: curriculum/foundations.md
+      - Module 00:
+          - Overview: module-00/index.md
+          - Lessons 1–8: module-00/lessons.md
+          - Worked examples: module-00/worked-examples.md
+          - Case study: module-00/case-study.md
+          - Assessment: module-00/assessment.md
+          - Portfolio assignment: module-00/portfolio.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md
