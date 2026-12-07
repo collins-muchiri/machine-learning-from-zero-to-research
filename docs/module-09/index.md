@@ -2,6 +2,8 @@
 
 ## Why this module matters
 
+> New to machine learning? Use the [Beginner learning guide](../beginner-learning-guide.md) alongside these lessons.
+
 A single model is one way of looking at a problem. An **ensemble** combines predictions from several models so that the combined decision can be more accurate, stable or robust than an individual model. Ensembles are widely used for tabular prediction, but they are not automatically better: they can cost more to train and serve, be harder to explain, and still fail when their component models make similar errors.
 
 This module teaches the ideas from first principles. You will build a simple baseline, compare individual learners with ensembles, inspect diversity, evaluate feature importance and make a justified model choice.
@@ -57,3 +59,26 @@ See [lessons](lessons.md), [worked examples](worked-examples.md), [exercises and
 ## Responsible-use note
 
 Feature importance is not causality. Ensemble predictions can encode historical bias, reflect data leakage or become unstable under distribution shift. Never interpret a high feature-importance score as proof that changing that feature will change the outcome. Document intended use, limitations, subgroup performance and operational costs.
+
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT DEVELOPMENT STAGE</span>
+
+[Module 10: Advanced Statistical and Probabilistic Learning](../curriculum/classical-ml.md#module-10-advanced-statistical-and-probabilistic-learning)
+
+</div>
+
+</div>
