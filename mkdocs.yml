@@ -106,6 +106,14 @@ nav:
           - Case study: module-03/case-study.md
           - Assessment: module-03/assessment.md
           - Gradient descent project: module-03/project.md
+      - Module 04:
+          - Overview: module-04/index.md
+          - Lessons 1–12: module-04/lessons.md
+          - Worked examples: module-04/worked-examples.md
+          - Exercises and solutions: module-04/exercises-solutions.md
+          - Case study: module-04/case-study.md
+          - Assessment: module-04/assessment.md
+          - Probabilistic modelling project: module-04/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md

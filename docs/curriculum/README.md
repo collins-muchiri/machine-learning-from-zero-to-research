@@ -17,6 +17,7 @@ The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 
 | 01 | [Python Programming for Machine Learning](../module-01/index.md) | Write, test and organise Python data workflows |
 | 02 | [Linear Algebra for Machine Learning](../module-02/index.md) | Represent data, solve systems, fit linear models and reduce dimensions |
 | 03 | [Calculus and Optimisation Foundations](../module-03/index.md) | Derive derivatives and gradients, optimise objectives and train models |
+| 04 | [Probability and Statistics](../module-04/index.md) | Reason about uncertainty, distributions, sampling and inference |
 | 04 | [Probability and Statistics](foundations.md#module-04-probability-and-statistics) | Reason about uncertainty and inference |
 | 05 | [Data Science and Scientific Computing](foundations.md#module-05-data-science-and-scientific-computing) | Prepare, inspect and communicate data |
 
@@ -25,6 +26,8 @@ The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 
 **Module 02:** [Ten lessons, three notebooks, mathematical worked examples, assessments and NumPy regression/PCA project](../module-02/index.md).
 
 **Module 03:** [Ten lessons, three notebooks, worked examples, exercises, assessments and a tested NumPy gradient descent implementation](../module-03/index.md).
+
+**Module 04:** [Twelve lessons, three notebooks, statistical inference, Bayesian modelling and a probabilistic service-demand capstone](../module-04/index.md).
 
 ## Stage 2: Classical machine learning
 
