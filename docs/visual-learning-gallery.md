@@ -1,6 +1,21 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from the published Modules 00–08. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together the main teaching visuals from the published Modules 00–09. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+
+
+<section class="visual-learning-card" markdown>
+
+## Module 09: Ensemble Learning
+
+![Diagram comparing bagging, boosting and stacking, including independent fits, sequential corrections and out-of-fold meta-learning.](assets/learning/module-09-ensemble-methods.svg)
+
+**What to notice:** Bagging fits learners independently and aggregates their predictions. Boosting fits learners sequentially to improve the current model. Stacking learns how to combine base-model predictions, using out-of-fold predictions to avoid leakage.
+
+**Revision prompt:** Which ensemble approach would you test when one decision tree is unstable? What evidence would show that combining models genuinely helped?
+
+[Open the module notes](module-09/index.md) · [Read the lessons](module-09/lessons.md) · [Run the ensemble capstone](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/27_ensemble_capstone.ipynb)
+
+</section>
 
 ## How to use the visuals
 
