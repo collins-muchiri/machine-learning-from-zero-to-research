@@ -66,6 +66,7 @@ flowchart TD
 
 - [Full lessons 1–8](lessons.md)
 - [Python and mathematics worked examples](worked-examples.md)
+- [Exercises and worked solutions](exercises-solutions.md)
 - [Case study: forecasting essential supply demand](case-study.md)
 - [Quiz, answer key and marking rubric](assessment.md)
 - [Portfolio assignment](portfolio.md)

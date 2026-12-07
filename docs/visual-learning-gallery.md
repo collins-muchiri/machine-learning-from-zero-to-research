@@ -1,0 +1,114 @@
+# Visual learning gallery
+
+This gallery brings together the main teaching visuals from the published Modules 00–08. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+
+## How to use the visuals
+
+1. Read the title and caption first. Check whether the graphic uses illustrative or synthetic data.
+2. Read both axes, units, labels and legend. Never interpret a chart from its shape alone.
+3. Describe one pattern in plain language.
+4. State one limitation or modelling assumption.
+5. Open the linked lesson and notebook to reproduce the result or test a variation.
+
+The diagrams in each module's lesson page show the reasoning sequence. The charts below provide a visual anchor for revision. Neither replaces the complete lesson notes, worked examples, exercises or assessment.
+
+## Module 00: Introduction to Machine Learning
+
+![Two common prediction tasks: regression produces a numeric estimate, while classification produces a class.](assets/learning/module-00-task-types.svg)
+
+**What to notice:** The target determines the task. A numerical count is a regression target; a category such as completed or not completed is a classification target.
+
+**Revision prompt:** Could the same source table support two different prediction tasks? Define a different target for each.
+
+[Open the module notes](module-00/index.md) · [Read the lessons](module-00/lessons.md) · [Work through examples](module-00/worked-examples.md)
+
+## Module 01: Python Programming for Machine Learning
+
+![Illustrative counts of quality issues before and after review.](assets/learning/module-01-quality-checks.svg)
+
+**What to notice:** Quality checks should be reported by rule. Missing values, duplicate identifiers and invalid values are different defects, and their counts may overlap.
+
+**Revision prompt:** Which checks would you run before joining a requests table to a site register?
+
+[Open the module notes](module-01/index.md) · [Read the lessons](module-01/lessons.md) · [Run the data-quality project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/03_data_quality_project.ipynb)
+
+## Module 02: Linear Algebra for Machine Learning
+
+![A synthetic point cloud with its first principal component aligned to the direction of greatest variance.](assets/learning/module-02-pca-directions.svg)
+
+**What to notice:** Principal components are directions in the transformed coordinate system. The first component captures the largest variance direction in this example; that does not make it a causal explanation.
+
+**Revision prompt:** What information might be lost when observations are projected onto fewer components?
+
+[Open the module notes](module-02/index.md) · [Read the lessons](module-02/lessons.md) · [Run the PCA project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/06_regression_and_pca_project.ipynb)
+
+## Module 03: Calculus and Optimisation Foundations
+
+![A quadratic loss curve showing gradient descent steps toward a lower-loss region.](assets/learning/module-03-gradient-descent.svg)
+
+**What to notice:** The gradient gives the local direction of steepest increase. Gradient descent subtracts a learning-rate-scaled gradient to move toward lower loss.
+
+**Revision prompt:** What could happen if the learning rate is too large or too small?
+
+[Open the module notes](module-03/index.md) · [Read the lessons](module-03/lessons.md) · [Run the gradient descent project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/09_gradient_descent_linear_regression.ipynb)
+
+## Module 04: Probability and Statistics
+
+![Binomial probability mass function for ten trials with a success probability of 0.30.](assets/learning/module-04-binomial-distribution.svg)
+
+**What to notice:** The most likely count is not the only possible count. The distribution represents uncertainty across a set of outcomes; the expected count is three.
+
+**Revision prompt:** How would the distribution change if the number of trials increased while the success probability stayed the same?
+
+[Open the module notes](module-04/index.md) · [Read the lessons](module-04/lessons.md) · [Run the probability notebooks](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/tree/main/notebooks)
+
+## Module 05: Data Science and Scientific Computing
+
+![Illustrative counts of rows flagged by four data-quality rules in a synthetic dataset.](assets/learning/module-05-quality-profile.svg)
+
+**What to notice:** A record may fail more than one rule. Do not add issue counts and call the result a unique number of defective rows unless overlap has been checked.
+
+**Revision prompt:** What denominator, definition and overlap note should accompany a data-quality percentage?
+
+[Open the module notes](module-05/index.md) · [Read the lessons](module-05/lessons.md) · [Run the reproducible pipeline](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/15_reproducible_scientific_data_pipeline.ipynb)
+
+## Module 06: Supervised Learning
+
+![Two illustrative classes separated by a linear decision boundary.](assets/learning/module-06-classification-boundary.svg)
+
+**What to notice:** A classifier divides feature space into predicted regions. A visually clean boundary on training examples is not proof of generalisation.
+
+**Revision prompt:** What happens to false positives and false negatives when the decision threshold changes?
+
+[Open the module notes](module-06/index.md) · [Read the lessons](module-06/lessons.md) · [Run the supervised learning capstone](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/18_supervised_learning_capstone.ipynb)
+
+## Module 07: Model Evaluation and Validation
+
+![Calibration diagram comparing an illustrative reliability curve to the ideal diagonal.](assets/learning/module-07-calibration-curve.svg)
+
+**What to notice:** Calibration compares predicted probabilities with observed event frequencies. A model can rank cases reasonably well and still produce probabilities that are systematically too high or too low.
+
+**Revision prompt:** Why is a calibrated probability useful when decisions depend on risk or expected cost?
+
+[Open the module notes](module-07/index.md) · [Read the lessons](module-07/lessons.md) · [Run the calibration notebook](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/20_metrics_and_calibration.ipynb)
+
+## Module 08: Unsupervised Learning
+
+![Three illustrative clusters with isolated observations that may be treated as noise.](assets/learning/module-08-cluster-structure.svg)
+
+**What to notice:** Discovered groups depend on the selected features, distance measure, scaling and algorithm. Isolated observations are not automatically data errors.
+
+**Revision prompt:** How could the same observations be grouped differently by K-means and DBSCAN?
+
+[Open the module notes](module-08/index.md) · [Read the lessons](module-08/lessons.md) · [Run the clustering notebook](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/22_clustering_methods.ipynb)
+
+## A final revision routine
+
+For every module, finish with a four-line note:
+
+- **Concept:** Explain the central idea without copying the definition.
+- **Evidence:** Record the example, calculation or plot that supports your understanding.
+- **Assumption:** Name one assumption or condition that could change the result.
+- **Next action:** Identify the next lesson, notebook or exercise that will close your biggest knowledge gap.
+
+Continue from [Module 00](module-00/index.md) in order, or use the [learning pathways](learning-pathways.md) to revisit prerequisites before advancing.

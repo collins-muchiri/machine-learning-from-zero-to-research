@@ -64,7 +64,7 @@ Project datasets must have documented provenance, licensing and permitted use. N
 
 ## Website
 
-The course website is built with MkDocs Material and published using GitHub Actions. Its navigation is generated from the curriculum so that lesson notes, labs, diagrams and assessments can be browsed in one place.
+The course website is built with MkDocs Material and published using GitHub Actions. Its navigation is generated from the curriculum so that lesson notes, labs, diagrams and assessments can be browsed in one place. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for an accessible revision view of the first nine modules.
 
 ## Repository structure
 

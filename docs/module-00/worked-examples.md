@@ -86,3 +86,37 @@ print(classification_metrics(truth, predictions, positive_label=1))
 2. Precision=18/24=0.75; recall=18/20=0.90.  
 3. Each person's patterns may appear in both sets; the model can exploit person-specific signals.  
 4. Future observations should not influence the model-selection process for predicting the future.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Build and score a simple baseline
+
+A team wants to forecast weekly requests. The training observations are 10, 12, 14 and 16 requests. A mean baseline predicts the training mean for every future week.
+
+1. Calculate the mean: (10 + 12 + 14 + 16) / 4 = 13.
+2. Predict 13 for each of the four observations in this teaching example.
+3. Calculate absolute errors: |10 - 13| = 3, |12 - 13| = 1, |14 - 13| = 1 and |16 - 13| = 3.
+4. Calculate mean absolute error: (3 + 1 + 1 + 3) / 4 = 2 requests.
+
+The baseline is not expected to understand seasonality or site differences. Its purpose is to set a transparent reference. A complex model should be compared with this baseline using the same prediction task and evaluation data.
+
+**Check:** If the fitted model has MAE 2.4 on the same evaluation records, has it improved on the baseline? No. The lower baseline MAE is better.
+
+### Walkthrough B: Interpret a confusion matrix
+
+A classifier marks 50 cases for review. It correctly identifies 18 positive cases, incorrectly marks 6 negative cases as positive, misses 2 positive cases and correctly rejects 24 negative cases.
+
+| Quantity | Count |
+|---|---:|
+| True positive (TP) | 18 |
+| False positive (FP) | 6 |
+| False negative (FN) | 2 |
+| True negative (TN) | 24 |
+
+Precision = TP / (TP + FP) = 18 / 24 = 0.75. Three quarters of flagged cases are positive. Recall = TP / (TP + FN) = 18 / 20 = 0.90. The model finds nine tenths of all positive cases. Accuracy = (TP + TN) / 50 = 42 / 50 = 0.84.
+
+High recall does not remove the need to examine false positives. In a real workflow, the cost of a missed case, the capacity for review and the consequences for people must be considered before choosing a threshold.
+
+**Check:** Which metric is most relevant when missed positive cases are especially costly? Recall is important, but the operating threshold and capacity constraints must also be assessed.

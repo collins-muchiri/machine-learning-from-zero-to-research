@@ -20,6 +20,12 @@ Welcome to a free, open curriculum for learning machine learning through mathema
 
     Browse the [full module map](curriculum/README.md), from Python and statistics to research.
 
+-   :material-image-multiple: **Visual learning gallery**
+
+    ---
+
+    Review labelled teaching charts and concept maps for Modules 00–08 in one place.
+
 -   :material-flask-outline: **Build a portfolio**
 
     ---

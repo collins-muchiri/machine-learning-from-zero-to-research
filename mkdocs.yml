@@ -70,6 +70,7 @@ nav:
       - Learning roadmap: roadmap.md
       - Learning pathways: learning-pathways.md
       - How to study: study-guide.md
+      - Visual learning gallery: visual-learning-gallery.md
       - Assessment policy: assessment-policy.md
       - Resources: resources.md
       - Teaching website audit: teaching-website-audit.md
@@ -82,6 +83,7 @@ nav:
           - Overview: module-00/index.md
           - Lessons 1–8: module-00/lessons.md
           - Worked examples: module-00/worked-examples.md
+          - Exercises and solutions: module-00/exercises-solutions.md
           - Case study: module-00/case-study.md
           - Assessment: module-00/assessment.md
           - Portfolio assignment: module-00/portfolio.md

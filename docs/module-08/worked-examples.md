@@ -64,3 +64,27 @@ If two clustering runs assign 90% of observations to visually similar groups but
 2. Why does a lower Davies-Bouldin score not automatically settle model selection?
 3. Describe how to profile a cluster without assigning it a causal interpretation.
 4. Explain why t-SNE visual islands should not be treated as validated clusters.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Calculate and interpret a silhouette value
+
+For one observation, the average distance to observations in its own cluster is a = 2. The average distance to the nearest alternative cluster is b = 5.
+
+The silhouette value is (b - a) / max(a, b) = (5 - 2) / 5 = 0.60.
+
+A positive value indicates that the observation is, on average, closer to its assigned cluster than to the nearest alternative. A value near zero indicates a boundary case. A negative value suggests the observation may be closer to another cluster.
+
+A mean silhouette score summarises these values, but it can favour compact, well-separated groups and does not prove that a segmentation is useful. Inspect cluster size, stability, feature profiles and operational meaning as well.
+
+**Check:** A high silhouette value is not a substitute for checking the question, representation and limitations.
+
+### Walkthrough B: See why scaling changes distance
+
+Two observations differ by 200 units in monthly volume and 0.20 in a follow-up rate. Raw squared Euclidean distance is 200 squared + 0.20 squared = 40,000.04. Almost all of the distance comes from volume because the two features use very different scales.
+
+After standardisation, a difference is expressed relative to the feature's standard deviation. If volume has a standard deviation of 100 and follow-up rate has a standard deviation of 0.10, the standardised differences are 2 and 2. The squared distance becomes 2 squared + 2 squared = 8.
+
+Standardisation makes the two features comparable in spread, but it does not decide whether they should be equally important. Feature selection and scaling are substantive modelling choices that must be explained.

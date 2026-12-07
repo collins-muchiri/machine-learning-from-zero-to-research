@@ -178,3 +178,29 @@ Answer: PCA should describe variation around the feature means, not let the abso
 
 **6.** Why is a least-squares problem useful when there are more observations than parameters?  
 Answer: Real observations may not lie exactly on one model surface; least squares finds parameters that minimise total squared residual error.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Calculate a dot product and interpret a prediction
+
+Let x = [2, 3] be two feature values and beta = [4, 5] be two model weights.
+
+1. Multiply matching entries: 2 × 4 = 8 and 3 × 5 = 15.
+2. Add the products: x dot beta = 8 + 15 = 23.
+3. Interpret 23 as the weighted part of a linear prediction. If the model has an intercept of 1, the prediction is 24.
+
+The shapes matter. A vector with two features must be paired with two weights. A mismatch is not merely a coding inconvenience; it means the mathematical operation has not been defined.
+
+**Check:** In NumPy, `np.array([2, 3]) @ np.array([4, 5])` returns the scalar 23.
+
+### Walkthrough B: Fit an exact line with least squares
+
+Consider three observations: (x, y) = (0, 1), (1, 3) and (2, 5). Assume y_hat = beta_0 + beta_1 x.
+
+The line through the first two observations has slope (3 - 1) / (1 - 0) = 2 and intercept 1. It predicts 1, 3 and 5 for the three x values. All residuals are zero, so the residual sum of squares is 0. Least squares therefore returns beta_0 = 1 and beta_1 = 2 for this dataset.
+
+Real datasets rarely lie exactly on a line. Least squares selects the coefficients that minimise the total squared residuals, not a line that must pass through every observation.
+
+**Check:** If the third observed value were 6 instead of 5, its residual under this line would be 1. The optimal least-squares line would need to balance all three residuals.

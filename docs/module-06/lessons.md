@@ -2,6 +2,29 @@
 
 The module uses one consistent sequence: define the prediction problem, understand the learning principle, study the assumptions, fit a model, inspect its behaviour and communicate limits. The held-out test examples here are introductory; Module 07 develops rigorous validation.
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Define target and prediction time] --> B[Split data for the intended use]
+ B --> C[Fit a simple baseline]
+ C --> D[Fit candidate estimators]
+ D --> E[Compare errors and assumptions]
+ E --> F[Inspect probabilities and failure modes]
+ F --> G[Prepare a validation plan]
+~~~
+
+![Two illustrative classes separated by a linear classification boundary.](../assets/learning/module-06-classification-boundary.svg)
+
+*A decision boundary partitions the feature space. Its apparent fit must be tested on data not used to fit or tune the model.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/16_supervised_regression.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/17_supervised_classification.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/18_supervised_learning_capstone.ipynb)
+
+
 ## Week 1: Supervised learning and regression
 
 ### Lesson 1: Supervised learning, objectives and generalisation

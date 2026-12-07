@@ -2,6 +2,29 @@
 
 Each lesson includes a concept, an applied task and evidence of learning. Learners should retain the raw data, record important transformations and explain why a chosen method is appropriate.
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart LR
+ A[Analytical question] --> B[Acquire and document sources]
+ B --> C[Profile quality and schema]
+ C --> D[Clean with traceable rules]
+ D --> E[Explore and visualise]
+ E --> F[Build tested pipeline]
+ F --> G[Communicate evidence]
+~~~
+
+![Bar chart of illustrative missing, duplicate identifier, invalid value and unmatched key counts in a 100-record dataset.](../assets/learning/module-05-quality-profile.svg)
+
+*Issue counts can overlap because one record may fail several rules. Always state the denominator and rule definition.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/13_data_acquisition_and_provenance.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/14_data_quality_cleaning_and_eda.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/15_reproducible_scientific_data_pipeline.ipynb)
+
+
 ## Week 1: Data science foundations and acquisition
 
 ### Lesson 1: The scientific data workflow

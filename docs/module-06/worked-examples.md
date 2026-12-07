@@ -87,3 +87,31 @@ If 100 comparable predictions are each near 0.8, a calibrated model should have 
 ## 12. Generalisation
 
 A model can achieve near-zero training error by memorising a small dataset. A simple baseline may perform worse on training examples but better on unseen examples. Model complexity should be assessed using data that were not used to fit or repeatedly tune the model. Module 07 covers rigorous validation strategies.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Calculate a logistic probability and make a threshold decision
+
+A fitted logistic model assigns a case a probability of 0.72 for the positive class. With a threshold of 0.50, the predicted class is positive because 0.72 is greater than 0.50. With a threshold of 0.80, the same case is predicted negative.
+
+The probability estimate has not changed; only the decision rule has changed. Lowering a threshold usually increases the number of positive predictions. This can increase recall while also increasing false positives. The appropriate threshold depends on the operational costs, available review capacity and consequences of each error.
+
+For a real evaluation, choose the threshold using training or validation evidence that reflects the intended decision. Do not repeatedly adjust it after inspecting the final test labels. Module 07 develops the evaluation methods for that work.
+
+**Check:** A probability of 0.72 does not mean that the model is 72% accurate on this single case. Calibration is assessed across groups of predictions.
+
+### Walkthrough B: Calculate Gini impurity and weighted split impurity
+
+A parent node contains 10 observations: six positive and four negative.
+
+Gini impurity = 1 - (0.6 squared + 0.4 squared) = 1 - (0.36 + 0.16) = 0.48.
+
+A candidate split creates:
+- Left child: four positive and zero negative observations. Its Gini impurity is 0.
+- Right child: two positive and four negative observations. Its class proportions are 1/3 and 2/3, so its Gini impurity is 1 - (1/9 + 4/9) = 4/9 ≈ 0.444.
+
+The weighted child impurity is (4/10 × 0) + (6/10 × 0.444) ≈ 0.267. The impurity reduction is 0.48 - 0.267 = 0.213. A tree can compare this reduction with other candidate splits.
+
+**Check:** A split score is a training criterion. A large impurity reduction does not prove that the split will improve performance on new observations.
