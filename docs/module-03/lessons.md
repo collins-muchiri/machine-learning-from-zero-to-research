@@ -187,6 +187,10 @@ Here, $q$ might be the number of activities and $d$ the number of delivery trips
 | $\log_2(x)$ | Logarithmic | Log reverses exponentiation |
 | $3x+2y+5$ | Multivariable affine | Two inputs |
 
+![Illustrative plots of linear, quadratic, polynomial and exponential function shapes.](../assets/learning/function-families.svg)
+
+*The plots show typical shapes. A logarithmic function is the inverse of an exponential function; a multivariable function requires more than one input and is not represented by a single ordinary x-y curve.*
+
 #### Visual recognition guide
 
 ~~~mermaid
