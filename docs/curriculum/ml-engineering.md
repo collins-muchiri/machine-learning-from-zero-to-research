@@ -1,5 +1,7 @@
 # Stage 4: Engineering and deployment
 
+> **Teaching status:** Modules 21–23 are curriculum outlines only. Their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+
 This stage teaches how to move from an experiment to a reliable service. Production quality includes data contracts, testing, observability, security, rollback and operational ownership, not only a running prediction endpoint.
 
 ## Module 21: Data Engineering for Machine Learning

@@ -1,5 +1,7 @@
 # Stage 3: Deep learning and modern model families
 
+> **Teaching status:** Modules 14–20 are curriculum outlines only. Their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+
 This stage moves from neural network fundamentals to specialist architectures. Learners should focus on the relationship between data, architecture, objective, optimisation, evaluation and computational cost.
 
 ## Module 14: Neural Network Foundations
