@@ -24,7 +24,7 @@ def test_published_modules_have_complete_navigation_pages():
 
 
 def test_each_published_module_has_a_diagram_and_accessible_chart():
-    for number in range(9):
+    for number in range(10):
         lesson_path = DOCS / f"module-{number:02d}" / "lessons.md"
         text = lesson_path.read_text(encoding="utf-8")
 
@@ -39,7 +39,7 @@ def test_each_published_module_has_a_diagram_and_accessible_chart():
 
 
 def test_all_worked_example_pages_include_step_by_step_walkthroughs():
-    for number in range(9):
+    for number in range(10):
         path = DOCS / f"module-{number:02d}" / "worked-examples.md"
         text = path.read_text(encoding="utf-8")
         assert "## Complete worked walkthroughs" in text, (
@@ -52,7 +52,7 @@ def test_visual_learning_gallery_covers_all_published_modules():
     assert gallery.is_file()
     text = gallery.read_text(encoding="utf-8")
 
-    for number in range(9):
+    for number in range(10):
         module = f"Module {number:02d}:"
         assert module in text, f"Visual gallery is missing {module}"
 
@@ -97,7 +97,7 @@ def test_course_homepage_gallery_and_responsive_theme_are_integrated():
 
 
 def test_module_overview_and_lesson_pages_have_next_previous_navigation():
-    for number in range(9):
+    for number in range(10):
         for filename in ["index.md", "lessons.md"]:
             path = DOCS / f"module-{number:02d}" / filename
             text = path.read_text(encoding="utf-8")
@@ -141,7 +141,7 @@ def _lesson_sections(module_number):
 
 def test_every_published_lesson_teaches_demonstrates_and_checks_the_concept():
     total_lessons = 0
-    for number in range(9):
+    for number in range(10):
         sections = _lesson_sections(number)
         assert sections, f"Module {number:02d} has no lesson sections"
         total_lessons += len(sections)
@@ -170,7 +170,7 @@ def test_beginner_learning_guide_is_linked_from_all_published_modules():
     assert "beginner-learning-guide.md" in mkdocs
     assert "beginner-learning-guide.md" in study_guide
 
-    for number in range(9):
+    for number in range(10):
         module = DOCS / f"module-{number:02d}"
         assert "beginner-learning-guide.md" in (module / "index.md").read_text(encoding="utf-8")
         assert "beginner-learning-guide.md" in (module / "lessons.md").read_text(encoding="utf-8")
