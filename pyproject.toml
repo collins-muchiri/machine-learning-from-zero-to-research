@@ -4,13 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "machine-learning-course-foundations"
-version = "0.1.0"
+version = "0.2.0"
 description = "Teaching utilities for the Machine Learning Complete foundations modules"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = [
-  "pandas>=2.1,<4.0",
-]
+dependencies = ["pandas>=2.1,<4.0"]
 
 [project.optional-dependencies]
 labs = [

@@ -20,8 +20,6 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 **Assessment:** Explain when a rule-based system is preferable to ML and identify at least five risks in a proposed predictive system.
 
-**Exit evidence:** A one-page problem framing document with a testable objective and limitations.
-
 **Teaching materials:** [Complete Module 00 lessons, notebooks, assessment and portfolio materials](../module-00/index.md).
 
 ## Module 01: Python Programming for Machine Learning
@@ -67,16 +65,12 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 **Capstone:** Implement reusable NumPy linear algebra utilities, fit a least-squares regression model, perform SVD-based PCA, compare low-rank reconstructions and document numerical limitations.
 
-**Assessment:** Solve small matrix problems by hand and verify computationally; implement regression and PCA; explain rank, residuals, singular values and explained variance.
-
-**Exit evidence:** A reproducible notebook or package that demonstrates linear regression and dimensionality reduction with documented mathematics, tests and interpretation.
-
 **Teaching materials:** [Complete Module 02 lessons, notebooks, worked examples and portfolio project](../module-02/index.md).
 
 ## Module 03: Calculus and Optimisation Foundations
 
-**Prerequisites:** Algebra, functions and introductory trigonometry.  
-**Purpose:** Understand how model parameters are adjusted to minimise objective functions.
+**Prerequisites:** Modules 00, 01 and 02; algebra, functions, vectors, matrices and least-squares regression.  
+**Purpose:** Understand how derivatives and gradients quantify changes in model error and how iterative optimisation uses this information to learn model parameters.
 
 ### Lessons
 1. Functions, limits and continuity
@@ -90,11 +84,13 @@ This stage builds the conceptual, computational and mathematical foundations use
 9. Constrained optimisation and Lagrange multipliers
 10. Numerical differentiation and gradient checking
 
-**Lab:** Implement gradient descent for a one-dimensional and a multivariable objective. Compare learning rates and convergence.
+**Practical notebooks:** Functions and derivatives; gradients and computational graphs; gradient descent and a NumPy linear regression capstone.
 
-**Assessment:** Derive gradients for simple loss functions and diagnose divergence or slow convergence.
+**Capstone:** Derive and implement linear regression loss and gradients, train with gradient descent, compare learning rates, verify the gradients numerically and benchmark against Module 02 least squares.
 
-**Exit evidence:** Explain the role of a gradient, learning rate and objective function in model training.
+**Assessment:** Mathematical derivations, optimisation diagnostics, convexity analysis, numerical gradient checking and a tested implementation.
+
+**Teaching materials:** [Complete Module 03 lessons, worked examples, exercises, assessment and NumPy project](../module-03/index.md).
 
 ## Module 04: Probability and Statistics
 
