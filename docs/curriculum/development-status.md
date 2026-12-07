@@ -4,9 +4,9 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 ## Current release
 
-<badge>Published</badge> **Modules 00–06** have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has received an additional lesson-guide expansion in this release; its supporting examples, exercises, notebooks and capstone should still be reviewed together as one learning path.
+**Published teaching packages:** Modules 00–06 have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has received an additional lesson-guide expansion in this release; its supporting examples, exercises, notebooks and capstone should still be reviewed together as one learning path.
 
-<badge color="warning">Roadmap only</badge> **Modules 07–28** are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
+**Roadmap outlines only:** Modules 07–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
 
 ## Module-by-module status
 
