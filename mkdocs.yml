@@ -82,6 +82,14 @@ nav:
           - Case study: module-00/case-study.md
           - Assessment: module-00/assessment.md
           - Portfolio assignment: module-00/portfolio.md
+      - Module 01:
+          - Overview: module-01/index.md
+          - Lessons 1–11: module-01/lessons.md
+          - Worked examples: module-01/worked-examples.md
+          - Exercises and solutions: module-01/exercises-solutions.md
+          - Case study: module-01/case-study.md
+          - Assessment: module-01/assessment.md
+          - Data-quality project: module-01/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md
