@@ -43,21 +43,21 @@ This is a structural and instructional-content check, not a substitute for obser
 
 ## What works well
 
-- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–09.
+- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–10.
 - The visual-learning quality pass adds a Mermaid concept map and an accessible, labelled SVG chart to every published module lesson page, plus a consolidated [visual learning gallery](visual-learning-gallery.md).
 - Published modules have worked-example pages with step-by-step walkthroughs and dedicated exercises or solutions where specified by their module packages.
 - Module landing pages explain intended outcomes and study sequence.
 - Worked examples and answer keys support independent study.
 - Practical notebooks connect mathematical and conceptual material to executable work.
 - Case studies and portfolio projects use applied contexts rather than relying only on textbook exercises.
-- The Module 09 pull-request workflow passed unit tests for Modules 00–09, executed all 29 notebooks and completed a strict MkDocs build.
+- The Module 09 pull-request workflow passed unit tests for Modules 00–09, executed all 29 notebooks and completed a strict MkDocs build. Module 10's pull-request workflow passed the full unit-test suite, executed all 32 notebooks and completed a strict MkDocs build.
 - The GitHub Pages deployment workflow for the Module 09 merge commit completed successfully.
 
 ## Gaps and risks
 
 ### 1. The roadmap is larger than the published teaching site
 
-Modules 10–28 remain outlines in the stage curriculum documents. A list of topics or a lab description is not a teachable module. Each requires full lesson content, examples, practice with solutions, reproducible data or simulations, assessed work and website navigation.
+Modules 11–28 remain outlines in the stage curriculum documents. A list of topics or a lab description is not a teachable module. Each requires full lesson content, examples, practice with solutions, reproducible data or simulations, assessed work and website navigation.
 
 ### 2. Teaching depth should continue to be reviewed
 
@@ -87,8 +87,8 @@ Every module also needs a clear assessment rubric and portfolio-ready evidence. 
 
 | Priority | Work | Completion evidence |
 |---|---|---|
-| 1 | Maintain Modules 00–09 and their working examples, notebooks and tests | Strict docs build, passing tests, all 29 notebooks execute |
-| 2 | Complete Modules 10–13: advanced statistical and classical machine learning | Complete teaching package for every module, linked and tested |
+| 1 | Maintain Modules 00–10 and their working examples, notebooks and tests | Strict docs build, passing tests, all 32 notebooks execute |
+| 2 | Complete Modules 11–13: advanced optimisation, feature engineering and causal machine learning | Complete teaching package for every module, linked and tested |
 | 3 | Complete Modules 14–20: deep learning and modern model families | Theory-to-code lessons, suitable datasets, practical labs, evaluations and projects |
 | 4 | Complete Modules 21–23: engineering and deployment | Reproducible pipelines, APIs, Docker, CI/CD, benchmarking, monitoring and deployment assessments |
 | 5 | Complete Modules 24–28: advanced theory and research | Mathematical problem sets, paper-reading guides, reproduction projects and research-writing assessments |
@@ -96,6 +96,6 @@ Every module also needs a clear assessment rubric and portfolio-ready evidence. 
 
 ## Verification and limitations
 
-The audit inspected the repository structure, lesson pages, module support documents, MkDocs navigation and GitHub Actions configuration. The Module 09 pull-request validation completed unit tests for Modules 00–09, all 29 notebook executions and a strict MkDocs build. After merge, the GitHub Pages deployment workflow completed successfully for commit `c43f10c9396959a11a76403463d8a5c46526f40f`. The separate push-triggered test workflow was still running when this audit was updated; its result must be checked before describing post-merge tests as complete.
+The audit inspected the repository structure, lesson pages, module support documents, MkDocs navigation and GitHub Actions configuration. The Module 09 pull-request validation completed unit tests for Modules 00–09, all 29 notebook executions and a strict MkDocs build. The post-merge test workflow also completed successfully. Module 10 was merged in commit `7cca9cb27d73a2e5a4d45c6f0ffe89b966d537e0`; its pull-request validation passed the full unit-test suite, all 32 notebook executions and a strict MkDocs build. The post-merge GitHub Pages deployment and test workflows are tracked from the latest main-branch commits.
 
 This is a repository and instructional-design audit, not a formal learner usability study. No claim is made that every lesson has been independently taught to a cohort or that the website currently provides interactive browser-based execution.
