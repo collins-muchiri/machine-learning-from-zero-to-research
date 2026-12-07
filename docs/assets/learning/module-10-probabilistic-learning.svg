@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">From observed data to probabilistic prediction</title>
+<desc id="desc">A flow diagram showing observations updating a probability model, producing a posterior distribution and a predictive distribution, followed by calibration and communication.</desc>
+<rect x="24" y="92" width="160" height="118" rx="14" fill="#e8eefc" stroke="#334e8c" stroke-width="2"/>
+<text x="104" y="137" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">Observed</text><text x="104" y="164" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">data</text>
+<path d="M184 151 H230" stroke="#334e8c" stroke-width="3" fill="none"/><path d="M220 142 L231 151 L220 160" stroke="#334e8c" stroke-width="3" fill="none"/>
+<rect x="234" y="92" width="160" height="118" rx="14" fill="#e8eefc" stroke="#334e8c" stroke-width="2"/>
+<text x="314" y="137" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">Probability</text><text x="314" y="164" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">model</text>
+<path d="M394 151 H440" stroke="#334e8c" stroke-width="3" fill="none"/><path d="M430 142 L441 151 L430 160" stroke="#334e8c" stroke-width="3" fill="none"/>
+<rect x="444" y="92" width="160" height="118" rx="14" fill="#e8eefc" stroke="#334e8c" stroke-width="2"/>
+<text x="524" y="137" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">Posterior</text><text x="524" y="164" text-anchor="middle" font-family="Arial" font-size="19" fill="#172b4d">parameters</text>
+<path d="M604 151 H650" stroke="#334e8c" stroke-width="3" fill="none"/><path d="M640 142 L651 151 L640 160" stroke="#334e8c" stroke-width="3" fill="none"/>
+<rect x="654" y="92" width="160" height="118" rx="14" fill="#e5f4ef" stroke="#26735a" stroke-width="2"/>
+<text x="734" y="137" text-anchor="middle" font-family="Arial" font-size="19" fill="#174b3a">Predictive</text><text x="734" y="164" text-anchor="middle" font-family="Arial" font-size="19" fill="#174b3a">distribution</text>
+<path d="M814 151 H860" stroke="#26735a" stroke-width="3" fill="none"/><path d="M850 142 L861 151 L850 160" stroke="#26735a" stroke-width="3" fill="none"/>
+<rect x="864" y="92" width="112" height="118" rx="14" fill="#e5f4ef" stroke="#26735a" stroke-width="2"/>
+<text x="920" y="137" text-anchor="middle" font-family="Arial" font-size="18" fill="#174b3a">Check</text><text x="920" y="164" text-anchor="middle" font-family="Arial" font-size="18" fill="#174b3a">and act</text>
+<text x="500" y="278" text-anchor="middle" font-family="Arial" font-size="17" fill="#344563">Uncertainty is carried into the prediction, then checked against new outcomes.</text>
+<text x="500" y="308" text-anchor="middle" font-family="Arial" font-size="14" fill="#5e6c84">Conceptual teaching diagram; not a fitted model or empirical result.</text>
+</svg>
