@@ -69,3 +69,41 @@ def test_module_00_exercise_page_is_linked_from_its_landing_page():
     index_text = (DOCS / "module-00" / "index.md").read_text(encoding="utf-8")
     assert "exercises-solutions.md" in index_text
     assert (DOCS / "module-00" / "exercises-solutions.md").is_file()
+
+
+def test_course_homepage_gallery_and_responsive_theme_are_integrated():
+    stylesheet = DOCS / "stylesheets" / "extra.css"
+    homepage = DOCS / "index.md"
+    gallery = DOCS / "visual-learning-gallery.md"
+    mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+
+    assert stylesheet.is_file()
+    css = stylesheet.read_text(encoding="utf-8")
+    for marker in [
+        ".course-hero",
+        ".course-stats",
+        ".visual-learning-card",
+        ".module-path-nav",
+        "@media (max-width: 700px)",
+        "@media (prefers-reduced-motion: reduce)",
+        ":focus-visible",
+    ]:
+        assert marker in css, f"Missing UI styling: {marker}"
+
+    assert "extra_css:" in mkdocs and "stylesheets/extra.css" in mkdocs
+    assert "course-hero" in homepage.read_text(encoding="utf-8")
+    gallery_text = gallery.read_text(encoding="utf-8")
+    assert gallery_text.count('class="visual-learning-card"') == 9
+
+
+def test_module_overview_and_lesson_pages_have_next_previous_navigation():
+    for number in range(9):
+        for filename in ["index.md", "lessons.md"]:
+            path = DOCS / f"module-{number:02d}" / filename
+            text = path.read_text(encoding="utf-8")
+            assert "## Continue through the course" in text, (
+                f"{path} is missing the course navigation block"
+            )
+            assert 'class="module-path-nav"' in text, (
+                f"{path} is missing the styled navigation component"
+            )
