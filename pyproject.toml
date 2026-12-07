@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "machine-learning-course-foundations"
+version = "0.1.0"
+description = "Teaching utilities for the Machine Learning Complete foundations modules"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.1,<4.0",
+]
+
+[project.optional-dependencies]
+labs = [
+  "numpy>=1.26,<3.0",
+  "matplotlib>=3.8,<4.0",
+  "scikit-learn>=1.4,<2.0",
+  "jupyterlab>=4.0,<5.0",
+]
+dev = ["pytest>=8.0,<9.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["module00_metrics"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
