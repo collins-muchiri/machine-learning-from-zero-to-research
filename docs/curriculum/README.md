@@ -18,7 +18,6 @@ The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 
 | 02 | [Linear Algebra for Machine Learning](../module-02/index.md) | Represent data, solve systems, fit linear models and reduce dimensions |
 | 03 | [Calculus and Optimisation Foundations](../module-03/index.md) | Derive derivatives and gradients, optimise objectives and train models |
 | 04 | [Probability and Statistics](../module-04/index.md) | Reason about uncertainty, distributions, sampling and inference |
-| 04 | [Probability and Statistics](foundations.md#module-04-probability-and-statistics) | Reason about uncertainty and inference |
 | 05 | [Data Science and Scientific Computing](foundations.md#module-05-data-science-and-scientific-computing) | Prepare, inspect and communicate data |
 
 **Module 01:** [Lessons, three notebooks, worked solutions, assessment and data-quality capstone](../module-01/index.md).
