@@ -1,0 +1,134 @@
+# Stage 3: Deep learning and modern model families
+
+This stage moves from neural network fundamentals to specialist architectures. Learners should focus on the relationship between data, architecture, objective, optimisation, evaluation and computational cost.
+
+## Module 14: Neural Network Foundations
+
+### Lessons
+1. Perceptrons and multilayer networks
+2. Forward propagation
+3. Loss functions for regression and classification
+4. Backpropagation and automatic differentiation
+5. Activation functions and initialisation
+6. Optimisation, batch size and learning-rate schedules
+7. Regularisation, dropout and normalisation
+8. Training diagnostics and gradient pathologies
+9. Framework workflows with PyTorch
+10. Reproducibility and hardware-aware training
+
+**Lab:** Implement a small neural network using NumPy, then reproduce it with a deep learning framework.
+
+**Exit evidence:** Explain a forward and backward pass and diagnose overfitting from learning curves.
+
+## Module 15: Computer Vision
+
+### Lessons
+1. Image representation, colour spaces and preprocessing
+2. Convolution and pooling
+3. CNN architectures and receptive fields
+4. Transfer learning and fine-tuning
+5. Image classification
+6. Object detection
+7. Semantic and instance segmentation
+8. Data augmentation and robustness
+9. Vision transformers
+10. Evaluation, dataset shift and responsible image use
+
+**Lab:** Train or fine-tune an image classifier using a permitted dataset. Evaluate class-wise errors and robustness.
+
+**Exit evidence:** A documented vision experiment with reproducible preprocessing and evaluation.
+
+## Module 16: Sequence Models and Natural Language Processing
+
+### Lessons
+1. Text normalisation and tokenisation
+2. Language modelling and n-grams
+3. Embeddings and distributional semantics
+4. Recurrent neural networks
+5. LSTM and GRU architectures
+6. Attention mechanisms
+7. Transformer architecture
+8. Pretraining and fine-tuning
+9. Information retrieval and semantic search
+10. Evaluation of language systems
+11. Hallucination, bias, privacy and safety considerations
+
+**Lab:** Build a text classification or retrieval baseline and compare it with a neural approach.
+
+**Exit evidence:** Explain tokenisation, embeddings, attention and the limits of common NLP metrics.
+
+## Module 17: Generative Modelling
+
+### Lessons
+1. Generative versus discriminative objectives
+2. Autoregressive models
+3. Variational autoencoders
+4. Generative adversarial networks
+5. Normalising flows
+6. Diffusion model principles
+7. Latent spaces and conditioning
+8. Sampling, guidance and controllability
+9. Evaluation of generated content
+10. Data provenance, memorisation and misuse risks
+
+**Lab:** Train or adapt a small generative model and evaluate output quality and failure modes.
+
+**Exit evidence:** Compare generative modelling families by objective, sampling process, strengths and limitations.
+
+## Module 18: Reinforcement Learning
+
+### Lessons
+1. Agents, environments, states, actions and rewards
+2. Markov decision processes
+3. Returns, discounting and Bellman equations
+4. Dynamic programming
+5. Monte Carlo and temporal-difference learning
+6. Q-learning and SARSA
+7. Deep Q-networks
+8. Policy gradients and actor-critic methods
+9. Exploration, offline RL and evaluation
+10. Safety, reward misspecification and deployment constraints
+
+**Lab:** Train an agent in a simple simulated environment and compare learning curves across seeds.
+
+**Exit evidence:** Explain the difference between value-based and policy-based methods and why reward design is consequential.
+
+## Module 19: Graph Machine Learning
+
+### Lessons
+1. Graphs, nodes, edges and graph features
+2. Graph representations and sampling
+3. Message passing and graph convolution
+4. Graph attention networks
+5. Node, edge and graph prediction
+6. Knowledge graphs and link prediction
+7. Temporal and heterogeneous graphs
+8. Graph embeddings
+9. Scalability and evaluation leakage
+10. Privacy and fairness in relational data
+
+**Lab:** Build a graph learning baseline and compare it with a non-graph baseline.
+
+**Exit evidence:** Explain when graph structure adds useful information and how graph splits can leak information.
+
+## Module 20: Multimodal Machine Learning
+
+### Lessons
+1. Modalities, alignment and representation
+2. Early, late and hybrid fusion
+3. Contrastive learning
+4. Joint embedding spaces
+5. Vision-language models
+6. Audio-text and speech systems
+7. Multimodal transformers
+8. Missing modalities and modality imbalance
+9. Evaluation across modalities
+10. Safety, consent and provenance
+
+**Lab:** Build a small multimodal retrieval or classification demonstration using data with clear permissions.
+
+**Exit evidence:** Explain alignment and fusion choices, and identify risks created by combining sensitive modalities.
+
+## Stage 3 integrated project: Specialist model study
+
+Choose one specialist domain. Define a baseline, justify the architecture, document data permissions, run controlled experiments, compare relevant metrics, analyse failure cases and publish a reproducible technical report.
