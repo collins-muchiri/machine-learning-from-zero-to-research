@@ -31,6 +31,9 @@ flowchart TD
 
 ## Lesson 1: Evaluation goals, prediction units and generalisation
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Define the target population, observation unit, prediction time and outcome horizon.
 - Explain the difference between training performance and generalisation performance.
@@ -53,6 +56,9 @@ Write a one-page evaluation brief for a forecasting or classification problem. S
 3. Give one example of information that would be unavailable at prediction time.
 
 ## Lesson 2: Holdout design and the roles of train, validation and test sets
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Distinguish training, validation and test data.
@@ -77,6 +83,9 @@ Use train_test_split with and without stratify=y. Record class counts in each pa
 
 ## Lesson 3: K-fold, repeated and nested cross-validation
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Explain K-fold and stratified K-fold validation.
 - Interpret fold-level scores and variation across folds.
@@ -99,6 +108,9 @@ Use KFold for a regression task and StratifiedKFold for classification. Store ev
 3. Which loop in nested cross-validation selects hyperparameters?
 
 ## Lesson 4: Grouped, temporal and spatial validation
+
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Identify repeated-measure and clustered data structures.
@@ -124,6 +136,9 @@ In Notebook 19, compare ordinary K-fold, GroupKFold and TimeSeriesSplit on the s
 
 ## Lesson 5: Leakage mechanisms and safe preprocessing pipelines
 
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Identify target, temporal, group, preprocessing and duplicate-record leakage.
 - Explain why feature selection and imputation must be fitted inside training folds.
@@ -147,6 +162,9 @@ Create a deliberately leaky workflow by scaling the entire dataset before cross-
 3. What is the difference between leakage and ordinary sampling bias?
 
 ## Lesson 6: Regression metrics and residual diagnostics
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Interpret MAE, RMSE, median absolute error and R-squared.
@@ -172,6 +190,9 @@ Evaluate the regression models in Notebook 19. Report MAE and RMSE, plot residua
 
 ## Lesson 7: Classification metrics, ROC and precision-recall analysis
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Calculate confusion-matrix counts, precision, recall, specificity and F1.
 - Explain class imbalance and the limitations of accuracy.
@@ -196,6 +217,9 @@ Use Notebook 20 to plot ROC and precision-recall curves. Compare the results wit
 
 ## Lesson 8: Decision thresholds, costs and utility
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Distinguish a ranking model from a decision rule.
 - Calculate expected decision cost at different thresholds.
@@ -219,6 +243,9 @@ In Notebook 20, define an explicit cost ratio, choose a threshold using validati
 3. What should be reported when reliable cost estimates are unavailable?
 
 ## Lesson 9: Probability calibration and proper scoring rules
+
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Guo et al. (2017)](references.md#guo-2017); [Gneiting and Raftery (2007)](references.md#gneiting-raftery-2007).
+
 
 ### Learning objectives
 - Distinguish discrimination from calibration.
@@ -246,6 +273,9 @@ Fit a calibrated classifier inside the training partition in Notebook 20. Plot a
 
 ## Lesson 10: Bootstrap uncertainty and paired model comparison
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [Gneiting and Raftery (2007)](references.md#gneiting-raftery-2007).
+
+
 ### Learning objectives
 - Explain why an estimated metric varies with the evaluation sample.
 - Construct a bootstrap interval for a performance metric.
@@ -270,6 +300,9 @@ Use the bootstrap utility in Notebook 21 to construct an interval for ROC-AUC or
 
 ## Lesson 11: Subgroup robustness, sensitivity and distribution shift
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Compare performance across pre-specified subgroups.
 - Distinguish subgroup variation from causal explanations.
@@ -293,6 +326,9 @@ In Notebook 21, calculate performance by region and cohort month. Add sample cou
 3. Does an observed subgroup gap by itself establish discrimination or its cause?
 
 ## Lesson 12: Reproducible evaluation reports and capstone defence
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Gneiting and Raftery (2007)](references.md#gneiting-raftery-2007).
+
 
 ### Learning objectives
 - Produce an evaluation report with traceable data, split and metric choices.
