@@ -4,23 +4,35 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 06: Supervised Learning
 
-**Prerequisites:** Modules 01–05.
+**Prerequisites:** Modules 01–05.  
+**Duration:** Four weeks.  
+**Purpose:** Learn supervised regression and classification, understand classical algorithms and build reproducible prediction pipelines.
 
 ### Lessons
-1. Learning objectives, empirical risk and generalisation
-2. Linear regression and least squares
-3. Regularised regression: ridge, lasso and elastic net
-4. Logistic regression and probabilistic classification
-5. k-nearest neighbours
-6. Naive Bayes
-7. Decision trees
-8. Support vector machines and kernels
-9. Generalised linear models
-10. Calibration and decision thresholds
+1. Supervised learning, objectives, empirical risk and generalisation
+2. Linear regression, least squares, coefficients and residuals
+3. Regularisation: ridge, lasso and elastic net
+4. Logistic regression, log odds, probabilities and multiclass extensions
+5. k-nearest neighbours, distance functions and feature scaling
+6. Naive Bayes and conditional independence
+7. Decision trees, impurity, split selection and complexity controls
+8. Support vector machines, maximum margins and kernels
+9. Generalised linear models, including Poisson regression for counts
+10. Probability calibration, classification thresholds and decision costs
+11. Multiclass prediction and leakage-safe preprocessing pipelines
+12. Responsible supervised modelling, error analysis and project communication
 
-**Lab:** Compare regression and classification baselines on public datasets. Explain model assumptions and inspect residuals or classification errors.
+**Practical notebooks:** Supervised regression; supervised classification; integrated supervised learning capstone.
 
-**Exit evidence:** A model comparison report with justified metrics and a reproducible baseline.
+**Core models:** Dummy baselines, OLS, ridge, lasso, elastic net, logistic regression, KNN, Gaussian Naive Bayes, decision trees and RBF support vector classification.
+
+**Capstone:** Fit a regression model for synthetic service-demand counts and a classifier for synthetic referral-completion labels. Compare baselines and alternatives, inspect residuals or classification errors, explore thresholds and prepare model documentation.
+
+**Assessment:** Mathematical reasoning, regression, classification, comparative modelling, reproducibility and responsible-use reporting.
+
+**Exit evidence:** A tested model comparison report that states targets, features, assumptions, metrics, intended use and limitations.
+
+**Teaching materials:** [Complete Module 06 lessons, worked examples, exercises, case study, assessment and capstone](../module-06/index.md).
 
 ## Module 07: Model Evaluation and Validation
 

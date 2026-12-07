@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The curriculum contains 29 modules across six stages. Modules 00 through 05 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
+The curriculum contains 29 modules across six stages. Modules 00 through 06 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
 
 ## Stage 0: Orientation
 
@@ -42,6 +42,8 @@ The curriculum contains 29 modules across six stages. Modules 00 through 05 now 
 | 11 | [Advanced Optimisation](classical-ml.md#module-11-advanced-optimisation) | Understand numerical and constrained optimisation |
 | 12 | [Feature Engineering and Representation Learning](classical-ml.md#module-12-feature-engineering-and-representation-learning) | Construct useful representations |
 | 13 | [Causal Machine Learning](classical-ml.md#module-13-causal-machine-learning) | Distinguish prediction from causal reasoning |
+
+**Module 06:** [Twelve lessons, three executable notebooks, synthetic regression and classification datasets, model comparison utilities and a supervised-learning capstone](../module-06/index.md).
 
 ## Stage 3: Deep learning and modern model families
 
