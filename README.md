@@ -64,7 +64,7 @@ Project datasets must have documented provenance, licensing and permitted use. N
 
 ## Website and learning experience
 
-The course website is built with MkDocs Material and published using GitHub Actions. It includes searchable curriculum navigation, readable lesson pages, copyable code, mathematical rendering, responsive tables, accessible diagrams and a visual learning gallery. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for revision, or use the [study guide](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/study-guide/) to follow the lesson, example, notebook and exercise sequence.
+The course website is built with MkDocs Material and published using GitHub Actions. Its fluid layout is designed for narrow phones through wide desktop screens, with readable lesson text, horizontally scrollable code and tables, accessible diagrams and responsive navigation. Automated Chromium checks exercise representative pages at phone, tablet, laptop, desktop and wide-screen viewport sizes. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for revision, or use the [study guide](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/study-guide/) to follow the lesson, example, notebook and exercise sequence.
 
 ## Repository structure
 
