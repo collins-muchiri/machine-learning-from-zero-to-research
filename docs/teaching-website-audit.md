@@ -27,6 +27,12 @@ The next development phase must convert those 20 outlines into complete teaching
 
 The first nine modules contain 99 sequenced lessons and 26 notebooks. The course also has reusable Python packages and unit tests for the principal practical modules.
 
+## User interface and learning experience
+
+The refreshed website uses a shared reading stylesheet with a constrained long-form reading column, clearer heading hierarchy, responsive tables and diagrams, consistent chart framing, more visible keyboard focus, reduced-motion support and print styling. The homepage and study guide provide a clearer study route. The curriculum navigation separates foundation modules, the published classical-ML sequence and roadmap-only outlines. A visual learning gallery offers revision prompts for every published module.
+
+The interface has not yet been assessed through a formal user study. The next usability review should observe a first-time learner finding the next lesson, locating an answer after attempting an exercise, and reading tables and diagrams on a narrow mobile screen.
+
 ## What works well
 
 - The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–08.
