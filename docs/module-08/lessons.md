@@ -31,6 +31,9 @@ flowchart TD
 
 ## Lesson 1: Unsupervised problem framing and discovery objectives
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Distinguish clustering, dimensionality reduction, density estimation and anomaly detection.
 - Define an unsupervised discovery question.
@@ -53,6 +56,9 @@ Write an unsupervised question for service-site profiling. Define the observatio
 3. What decisions should be made before selecting a clustering algorithm?
 
 ## Lesson 2: Representation, scaling, distance and data quality
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Explain why representation and feature scaling affect distance-based learning.
@@ -78,6 +84,9 @@ In Notebook 22, compare K-means on raw features with K-means after StandardScale
 
 ## Lesson 3: K-means and choosing the number of clusters
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Explain the K-means objective and centroid updates.
 - Describe the assumptions and limitations of K-means.
@@ -101,6 +110,9 @@ Fit K-means for K from 2 to 8 with repeated random seeds. Plot inertia and silho
 3. What kinds of cluster geometry can make K-means unsuitable?
 
 ## Lesson 4: Hierarchical clustering and linkage
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Explain agglomerative clustering and dendrograms.
@@ -126,6 +138,9 @@ Fit agglomerative clustering with Ward, complete and average linkage in Notebook
 
 ## Lesson 5: Density-based clustering with DBSCAN and OPTICS
 
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Ester et al. (1996)](references.md#ester-1996).
+
+
 ### Learning objectives
 - Explain core points, border points and noise in DBSCAN.
 - Interpret epsilon and minimum-sample parameters.
@@ -149,6 +164,9 @@ Use the two-moons data in Notebook 22. Compare K-means and DBSCAN. Change epsilo
 3. What is one reason OPTICS may help when density varies?
 
 ## Lesson 6: Gaussian mixture models and expectation maximisation
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Distinguish hard cluster labels from probabilistic membership.
@@ -174,6 +192,9 @@ Fit GaussianMixture models for 2–7 components. Compare AIC, BIC and silhouette
 
 ## Lesson 7: PCA, SVD and variance-preserving representations
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Jolliffe and Cadima (2016)](references.md#jolliffe-cadima-2016).
+
+
 ### Learning objectives
 - Explain PCA as a linear projection to orthogonal directions of high variance.
 - Interpret principal components and explained variance.
@@ -197,6 +218,9 @@ In Notebook 23, standardise the synthetic profile features, fit PCA, plot explai
 3. Why is it possible to lose an important signal when retaining only high-variance components?
 
 ## Lesson 8: Manifold learning and visual exploration
+
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Explain the difference between linear and nonlinear dimensionality reduction.
@@ -222,6 +246,9 @@ Create 2D PCA and t-SNE embeddings. Change perplexity and random seed. Record wh
 
 ## Lesson 9: Outlier detection and novelty detection
 
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Distinguish outlier detection from novelty detection.
 - Explain Isolation Forest and Local Outlier Factor.
@@ -245,6 +272,9 @@ Use Notebook 24 to compare Isolation Forest and Local Outlier Factor against inj
 3. Why should an anomaly flag never be treated as a final decision?
 
 ## Lesson 10: Internal and external cluster validation
+
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Rousseeuw (1987)](references.md#rousseeuw-1987).
+
 
 ### Learning objectives
 - Distinguish internal and external cluster evaluation.
@@ -270,6 +300,9 @@ Compare all clusterers in Notebook 22 using silhouette, Calinski-Harabasz, Davie
 
 ## Lesson 11: Stability, sensitivity and cluster profiling
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 ### Learning objectives
 - Assess stability across random seeds and subsamples.
 - Conduct sensitivity analysis for scaling, features and model parameters.
@@ -293,6 +326,9 @@ Fit K-means over 10 seeds and compare pairwise ARI. Repeat after removing one fe
 3. Why should cluster profiles use original feature units?
 
 ## Lesson 12: Responsible discovery and capstone reporting
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 ### Learning objectives
 - Communicate clusters as exploratory analytical outputs.
