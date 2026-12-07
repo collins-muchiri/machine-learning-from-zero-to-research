@@ -4,7 +4,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–09 have dedicated teaching pages, practical notebooks, assessments and applied work. The current release contains 111 sequenced lessons and 29 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. **Module 10 is in review:** its 12 lessons, three notebooks, worked examples, exercises, assessment, case study and tested utilities are on a pull request and are not yet part of the published site.
+**Published teaching packages:** Modules 00–10 have dedicated teaching pages, practical notebooks, assessments and applied work. The current release contains 123 sequenced lessons and 32 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction.
 
 **Roadmap outlines only:** Modules 11–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
 
@@ -22,7 +22,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 07 | Model Evaluation and Validation | Teaching package published | Twelve lessons, three executable notebooks, synthetic grouped/time-indexed datasets, split diagnostics, metrics, calibration, bootstrap and subgroup utilities, assessment and capstone |
 | 08 | Unsupervised Learning | Teaching package published | Twelve lessons, three executable notebooks, synthetic service-profile and two-moons datasets, clustering/metric/stability utilities, anomaly detectors, assessment and responsible discovery capstone |
 | 09 | Ensemble Learning | Teaching package published | Twelve lessons, three executable notebooks, tested bagging/forest/boosting/stacking utilities, permutation importance, diversity analysis, assessment and capstone |
-| 10 | Advanced Statistical and Probabilistic Learning | In review | Twelve beginner-first lessons, three notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment and capstone; awaiting CI and review |
+| 10 | Advanced Statistical and Probabilistic Learning | Teaching package published | Twelve beginner-first lessons, three executed notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment, case study and capstone |
 | 11 | Advanced Optimisation | Roadmap outline only | Build numerical optimisation lessons, controlled experiments, diagnostics and project |
 | 12 | Feature Engineering and Representation Learning | Roadmap outline only | Build preprocessing lessons, leakage-safe labs, feature-design case study and assessment |
 | 13 | Causal Machine Learning | Roadmap outline only | Build causal reasoning lessons, identification exercises, reproducible case study and safeguards |
@@ -44,7 +44,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Release evidence
 
-Module 09 was merged to `main` on 7 December 2026.
+Module 09 was merged to `main` on 7 December 2026, followed by Module 10.
 
 - **Merge commit:** `c43f10c9396959a11a76403463d8a5c46526f40f`
 - **Pull request:** [#14: Publish Module 09: Ensemble Learning](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/14)
@@ -52,10 +52,17 @@ Module 09 was merged to `main` on 7 December 2026.
 - **GitHub Pages deployment:** the deployment workflow for the merge commit completed successfully.
 - **Post-merge test workflow:** a push-triggered test workflow was still running when this status page was refreshed; its completion is not implied by the pull-request CI result.
 
+**Module 10 release evidence:**
+
+- **Merge commit:** `7cca9cb27d73a2e5a4d45c6f0ffe89b966d537e0`
+- **Pull request:** [#15: Publish Module 10: Advanced Statistical and Probabilistic Learning](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/15)
+- **Pull-request CI:** passed the full unit-test suite, executed all 32 course notebooks and completed `mkdocs build --strict`.
+- **Notebook correction:** the conformal-prediction plot initially used invalid negative error-bar lengths; it was changed to interval lines. A missing sort-index assignment was then restored. The final execution passed.
+
 The visual-learning quality pass adds a Mermaid concept map and an accessible SVG chart to each published module lesson page, a consolidated gallery, expanded step-by-step worked walkthroughs and consistent lesson follow-up links. Module 00 also has a dedicated exercises-and-solutions page.
 
 See the [teaching website audit](../teaching-website-audit.md) for the findings and [module development standard](../module-development-standard.md) for the publication checklist.
 
 ## Build order
 
-Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 10 is the next priority after the completed ensemble-learning module. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 11 is the next priority after the completed probabilistic-learning module. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
