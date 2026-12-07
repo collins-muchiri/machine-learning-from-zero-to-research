@@ -364,6 +364,8 @@ Complete the Module 07 capstone. Present the design before the result, show fold
 - [ ] I can investigate subgroup performance and distribution shift.
 - [ ] I can produce a reproducible evaluation report with limitations.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
