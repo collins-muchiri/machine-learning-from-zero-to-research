@@ -186,7 +186,7 @@ def test_module03_function_families_explains_origin_and_recognition():
         "Why do these families exist?",
         "Where do the formulas come from?",
         "Derivation from a simple situation",
-        "How can you identify",
+        "How to identify it",
         "Try identifying the function form",
         "Compare the families at a glance",
     ]:
