@@ -108,6 +108,12 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
     ---
 
     Learn [Unsupervised Learning](module-08/index.md), compare clustering methods, reduce dimensions, detect anomalies and assess discovered structure responsibly.
+
+-   :material-account-group: **Start Module 09**
+
+    ---
+
+    Learn [Ensemble Learning](module-09/index.md), understand bias and variance, combine models with bagging, forests, boosting and stacking, and interpret feature importance.
     
 </div>
 
