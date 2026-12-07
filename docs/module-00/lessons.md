@@ -394,6 +394,8 @@ Accuracy is evidence about prediction, not proof that an automated decision is f
 
 **Takeaway:** A prediction is evidence to interpret, not an instruction that removes accountability from the organisation or person using it.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
