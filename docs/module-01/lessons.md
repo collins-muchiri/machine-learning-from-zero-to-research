@@ -18,7 +18,7 @@ flowchart LR
  E --> F[Test and export a report]
 ~~~
 
-![Bar chart showing illustrative missing, duplicate, invalid and unmatched record counts before and after review.](../assets/learning/module-01-quality-checks.svg)
+![Grouped bars show flagged issues and the subset with a review action recorded for four data-quality checks.](../assets/learning/module-01-quality-checks.svg)
 
 *A quality profile makes defects visible. Keep unresolved rows flagged or quarantined instead of silently deleting them.*
 
