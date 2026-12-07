@@ -95,7 +95,7 @@ For example, in a table with equally spaced inputs:
 - If the first differences change but the second differences are constant, a quadratic pattern may be appropriate.
 - If the output is multiplied by the same factor each time, an exponential pattern may be appropriate.
 
-These are clues, not proof. Real data contain noise, and several models may fit a small dataset. Read the [Module 03 function-family lesson](module-03/lessons.md#function-families-what-they-mean-and-how-to-recognise-them) for a complete explanation and graph.
+These are clues, not proof. Real data contain noise, and several models may fit a small dataset. Read the [Module 03 function-family lesson](module-03/lessons.md#12-function-families-what-they-mean-and-how-to-recognise-them) for a complete explanation and graph.
 
 ## How to learn a new technical term
 

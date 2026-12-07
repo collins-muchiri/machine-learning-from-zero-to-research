@@ -33,6 +33,15 @@ The refreshed website uses a shared reading stylesheet with a constrained long-f
 
 The interface has not yet been assessed through a formal user study. The next usability review should observe a first-time learner finding the next lesson, locating an answer after attempting an exercise, and reading tables and diagrams on a narrow mobile screen.
 
+
+## Beginner-first explanation review
+
+The beginner-first review strengthens the first nine published modules beyond the presence of topic headings or final-answer examples. Every one of the 99 lesson sections now contains a worked example, a practical activity and a knowledge check. Modules 00–03 have additional lesson-level examples to support first exposure to concepts and mathematical notation. Module 03 Lesson 1.2 now explains function families through their meaning, motivation, formula structure, recognition clues, numerical examples and an accessible visual. Module 02's opening matrix example is introduced as a labelled data table before showing its shape.
+
+A new [Beginner learning guide](beginner-learning-guide.md) explains how to read formulas, identify their symbols, distinguish definitions from derivations and modelling assumptions, read Python examples, recognise common function patterns and follow a repeatable lesson routine. The [module development standard](module-development-standard.md) now includes explicit beginner-first acceptance criteria. Automated tests check all 99 lesson sections, guide links and the function-family teaching section.
+
+The review is a structural and instructional-content check. It is not a substitute for observing actual new learners using the material. A future usability study should check whether learners can reproduce each worked example and explain the meaning of its result without instructor intervention.
+
 ## What works well
 
 - The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–08.

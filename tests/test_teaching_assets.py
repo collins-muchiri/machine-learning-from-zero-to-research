@@ -194,3 +194,10 @@ def test_module03_function_families_explains_origin_and_recognition():
 
     assert "module-03-function-families.svg" in section
     assert (DOCS / "assets" / "learning" / "module-03-function-families.svg").is_file()
+
+
+def test_beginner_guide_function_family_link_uses_the_documented_heading():
+    guide = (DOCS / "beginner-learning-guide.md").read_text(encoding="utf-8")
+    lesson = (DOCS / "module-03" / "lessons.md").read_text(encoding="utf-8")
+    assert "module-03/lessons.md#12-function-families-what-they-mean-and-how-to-recognise-them" in guide
+    assert "### 1.2 Function families: what they mean and how to recognise them" in lesson
