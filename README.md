@@ -1,0 +1,123 @@
+# Machine Learning Complete: Foundations, Engineering and Research
+
+A free, open, project-led learning programme that takes learners from their first Python and mathematics concepts to advanced machine learning engineering, deep learning, reproducible research and doctoral-level research practice.
+
+**Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
+**Learning website:** Published through GitHub Pages after the Pages workflow is enabled.  
+**Level:** Beginner to advanced research  
+**Approach:** Learn the theory, derive the mathematics, implement the method, evaluate it experimentally, and communicate the evidence.
+
+## What this course is
+
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications.
+
+Learners will work with:
+- Python, NumPy, pandas, SciPy and scientific computing
+- Probability, statistics, linear algebra and calculus
+- Supervised, unsupervised, probabilistic and causal learning
+- Neural networks, computer vision, natural language processing and generative models
+- Reinforcement learning, graph learning and multimodal systems
+- Data engineering, model serving, MLOps, monitoring and inference optimisation
+- Statistical learning theory, advanced research methods and scientific writing
+
+## Curriculum map
+
+| Stage | Modules | Main outcome |
+|---|---:|---|
+| 0. Orientation | 00 | Understand the field and plan a learning path |
+| 1. Programming and mathematics | 01–05 | Build the computational and mathematical foundations |
+| 2. Classical machine learning | 06–13 | Train, evaluate and reason about classical models |
+| 3. Deep learning | 14–20 | Build modern neural and representation learning systems |
+| 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
+| 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
+
+See the [complete curriculum](curriculum/README.md) and [learning roadmap](docs/roadmap.md).
+
+## How learning works
+
+Every module is designed around a repeatable cycle:
+
+1. **Understand:** Read concept notes and inspect visual explanations.
+2. **Derive:** Work through the mathematical reasoning where applicable.
+3. **Implement:** Build a transparent baseline, including selected algorithms from scratch.
+4. **Experiment:** Change assumptions, parameters and data; record what happens.
+5. **Evaluate:** Use appropriate metrics, validation and uncertainty analysis.
+6. **Communicate:** Explain findings in a notebook, report or presentation.
+
+The course uses worked examples, guided labs, independent assignments, quizzes, case studies, research reproductions and portfolio projects.
+
+## The continuous capstone
+
+The **ML Research and Engineering Laboratory** runs throughout the programme. Learners progressively build a defensible end-to-end project: problem definition, data documentation, exploratory analysis, baselines, model development, evaluation, error analysis, deployment, monitoring and a final research-style report.
+
+Project datasets must have documented provenance, licensing and permitted use. Never commit private, confidential, personally identifiable or otherwise restricted data.
+
+## Learning pathways
+
+- [Beginner pathway](docs/learning-pathways.md#beginner-pathway)
+- [Practitioner pathway](docs/learning-pathways.md#practitioner-pathway)
+- [Advanced and research pathway](docs/learning-pathways.md#advanced-and-research-pathway)
+
+## Website
+
+The course website is built with MkDocs Material and published using GitHub Actions. Its navigation is generated from the curriculum so that lesson notes, labs, diagrams and assessments can be browsed in one place.
+
+## Repository structure
+
+```text
+.
+├── docs/                 # Website landing pages, roadmap and learning guidance
+├── curriculum/           # Module outlines and lesson materials
+├── mathematics/          # Mathematical reference notes
+├── notebooks/            # Executable demonstrations and labs
+├── src/                  # Reusable implementation code
+├── projects/             # Guided and independent projects
+├── diagrams/             # Mermaid and other source diagrams
+├── assessments/          # Quizzes, rubrics and practical assessments
+├── research/             # Reproduction studies and research practice
+├── tests/                # Automated tests
+└── .github/workflows/    # Website build and quality checks
+```
+
+## Assessment philosophy
+
+Assessment prioritises demonstrated understanding and reproducible work. The proposed programme weighting is:
+
+| Component | Weight |
+|---|---:|
+| Knowledge checks and quizzes | 10% |
+| Mathematical reasoning | 15% |
+| Coding laboratories | 25% |
+| Applied projects | 20% |
+| Research reproduction | 15% |
+| Final capstone | 15% |
+
+See [assessment policy](docs/assessment-policy.md).
+
+## Recommended prerequisites
+
+No prior machine learning experience is required. Learners should be willing to practise programming and mathematics consistently. The early modules introduce the required foundations. Advanced modules assume progressively stronger programming, statistical and mathematical skills.
+
+## Core learning resources
+
+The course favours free documentation, open textbooks and openly accessible learning materials. A curated list is maintained in [resources](docs/resources.md). External resources remain subject to their own licences and terms.
+
+## Contributing
+
+Corrections, clearer explanations, accessible diagrams, tested examples and well-documented project ideas are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+## Academic integrity and responsible practice
+
+- Attribute sources, datasets, code and ideas.
+- Respect dataset licences, privacy and consent.
+- Report negative and inconclusive results.
+- Separate training, validation and test data appropriately.
+- Do not claim an experiment was run unless it was run.
+- Document limitations, uncertainty, compute requirements and environmental costs.
+- Treat model outputs as fallible and evaluate foreseeable harms.
+
+## Licence
+
+Course text and original learning materials are intended to be released under the Creative Commons Attribution 4.0 International licence. Code examples are intended to be released under the MIT License. Third-party resources retain their original licences. Licence files will be added with the corresponding materials.
+
+---
