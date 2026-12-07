@@ -31,6 +31,9 @@ flowchart TD
 
 ### Lesson 1: Supervised learning, objectives and generalisation
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Define a supervised learning problem using features X and target y.
@@ -64,6 +67,9 @@ Classify the two supplied Module 06 datasets as regression or classification. Id
 3. Why can a model with very low training error still predict poorly on new data?
 
 ### Lesson 2: Linear regression and least squares
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 **Objectives**
 
@@ -102,6 +108,9 @@ Fit LinearRegression to the service-demand dataset. Compare predicted versus obs
 
 ### Lesson 3: Regularisation: ridge, lasso and elastic net
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Explain overfitting and coefficient instability.
@@ -137,6 +146,9 @@ Compare OLS, ridge, lasso and elastic net on the same training split. Inspect co
 
 ### Lesson 4: Logistic regression and probabilistic classification
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Explain binary classification and the logistic link.
@@ -166,6 +178,9 @@ Fit logistic regression on synthetic referral completion records. Inspect probab
 
 ### Lesson 5: k-nearest neighbours
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Explain instance-based learning.
@@ -194,6 +209,9 @@ A new record has features [2, 3]. Three labelled neighbours are [1, 3] with clas
 Compare KNN classification with logistic regression. Vary k and inspect how neighbourhood size changes the decision boundary.
 
 ### Lesson 6: Naive Bayes
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 **Objectives**
 
@@ -230,6 +248,9 @@ Fit GaussianNB to the numeric referral dataset. Compare it with logistic regress
 
 ### Lesson 7: Decision trees
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Explain recursive partitioning.
@@ -263,6 +284,9 @@ Fit a shallow and a deeper tree. Compare their structures and predictions. Expla
 
 ### Lesson 8: Support vector machines and kernels
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18); [Cortes and Vapnik (1995)](references.md#cortes-vapnik-1995).
+
+
 **Objectives**
 
 - Explain maximum-margin classification.
@@ -293,6 +317,9 @@ A linear SVM uses decision function f(x) = wᵀx + b. For w=[1,1] and b=-4, the 
 Compare a linear classifier and RBF SVM on the same standardised features. Vary C and gamma and describe the decision boundary changes.
 
 ### Lesson 9: Generalised linear models
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 **Objectives**
 
@@ -328,6 +355,9 @@ Explain why a count target may call for a Poisson GLM rather than ordinary linea
 
 ### Lesson 10: Probability calibration, thresholds and decision costs
 
+**Source basis:** [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Distinguish probability estimates from class labels.
@@ -355,6 +385,9 @@ Use logistic regression probabilities to compare thresholds 0.3, 0.5 and 0.7. De
 
 ### Lesson 11: Multiclass prediction and preprocessing pipelines
 
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
+
 **Objectives**
 
 - Distinguish binary, multiclass and multioutput targets.
@@ -381,6 +414,9 @@ A training pipeline imputes missing numeric values, standardises numeric columns
 Build a scikit-learn Pipeline that standardises numerical predictors and fits logistic regression. Confirm that the scaler is part of the fitted pipeline. Prepare a short note on how you would extend it to categorical features.
 
 ### Lesson 12: Responsible supervised learning and the capstone
+
+**Source basis:** [James et al. (2023)](references.md#james-2023); [scikit-learn User Guide (1.8)](references.md#sklearn-guide-18).
+
 
 **Objectives**
 
