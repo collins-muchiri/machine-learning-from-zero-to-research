@@ -122,6 +122,8 @@ Corrections, clearer explanations, accessible diagrams, tested examples and well
 
 ## Licence
 
-Course text and original learning materials are intended to be released under the Creative Commons Attribution 4.0 International licence. Code examples are intended to be released under the MIT License. Third-party resources retain their original licences. Licence files will be added with the corresponding materials.
+- **Software source code, tests, reusable code examples and scripts:** MIT License. See [LICENSE](LICENSE).
+- **Original course text, diagrams and other non-code learning materials:** Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Third-party works:** books, papers, datasets, packages, images and linked resources retain their own licences and terms. They are not relicensed by this repository.
 
 ---
