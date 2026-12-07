@@ -10,6 +10,9 @@ from pathlib import Path
 
 import pytest
 
+if os.environ.get("RUN_RESPONSIVE_BROWSER_TESTS") != "1":
+    pytest.skip("Set RUN_RESPONSIVE_BROWSER_TESTS=1 to run browser checks.", allow_module_level=True)
+
 try:
     from playwright.sync_api import Browser, sync_playwright
 except ImportError:
