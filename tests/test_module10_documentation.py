@@ -26,7 +26,7 @@ def test_module_10_has_all_required_teaching_documents():
 def test_each_lesson_has_explanation_example_activity_and_check():
     """Require a worked example, learner activity and check in all 12 lessons."""
     text = (DOCS / "lessons.md").read_text(encoding="utf-8")
-    sections = re.split(r"(?=^## Lesson \\d+\\.)", text, flags=re.MULTILINE)[1:]
+    sections = re.split(r"(?=^## Lesson \d+\.)", text, flags=re.MULTILINE)[1:]
     assert len(sections) == 12
     for number, section in enumerate(sections, start=1):
         assert re.search(r"worked example", section, re.IGNORECASE), number
@@ -45,11 +45,11 @@ def test_each_notebook_has_purpose_requirements_docstrings_comments_and_assertio
     """Check teaching metadata and executable code quality in each notebook."""
     for path in NOTEBOOKS:
         notebook = json.loads(path.read_text(encoding="utf-8"))
-        markdown = "\\n".join("".join(cell.get("source", [])) for cell in notebook["cells"] if cell["cell_type"] == "markdown")
+        markdown = "\n".join("".join(cell.get("source", [])) for cell in notebook["cells"] if cell["cell_type"] == "markdown")
         code_cells = ["".join(cell.get("source", [])) for cell in notebook["cells"] if cell["cell_type"] == "code"]
         assert "**Purpose:**" in markdown, path.name
         assert "**Requirements:**" in markdown, path.name
-        source = "\\n".join(code_cells)
+        source = "\n".join(code_cells)
         assert "assert " in source, path.name
         assert any(tok.type == tokenize.COMMENT for tok in tokenize.generate_tokens(io.StringIO(source).readline)), path.name
         tree = ast.parse(source)
