@@ -16,13 +16,13 @@ Welcome to a free, open curriculum for learning machine learning through mathema
 
     ---
 
-    Browse the [full module map](../curriculum/README.md), from Python and statistics to research.
+    Browse the [full module map](curriculum/README.md), from Python and statistics to research.
 
 -   :material-flask-outline: **Build a portfolio**
 
     ---
 
-    Work through the [ML Research and Engineering Laboratory](../projects/ml-research-engineering-lab/README.md).
+    Work through the [ML Research and Engineering Laboratory](projects/ml-research-engineering-lab/README.md).
 
 -   :material-chart-box-outline: **Study responsibly**
 
