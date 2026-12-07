@@ -22,6 +22,12 @@ Nocedal, J., & Wright, S. J. (2006). *Numerical Optimization* (2nd ed.). Springe
 
 **Relevant material:** gradient methods, line searches, convergence, numerical differentiation, constrained optimisation and practical algorithms.
 
+### 4. Strang and Herman (2016): *Calculus Volume 3* {#openstax-calculus-3}
+
+Strang, G., & Herman, E. J. (2016). *Calculus Volume 3*. OpenStax. <https://openstax.org/books/calculus-volume-3/pages/preface>.
+
+**Relevant material:** vectors, functions of several variables, partial derivatives, multiple integration and second-order differential equations. The OpenStax text is licensed CC BY-NC-SA 4.0; this course links to the source and does not reproduce its content.
+
 ## Lesson-to-source map
 
 | Lesson | Topic | Source basis |
