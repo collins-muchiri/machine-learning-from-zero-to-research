@@ -34,8 +34,8 @@ Strang, G., & Herman, E. J. (2016). *Calculus Volume 3*. OpenStax. <https://open
 |---|---|---|
 | 1 | Functions, limits and continuity | [1] |
 | 2 | Derivatives and rates of change | [1] |
-| 3 | Partial derivatives and gradients | [4] |
-| 4 | Chain rule and computational graphs | [1], [3] |
+| 3 | Partial derivatives and gradients | [2], [4] |
+| 4 | Chain rule and computational graphs | [3], [4] |
 | 5 | Jacobians and Hessians | [3], [4] |
 | 6 | Taylor approximation | [1], [3], [4] |
 | 7 | Gradient descent and learning rates | [2], [3] |
