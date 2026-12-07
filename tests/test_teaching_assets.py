@@ -60,7 +60,7 @@ def test_visual_learning_gallery_covers_all_published_modules():
 def test_course_navigation_uses_clear_published_and_future_groups():
     config_text = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     assert "Foundations (Modules 00–05)" in config_text
-    assert "Classical ML (Modules 06–09)" in config_text
+    assert "Classical ML (Modules 06–10)" in config_text
     assert "Future curriculum outlines" in config_text
     assert "visual-learning-gallery.md" in config_text
 
