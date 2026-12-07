@@ -9,7 +9,7 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–08 have published teaching packages with lessons and practical work. Modules 09–28 remain curriculum outlines and will be developed to the same standard.
+**Current teaching status:** Modules 00–09 have published teaching packages with lessons and practical work. Modules 10–28 remain curriculum outlines and will be developed to the same standard.
 
 This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications.
 
@@ -22,7 +22,7 @@ Learners will work with:
 - Data engineering, model serving, MLOps, monitoring and inference optimisation
 - Statistical learning theory, advanced research methods and scientific writing
 
-The current learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/) and [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), each with complete lessons, notebooks, assessments and capstone projects.
+The current learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/) and [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), followed by [Module 09: Ensemble Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-09/), each with complete lessons, notebooks, assessments and capstone projects.
 
 ## Curriculum map
 

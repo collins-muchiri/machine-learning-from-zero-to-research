@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">How ensemble methods combine learners</title>
+<desc id="d">Three panels compare bagging, boosting and stacking. Bagging trains learners independently then averages them. Boosting trains learners sequentially, each correcting remaining error. Stacking uses out-of-fold predictions from several base models to train a meta learner.</desc>
+<rect width="1200" height="560" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#172033">
+<text x="600" y="42" font-size="30" font-weight="bold" text-anchor="middle">Three ways to combine models</text>
+<text x="200" y="95" font-size="24" font-weight="bold" text-anchor="middle">Bagging</text>
+<text x="600" y="95" font-size="24" font-weight="bold" text-anchor="middle">Boosting</text>
+<text x="1000" y="95" font-size="24" font-weight="bold" text-anchor="middle">Stacking</text>
+</g>
+<g fill="#e0f2fe" stroke="#2563eb" stroke-width="2">
+<rect x="55" y="145" width="290" height="58" rx="12"/><rect x="80" y="245" width="105" height="58" rx="10"/><rect x="210" y="245" width="105" height="58" rx="10"/><rect x="80" y="345" width="235" height="58" rx="10"/>
+<rect x="455" y="145" width="290" height="58" rx="12"/><rect x="485" y="245" width="230" height="58" rx="10"/><rect x="485" y="345" width="230" height="58" rx="10"/>
+<rect x="855" y="145" width="290" height="58" rx="12"/><rect x="855" y="245" width="130" height="58" rx="10"/><rect x="1015" y="245" width="130" height="58" rx="10"/><rect x="920" y="345" width="160" height="58" rx="10"/>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none">
+<path d="M200 203 V225 H132 V245 M200 225 H262 V245 M132 303 V345 M262 303 V345"/>
+<path d="M600 203 V245 M600 303 V345 M600 403 V430"/>
+<path d="M1000 203 V225 H920 V245 M1000 225 H1080 V245 M920 303 V325 H1000 V345 M1080 303 V325 H1000"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#172033" font-size="18" text-anchor="middle">
+<text x="200" y="181">Bootstrap samples</text><text x="132" y="281">Tree A</text><text x="262" y="281">Tree B</text><text x="197" y="381">Average / vote</text>
+<text x="600" y="181">Training data</text><text x="600" y="281">Learner 1 → Learner 2</text><text x="600" y="381">Add weighted updates</text>
+<text x="1000" y="181">Base model predictions</text><text x="920" y="281">Model A</text><text x="1080" y="281">Model B</text><text x="1000" y="381">Meta-learner</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#475569" font-size="16" text-anchor="middle">
+<text x="200" y="465">Independent fits; combine their outputs.</text>
+<text x="600" y="465">Sequential fits; later learners correct errors.</text>
+<text x="1000" y="465">Use out-of-fold predictions to train the combiner.</text>
+<text x="600" y="525" font-size="15">Illustrative teaching diagram. Real implementations include additional sampling, fitting and validation details.</text>
+</g>
+</svg>

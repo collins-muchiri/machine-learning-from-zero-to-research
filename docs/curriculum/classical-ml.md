@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–08 have published teaching packages. Modules 09–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–09 have published teaching packages. Modules 10–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -100,21 +100,34 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 09: Ensemble Learning
 
+**Status:** Published teaching package.  
+**Prerequisites:** Modules 06–08, especially supervised learning and model evaluation.  
+**Duration:** Four weeks (40–48 hours).  
+**Purpose:** Understand how multiple learners can be combined, when ensemble methods reduce error, and how to compare predictive benefit with complexity, diversity and interpretability.
+
 ### Lessons
-1. Bias, variance and model diversity
-2. Bagging and bootstrap aggregation
-3. Random forests
-4. Extremely randomised trees
-5. Boosting principles
-6. Gradient boosting
-7. XGBoost, LightGBM and CatBoost concepts
-8. Stacking and blending
-9. Feature importance and permutation methods
-10. Ensemble calibration and computational trade-offs
+1. Bias, variance and prediction error
+2. Model diversity and complementary errors
+3. Bootstrap sampling and bagging
+4. Random forests
+5. Extremely randomised trees
+6. Boosting principles
+7. AdaBoost
+8. Gradient boosting and modern gradient-boosting families
+9. Stacking, blending and out-of-fold predictions
+10. Feature importance and interpretation
+11. Diversity diagnostics and ensemble comparison
+12. Responsible model selection and reporting
 
-**Lab:** Compare a linear baseline, a single tree, a random forest and a boosting model.
+**Practical notebooks:** Bagging and random forests; boosting and stacking; ensemble comparison capstone.
 
-**Exit evidence:** Explain the performance, complexity and interpretability trade-offs in an ensemble comparison.
+**Core methods:** BaggingRegressor, RandomForestRegressor, ExtraTreesRegressor, AdaBoostRegressor, GradientBoostingRegressor, StackingRegressor, cross-validation, permutation importance, MAE, RMSE and R-squared.
+
+**Capstone:** Compare a linear baseline and a single tree with bagging, random forest, Extra Trees, AdaBoost, gradient boosting and stacking on deterministic synthetic nonlinear regression data. Assess accuracy, error diversity, feature importance, fit time and prediction latency.
+
+**Teaching materials:** [Complete Module 09 lessons, worked examples, exercises, case study, assessment and capstone](../module-09/index.md).
+
+**Exit evidence:** A reproducible ensemble-selection report that explains bias-variance behaviour, uses leakage-safe stacking, compares model skill and diversity, and justifies the selected model using performance and operational constraints.
 
 ## Module 10: Advanced Statistical and Probabilistic Learning
 
