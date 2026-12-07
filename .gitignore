@@ -33,3 +33,6 @@ Thumbs.db
 data/raw/
 data/private/
 secrets/
+# Module 05 generated working outputs
+data/module05/working/
+data/module05/pipeline_output/

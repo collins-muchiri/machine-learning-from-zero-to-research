@@ -127,26 +127,30 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 ## Module 05: Data Science and Scientific Computing
 
-**Prerequisites:** Module 01 and introductory statistics.  
-**Purpose:** Build robust workflows for data acquisition, cleaning, exploration and communication.
+**Prerequisites:** Python, NumPy and pandas from Module 01; introductory statistics from Module 04.  
+**Purpose:** Build complete, validated and reproducible workflows for acquiring, documenting, cleaning, exploring and communicating data.
 
 ### Lessons
-1. Data formats, schemas and data provenance
-2. Data collection and sampling design
-3. Missingness mechanisms and missing-data strategies
-4. Duplicates, inconsistent values and outliers
-5. Exploratory data analysis
-6. Visualisation for comparison, distribution and relationships
-7. Data transformations and feature types
-8. Reproducible notebooks and scripts
-9. Data quality checks and validation
-10. Communicating findings and uncertainty
+1. The scientific data workflow and analytical problem framing
+2. Data acquisition and formats: CSV, JSON, Excel, Parquet, SQLite and APIs
+3. Data provenance, metadata, licensing and responsible data management
+4. Schemas, data dictionaries, keys and relational structures
+5. Data quality assessment: missingness, duplicates, validity and integrity
+6. Cleaning, transformations, joins and aggregation
+7. Exploratory data analysis and descriptive summaries
+8. Scientific visualisation and chart interpretation
+9. Efficient scientific computing: vectorisation, memory, chunking and benchmarking
+10. Reproducible scientific research: environments, notebooks, scripts and version control
+11. Data pipelines, automated validation and testing
+12. Scientific reporting, communication and peer review
 
-**Lab:** Produce a reproducible exploratory analysis using a public, licensed dataset.
+**Practical notebooks:** Data acquisition and provenance; data quality, cleaning and EDA; reproducible scientific data pipeline.
 
-**Assessment:** Submit a data dictionary, quality report, exploratory notebook and concise findings brief.
+**Capstone:** Transform synthetic service request, site and stock records into reproducible evidence. Preserve raw data, document provenance, audit quality, clean and join records, produce visualisations, test a reusable pipeline and write an evidence brief.
 
-**Exit evidence:** A documented dataset analysis that another learner can reproduce.
+**Assessment:** Concepts, provenance, data quality, transformations, EDA, scientific computing, automated tests and reporting.
+
+**Teaching materials:** [Complete Module 05 lessons, worked examples, exercises, case study, assessment and capstone](../module-05/index.md).
 
 ## Stage 1 integrated project: Data investigation
 

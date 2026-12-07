@@ -1,0 +1,8 @@
+site_id,site_name,county,service_zone
+S001,Central Service Hub,Nairobi,Urban
+S002,Riverside Centre,Kisumu,Urban
+S003,North Field Office,Nakuru,Peri-urban
+S004,Lakeside Point,Siaya,Rural
+S005,Coastal Service Desk,Mombasa,Urban
+S006,Valley Outreach Point,Uasin Gishu,Rural
+S004,Lakeside Point Annex,Siaya,Rural

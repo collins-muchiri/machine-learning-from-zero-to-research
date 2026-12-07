@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
+The curriculum contains 29 modules across six stages. Modules 00 through 05 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
 
 ## Stage 0: Orientation
 
@@ -27,6 +27,8 @@ The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 
 **Module 03:** [Ten lessons, three notebooks, worked examples, exercises, assessments and a tested NumPy gradient descent implementation](../module-03/index.md).
 
 **Module 04:** [Twelve lessons, three notebooks, statistical inference, Bayesian modelling and a probabilistic service-demand capstone](../module-04/index.md).
+
+**Module 05:** [Twelve lessons, three scientific data notebooks, synthetic datasets, a tested data pipeline and an evidence-reporting capstone](../module-05/index.md).
 
 ## Stage 2: Classical machine learning
 

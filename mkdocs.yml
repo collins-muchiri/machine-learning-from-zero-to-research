@@ -114,6 +114,14 @@ nav:
           - Case study: module-04/case-study.md
           - Assessment: module-04/assessment.md
           - Probabilistic modelling project: module-04/project.md
+      - Module 05:
+          - Overview: module-05/index.md
+          - Lessons 1–12: module-05/lessons.md
+          - Worked examples: module-05/worked-examples.md
+          - Exercises and solutions: module-05/exercises-solutions.md
+          - Case study: module-05/case-study.md
+          - Assessment: module-05/assessment.md
+          - Data investigation project: module-05/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md

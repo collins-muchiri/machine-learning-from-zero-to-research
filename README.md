@@ -3,7 +3,7 @@
 A free, open, project-led learning programme that takes learners from their first Python and mathematics concepts to advanced machine learning engineering, deep learning, reproducible research and doctoral-level research practice.
 
 **Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
-**Learning website:** Published through GitHub Pages after the Pages workflow is enabled.  
+**Learning website:** [Machine Learning Complete on GitHub Pages](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/).  
 **Level:** Beginner to advanced research  
 **Approach:** Learn the theory, derive the mathematics, implement the method, evaluate it experimentally, and communicate the evidence.
 
@@ -31,7 +31,7 @@ Learners will work with:
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](curriculum/README.md) and [learning roadmap](docs/roadmap.md).
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first six modules are available as integrated teaching materials: orientation, Python, linear algebra, calculus and optimisation, probability and statistics, and data science/scientific computing.
 
 ## How learning works
 
