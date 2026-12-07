@@ -4,7 +4,7 @@
 
 Welcome to a free, open curriculum for learning machine learning through mathematics, implementation, experiments and real-world projects.
 
-**Course status:** Modules 00–07 currently have published teaching packages. Modules 08–28 remain curriculum roadmaps, not completed teaching modules yet. Check the [module development status](curriculum/development-status.md), [teaching website audit](teaching-website-audit.md) and [module development standard](module-development-standard.md) before choosing a later module.
+**Course status:** Modules 00–08 currently have published teaching packages. Modules 09–28 remain curriculum roadmaps, not completed teaching modules yet. Check the [module development status](curriculum/development-status.md), [teaching website audit](teaching-website-audit.md) and [module development standard](module-development-standard.md) before choosing a later module.
 
 <div class="grid cards" markdown>
 
@@ -73,6 +73,12 @@ Welcome to a free, open curriculum for learning machine learning through mathema
     ---
 
     Learn [Model Evaluation and Validation](module-07/index.md), prevent leakage, compare validation designs, assess metrics and calibration, and test model robustness.
+
+-   :material-chart-scatter-plot: **Start Module 08**
+
+    ---
+
+    Learn [Unsupervised Learning](module-08/index.md), compare clustering methods, reduce dimensions, detect anomalies and assess discovered structure responsibly.
     
 </div>
 
@@ -99,6 +105,6 @@ flowchart LR
 
 ## Where to begin
 
-New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md), followed by [Data Science and Scientific Computing in Module 05](module-05/index.md) and [Supervised Learning in Module 06](module-06/index.md), then [Model Evaluation and Validation in Module 07](module-07/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
+New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md), followed by [Data Science and Scientific Computing in Module 05](module-05/index.md) and [Supervised Learning in Module 06](module-06/index.md), then [Model Evaluation and Validation in Module 07](module-07/index.md), then [Unsupervised Learning in Module 08](module-08/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
 
 **Principle:** A model is not successful merely because it runs. It must be evaluated against a meaningful problem, tested with appropriate evidence and documented honestly.

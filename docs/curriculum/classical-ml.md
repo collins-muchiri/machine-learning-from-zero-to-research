@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06 and 07 have published teaching packages. Modules 08–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–08 have published teaching packages. Modules 09–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -69,21 +69,34 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 08: Unsupervised Learning
 
+**Status:** Published teaching package.  
+**Prerequisites:** Modules 01–07.  
+**Duration:** Four weeks (40–48 hours).  
+**Purpose:** Discover and evaluate structure without target labels. Compare clustering assumptions, representations, anomaly methods and stability evidence, and communicate patterns responsibly.
+
 ### Lessons
-1. Clustering objectives and distance functions
-2. k-means and its limitations
-3. Hierarchical clustering
-4. Density-based clustering
-5. Gaussian mixture models and expectation maximisation
-6. Principal component analysis
-7. Manifold learning and visualisation
-8. Anomaly and novelty detection
-9. Cluster validation and stability
-10. Interpretation and responsible use of discovered groups
+1. Unsupervised problem framing and discovery objectives
+2. Representation, scaling, distance and data quality
+3. K-means and choosing the number of clusters
+4. Hierarchical clustering and linkage
+5. Density-based clustering with DBSCAN and OPTICS
+6. Gaussian mixture models and expectation maximisation
+7. PCA, SVD and variance-preserving representations
+8. Manifold learning and visual exploration
+9. Outlier detection and novelty detection
+10. Internal and external cluster validation
+11. Stability, sensitivity and cluster profiling
+12. Responsible discovery and capstone reporting
 
-**Lab:** Compare clustering methods and evaluate stability, sensitivity and interpretability.
+**Practical notebooks:** Clustering methods; dimensionality reduction; unsupervised learning capstone.
 
-**Exit evidence:** A clustering analysis that explains why discovered groups may not represent natural or meaningful categories.
+**Core methods:** K-means, agglomerative clustering, DBSCAN, OPTICS concepts, Gaussian mixtures, PCA, t-SNE, Isomap, Isolation Forest, Local Outlier Factor, silhouette, Calinski-Harabasz, Davies-Bouldin, ARI, NMI and pairwise cluster stability.
+
+**Capstone:** Discover synthetic service profiles, compare clustering algorithms, inspect PCA and nonlinear embeddings, detect injected anomalies, test stability and produce neutral original-unit cluster profiles.
+
+**Teaching materials:** [Complete Module 08 lessons, worked examples, exercises, case study, assessment and capstone](../module-08/index.md).
+
+**Exit evidence:** A reproducible discovery report that distinguishes internal and external validation, quantifies stability, documents feature choices and avoids unsupported natural-category or causal claims.
 
 ## Module 09: Ensemble Learning
 
