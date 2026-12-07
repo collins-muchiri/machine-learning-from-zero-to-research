@@ -36,7 +36,7 @@ Strang, G., & Herman, E. J. (2016). *Calculus Volume 3*. OpenStax. <https://open
 | 2 | Derivatives and rates of change | [1] |
 | 3 | Partial derivatives and gradients | [4] |
 | 4 | Chain rule and computational graphs | [1], [3] |
-| 5 | Jacobians and Hessians | [1], [3] |
+| 5 | Jacobians and Hessians | [3], [4] |
 | 6 | Taylor approximation | [1], [3] |
 | 7 | Gradient descent and learning rates | [2], [3] |
 | 8 | Convexity and optimisation | [2], [3] |
