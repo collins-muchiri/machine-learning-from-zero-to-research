@@ -18,6 +18,9 @@ flowchart LR
 
 ## Lesson 1. Probability models and random variables
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 A **random variable** is a number whose value is not known before an uncertain outcome occurs. For example, let X be the number of requests received tomorrow. It might be 8, 9 or 10, and a probability model describes how plausible each value is.
 
 A **probability distribution** assigns probabilities to possible outcomes. For a discrete variable, probabilities add to one. For a continuous variable, a probability density describes relative concentration; probabilities are areas under the density curve, not heights at individual points.
@@ -34,6 +37,9 @@ A **probability distribution** assigns probabilities to possible outcomes. For a
 
 ## Lesson 2. Likelihood: how data support parameter values
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 A **parameter** is a fixed but unknown quantity in a model, such as the probability p that a request is completed on its first attempt. A **likelihood** measures how compatible observed data are with a proposed parameter value. It is not the probability that the parameter itself is true.
 
 Suppose we observe 7 first-attempt completions in 10 independent cases. Under a Bernoulli model, the likelihood for a proposed p is proportional to p^7(1-p)^3. The data favour values of p that make this observed pattern relatively plausible.
@@ -49,6 +55,9 @@ Suppose we observe 7 first-attempt completions in 10 independent cases. Under a 
 **Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 3. Maximum likelihood estimation
+
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
 
 **Maximum likelihood estimation (MLE)** chooses the parameter value that makes the observed data most likely under the chosen model.
 
@@ -71,6 +80,9 @@ p-hat = s/n
 
 ## Lesson 4. Bayesian inference: prior, likelihood and posterior
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 Bayesian inference updates a starting distribution for an unknown quantity using observed data. The **prior** represents uncertainty before the new data. The **likelihood** describes how the data relate to a proposed parameter. The **posterior** is the updated distribution after seeing the data.
 
 Bayes' rule in parameter form is:
@@ -91,6 +103,9 @@ A prior is not automatically subjective guesswork or objective truth. It must be
 
 ## Lesson 5. Beta-Binomial updating by hand
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022).
+
+
 The **Beta distribution** is a flexible probability distribution over a probability p between zero and one. It is useful as a prior for a Bernoulli success probability. The **Binomial distribution** models the number of successes in a fixed number of independent trials with the same success probability.
 
 For a Beta(a,b) prior and s successes plus f failures, the posterior is Beta(a+s,b+f). This is called a conjugate update: the posterior belongs to the same family as the prior.
@@ -107,6 +122,9 @@ For a Beta(a,b) prior and s successes plus f failures, the posterior is Beta(a+s
 
 ## Lesson 6. Posterior predictive distributions
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 A parameter posterior describes uncertainty about a model parameter. A **posterior predictive distribution** describes uncertainty about a future observation after accounting for uncertainty in that parameter.
 
 For a future Bernoulli outcome, the predictive probability of success is the posterior mean of p. In the Beta(9,5) example, the next-trial success probability is 9/14 ≈ 0.643.
@@ -122,6 +140,9 @@ For several future trials, the predictive count follows a Beta-Binomial distribu
 **Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 7. Confidence intervals, credible intervals and prediction intervals
+
+**Source basis:** [Wasserman (2004)](references.md#wasserman-all-statistics); [Murphy (2022)](references.md#murphy-pml-2022).
+
 
 An **interval estimate** gives a range rather than one point. Three intervals answer different questions.
 
@@ -141,6 +162,9 @@ Prediction intervals are usually wider than intervals for a mean because an indi
 
 ## Lesson 8. Uncertainty: aleatoric and epistemic
 
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Wasserman (2004)](references.md#wasserman-all-statistics).
+
+
 **Aleatoric uncertainty** is outcome variability that remains even if the model parameters were known. **Epistemic uncertainty** comes from limited knowledge, such as having too little training data or uncertainty about model parameters.
 
 **Worked example:** Daily request volume varies with weather and random events. That unpredictable variation is aleatoric. If the model has only two weeks of history and the estimated seasonal pattern is uncertain, that lack of knowledge is epistemic.
@@ -155,6 +179,9 @@ More data can often reduce epistemic uncertainty when the data are representativ
 
 ## Lesson 9. Probability calibration
 
+**Source basis:** [Guo et al. (2017)](references.md#guo-2017).
+
+
 A classifier is **calibrated** when predictions made with probability near 0.8 correspond to events occurring about 80% of the time across comparable cases. Calibration concerns probability accuracy, not just ranking.
 
 **Worked example:** A model gives 100 cases a predicted probability near 0.7. If about 70 of those cases experience the event, that group is approximately calibrated. If only 40 experience it, the model is overconfident in that range.
@@ -168,6 +195,9 @@ A **reliability diagram** groups predictions into bins and compares average pred
 **Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 10. Proper scoring rules: log loss and Brier score
+
+**Source basis:** [Brier (1950)](references.md#brier-1950); [Gneiting and Raftery (2007)](references.md#gneiting-raftery-2007).
+
 
 A **scoring rule** assigns a numerical penalty to a probability forecast after the outcome is known. A **proper scoring rule** rewards honest probabilities in expectation when the forecaster's beliefs are correct.
 
@@ -187,6 +217,9 @@ Lower scores are better. Log loss penalises confident wrong predictions heavily.
 
 ## Lesson 11. Conformal prediction intervals
 
+**Source basis:** [Shafer and Vovk (2008)](references.md#shafer-vovk-2008); [Romano et al. (2019)](references.md#romano-2019).
+
+
 **Conformal prediction** is a framework for producing prediction sets or intervals with a finite-sample coverage guarantee under exchangeability, a condition that broadly means the calibration examples and future example are drawn in a comparable, order-independent way.
 
 For regression, split conformal prediction uses separate training and calibration data. Fit a model on the training part. On the calibration part, calculate absolute residuals |y - prediction|. Choose a high quantile of these residuals and add/subtract it from a future point prediction.
@@ -204,6 +237,9 @@ The guarantee is marginal coverage under exchangeability, not guaranteed coverag
 **Knowledge check:** Define the main term in your own words. Which assumption makes this method appropriate, and what is one limitation?
 
 ## Lesson 12. Communicating uncertainty for decisions
+
+**Source basis:** [Murphy (2022)](references.md#murphy-pml-2022); [Gneiting and Raftery (2007)](references.md#gneiting-raftery-2007); [Shafer and Vovk (2008)](references.md#shafer-vovk-2008).
+
 
 An uncertainty estimate is useful only when its meaning is communicated accurately. State the target, population, time period, method, interval type, coverage or probability interpretation, assumptions and known limitations.
 
