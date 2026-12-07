@@ -1,5 +1,7 @@
 # Module 09 worked examples
 
+## Complete worked walkthroughs
+
 ## Example 1. Averaging predictions in bagging
 
 Four independently trained trees predict 12, 15, 13 and 20 units.
