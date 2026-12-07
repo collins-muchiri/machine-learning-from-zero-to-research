@@ -122,6 +122,14 @@ nav:
           - Case study: module-05/case-study.md
           - Assessment: module-05/assessment.md
           - Data investigation project: module-05/project.md
+      - Module 06:
+          - Overview: module-06/index.md
+          - Lessons 1–12: module-06/lessons.md
+          - Worked examples: module-06/worked-examples.md
+          - Exercises and solutions: module-06/exercises-solutions.md
+          - Case study: module-06/case-study.md
+          - Assessment: module-06/assessment.md
+          - Supervised learning project: module-06/project.md
       - Classical machine learning: curriculum/classical-ml.md
       - Deep learning: curriculum/deep-learning.md
       - Engineering and deployment: curriculum/ml-engineering.md
