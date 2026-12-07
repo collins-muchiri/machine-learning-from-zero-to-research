@@ -717,6 +717,8 @@ A stable approach is to inspect the singular values and use a least-squares solv
 
 **Knowledge check:** Why is lstsq generally preferable to explicitly computing the inverse of A-transpose-A and multiplying it by A-transpose-b? What does a very large condition number suggest?
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
