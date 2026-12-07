@@ -1,5 +1,7 @@
 # Module 10: Advanced Statistical and Probabilistic Learning
 
+> New to this topic? Keep the [beginner learning guide](../beginner-learning-guide.md) open as you work through the lessons.
+
 ## Why this module matters
 
 A prediction is not always a single number. A planning team may need to know not only the expected number of requests next week, but also how uncertain that estimate is and how often unusually high demand could occur. A medical screening model may need a trustworthy probability, not just a yes-or-no label. Probabilistic learning makes uncertainty part of the model output.
