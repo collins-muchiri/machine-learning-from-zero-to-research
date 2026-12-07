@@ -76,7 +76,7 @@ def classification_metrics(y_true, y_probability, threshold=0.5):
         "tn": int(tn),
         "fn": int(fn),
         "accuracy": float(accuracy_score(truth, predicted)),
-        "balanced_accuracy": float(balanced_accuracy_score(truth, predicted)),
+        "balanced_accuracy": float(balanced_accuracy_score(truth, predicted)) if has_both_classes else np.nan,
         "precision": float(precision_score(truth, predicted, zero_division=0)),
         "recall": float(recall_score(truth, predicted, zero_division=0)),
         "specificity": float(specificity),
