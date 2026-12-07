@@ -1,7 +1,7 @@
 # Teaching website audit
 
 **Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
-**Reviewed release:** `50eff25264d85350f845cc5943b450b0068e30d6`  
+**Reviewed release baseline:** `67be9b859b4fb4d3044253c6076e6e0a3507428f`  
 **Review date:** 7 December 2026  
 **Scope:** Curriculum map, module pages, lessons, examples, exercises, notebooks, datasets, reusable code, tests, navigation and deployment workflow.
 
@@ -30,6 +30,8 @@ The first nine modules contain 99 sequenced lessons and 26 notebooks. The course
 ## What works well
 
 - The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–08.
+- The visual-learning quality pass adds a Mermaid concept map and an accessible, labelled SVG chart to every published module lesson page, plus a consolidated [visual learning gallery](visual-learning-gallery.md).
+- Every published module's worked-example page includes complete step-by-step walkthroughs. Module 00 also has a dedicated exercises-and-solutions page and links from its landing page.
 - Module landing pages explain intended outcomes and study sequence.
 - Worked examples and answer keys support independent study.
 - Practical notebooks connect mathematical and conceptual material to executable work.
@@ -43,9 +45,9 @@ The first nine modules contain 99 sequenced lessons and 26 notebooks. The course
 
 Modules 09–28 are outlines in the stage curriculum documents. A list of ten lessons and a lab description is not a teachable module. Each requires full lesson content, examples, practice with solutions, data or reproducible simulations, assessed work and website navigation.
 
-### 2. Teaching depth is not yet uniform
+### 2. Teaching depth should continue to be reviewed
 
-Module 04 had a compressed lesson guide: several topics had a definition and a short practice prompt but not enough worked reasoning or guided instruction. The lesson guide has been expanded in this release using a consistent learning sequence. A follow-up review should check that each lesson links to the correct notebook section and that the practical tasks are achievable with the provided environment.
+Modules 05 and 06 have shorter lesson guides than some later modules. They include objectives, concept explanations, practical tasks and knowledge checks, and the worked-example pages now add complete numerical and applied walkthroughs. Future reviews should use learner feedback to identify topics that still need longer derivations, more guided code or additional practice.
 
 ### 3. The site is content-led, not a hosted coding environment
 
@@ -81,6 +83,6 @@ Every module also needs a clear assessment rubric and portfolio-ready evidence. 
 
 ## Verification and limitations
 
-The review inspected the published repository structure, lesson headings and representative lesson content, module support documents, MkDocs navigation and GitHub Actions configuration. It verified that the post-Module-07 test workflow completed successfully, including unit tests and notebook execution, and that the Pages deployment workflow completed successfully.
+The baseline review inspected the published repository structure, lesson headings and representative lesson content, module support documents, MkDocs navigation and GitHub Actions configuration. The Module 08 release validation completed unit tests, all 26 notebook executions and a strict MkDocs build, and its Pages deployment completed successfully. The visual-learning refresh adds automated checks for the completeness of published module navigation, diagram and chart references, worked walkthroughs and gallery coverage.
 
 This is a repository and instructional-design audit, not a formal learner usability study. No claim is made that every lesson has been independently taught to a cohort or that the website currently provides interactive browser-based execution.

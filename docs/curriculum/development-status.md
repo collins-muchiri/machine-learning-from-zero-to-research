@@ -16,7 +16,7 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 | 01 | Python Programming for Machine Learning | Teaching package published | Eleven lessons, three notebooks, worked examples, exercises and solutions, case study, assessment and tested data-quality project |
 | 02 | Linear Algebra for Machine Learning | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment, case study and NumPy project |
 | 03 | Calculus and Optimisation Foundations | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment and tested gradient-descent project |
-| 04 | Probability and Statistics | Published, improvement required | Twelve expanded lessons, examples, exercises and solutions, three notebooks, case study, Bayesian capstone and tested utilities; validate lesson-to-lab alignment during the next quality pass |
+| 04 | Probability and Statistics | Teaching package published | Twelve lessons, worked examples, exercises and solutions, three notebooks, case study, Bayesian capstone, assessment and tested utilities |
 | 05 | Data Science and Scientific Computing | Teaching package published | Twelve lessons, three notebooks, synthetic data, worked examples, exercises and solutions, tested data pipeline, case study and capstone |
 | 06 | Supervised Learning | Teaching package published | Twelve lessons, three notebooks, synthetic regression and classification datasets, tested model utilities, examples, exercises, assessment and capstone |
 | 07 | Model Evaluation and Validation | Teaching package published | Twelve lessons, three executable notebooks, synthetic grouped/time-indexed datasets, split diagnostics, metrics, calibration, bootstrap and subgroup utilities, assessment and capstone |
@@ -44,11 +44,13 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 ## Release evidence
 
-The Module 07 release was checked on 7 December 2026:
+The Module 08 release was checked on 7 December 2026:
 
-- The test workflow completed successfully, including unit tests and execution of all 23 notebooks for Modules 00–07.
-- The GitHub Pages workflow completed successfully, including the strict MkDocs build and deployment.
-- The Module 07 merge is commit `50eff25264d85350f845cc5943b450b0068e30d6`. Its post-merge unit tests, 23 notebooks and strict documentation build passed, and GitHub Pages deployment succeeded.
+- The pull-request validation workflow completed successfully, including unit tests for Modules 00–08, execution of all 26 course notebooks and a strict MkDocs build.
+- The GitHub Pages deployment workflow completed successfully for the Module 08 release.
+- The Module 08 merge commit is `67be9b859b4fb4d3044253c6076e6e0a3507428f`.
+
+The visual-learning quality pass now adds one Mermaid concept map and one accessible SVG chart to each published module lesson page, a consolidated gallery, expanded step-by-step worked walkthroughs and consistent lesson follow-up links. Module 00 now also has a dedicated exercises-and-solutions page.
 
 See the [teaching website audit](../teaching-website-audit.md) for the findings and [module development standard](../module-development-standard.md) for the publication checklist.
 
