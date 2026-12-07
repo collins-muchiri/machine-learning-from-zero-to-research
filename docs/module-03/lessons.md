@@ -394,7 +394,7 @@ Differentiate several polynomials by hand. Use the central difference utility in
 
 ## Lesson 3. Partial derivatives and gradients
 
-**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1).
+**Source basis:** [OpenStax Calculus Volume 3](references.md#openstax-calculus-3); [Boyd and Vandenberghe (2004)](references.md#boyd-vandenberghe-2004).
 
 
 ### Learning objectives
