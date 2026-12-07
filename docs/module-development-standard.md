@@ -115,3 +115,25 @@ Every published module and its website presentation must also satisfy these lear
 - Provide a printable reading layout and retain sufficient text information when images are unavailable.
 
 New modules should use the shared stylesheet and visual gallery patterns rather than inventing inconsistent page layouts.
+
+
+## Beginner-first explanation requirement
+
+A learner with no prior exposure to the topic must be able to answer **what is it, why do we need it, where does it come from, how does it work, how do I recognise it, and how do I use or check it?** A definition or formula alone is not a complete explanation.
+
+For every new concept, the author must:
+
+1. Start with a familiar situation or concrete question before introducing specialist vocabulary.
+2. Define the concept in plain language, then give its formal definition.
+3. Explain the origin or derivation of the rule, formula or algorithm. If a full proof is beyond the lesson, explain the key reasoning and assumptions.
+4. Define every symbol immediately, including units, shapes and valid input ranges where relevant.
+5. Work through a numerical example line by line, showing substitutions, intermediate results and interpretation.
+6. Explain how to recognise the concept in an equation, dataset, graph, code or real problem. Include common look-alikes and misconceptions.
+7. Explain what changes when an input, parameter or assumption changes.
+8. Connect the concept to the machine-learning task or decision it supports.
+9. Use a labelled visual when it improves understanding: diagram for relationships or process, chart for numerical behaviour, table for comparison, or annotated code for implementation. Every visual needs a caption and a plain-text explanation.
+10. End with a short learner check and worked answers or a clear link to them.
+
+Do not write compressed topic lists such as "linear: formula; quadratic: formula" and assume that the learner already knows the terms. Explain the words before expecting the learner to use them. Use this progression: concrete intuition → vocabulary → visual → formal rule → derivation → worked example → guided practice → independent check → application.
+
+For mathematics, show the algebraic steps between lines and state why each operation is valid. For code, explain the input data, each important operation, expected output and interpretation. For algorithms, explain the problem, assumptions, procedure, stopping condition and failure modes.
