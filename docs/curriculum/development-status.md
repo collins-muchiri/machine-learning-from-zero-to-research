@@ -1,10 +1,10 @@
 # Curriculum development status
 
-The programme roadmap contains 29 modules. This page distinguishes material that learners can study now from module outlines that still need to be developed into teaching experiences.
+The programme roadmap contains 29 modules. This page distinguishes material learners can study now from module outlines that still need to be developed into complete teaching experiences.
 
 ## Current release
 
-**Published teaching packages:** Modules 00–09 have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has an expanded lesson guide. Modules 07 and 08 now have complete evaluation and unsupervised-learning teaching packages.
+**Published teaching packages:** Modules 00–09 have dedicated teaching pages, practical notebooks, assessments and applied work. The current release contains 111 sequenced lessons and 29 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families.
 
 **Roadmap outlines only:** Modules 10–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
 
@@ -15,7 +15,7 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 | 00 | Introduction to Machine Learning | Teaching package published | Eight lessons, worked examples, quiz and answer key, case study, portfolio assignment and introductory notebooks |
 | 01 | Python Programming for Machine Learning | Teaching package published | Eleven lessons, three notebooks, worked examples, exercises and solutions, case study, assessment and tested data-quality project |
 | 02 | Linear Algebra for Machine Learning | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment, case study and NumPy project |
-| 03 | Calculus and Optimisation Foundations | Teaching package published | Ten lessons, three notebooks, worked examples, exercise solutions, assessment and tested gradient-descent project |
+| 03 | Calculus and Optimisation Foundations | Teaching package published | Ten lessons, three notebooks, worked derivations, beginner-first function-family explanations, exercise solutions, assessment and tested gradient-descent project |
 | 04 | Probability and Statistics | Teaching package published | Twelve lessons, worked examples, exercises and solutions, three notebooks, case study, Bayesian capstone, assessment and tested utilities |
 | 05 | Data Science and Scientific Computing | Teaching package published | Twelve lessons, three notebooks, synthetic data, worked examples, exercises and solutions, tested data pipeline, case study and capstone |
 | 06 | Supervised Learning | Teaching package published | Twelve lessons, three notebooks, synthetic regression and classification datasets, tested model utilities, examples, exercises, assessment and capstone |
@@ -44,13 +44,15 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 ## Release evidence
 
-The Module 09 release was checked on 7 December 2026:
+Module 09 was merged to `main` on 7 December 2026.
 
-- The pull-request validation workflow completed successfully, including unit tests for Modules 00–09, execution of all 29 course notebooks and a strict MkDocs build.
-- The GitHub Pages deployment workflow completed successfully for the Module 08 release.
-- The Module 09 merge commit will be recorded after the release is merged.
+- **Merge commit:** `c43f10c9396959a11a76403463d8a5c46526f40f`
+- **Pull request:** [#14: Publish Module 09: Ensemble Learning](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/14)
+- **Pull-request CI:** passed unit tests for Modules 00–09, executed all 29 course notebooks and completed a strict MkDocs build.
+- **GitHub Pages deployment:** the deployment workflow for the merge commit completed successfully.
+- **Post-merge test workflow:** a push-triggered test workflow was still running when this status page was refreshed; its completion is not implied by the pull-request CI result.
 
-The visual-learning quality pass now adds one Mermaid concept map and one accessible SVG chart to each published module lesson page, a consolidated gallery, expanded step-by-step worked walkthroughs and consistent lesson follow-up links. Module 00 now also has a dedicated exercises-and-solutions page.
+The visual-learning quality pass adds a Mermaid concept map and an accessible SVG chart to each published module lesson page, a consolidated gallery, expanded step-by-step worked walkthroughs and consistent lesson follow-up links. Module 00 also has a dedicated exercises-and-solutions page.
 
 See the [teaching website audit](../teaching-website-audit.md) for the findings and [module development standard](../module-development-standard.md) for the publication checklist.
 
