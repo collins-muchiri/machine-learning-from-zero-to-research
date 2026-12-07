@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–07 have published teaching packages. Modules 08–28 are roadmap outlines and are not yet complete teaching modules.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–08 have published teaching packages. Modules 09–28 are roadmap outlines and are not yet complete teaching modules.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -46,6 +46,8 @@ The roadmap contains 29 modules across six stages. **Modules 00–07 have publis
 **Module 06:** [Twelve lessons, three executable notebooks, synthetic regression and classification datasets, model comparison utilities and a supervised-learning capstone](../module-06/index.md).
 
 **Module 07:** [Twelve lessons, three executable validation and evaluation notebooks, leakage-safe split utilities, metric and calibration functions, bootstrap uncertainty tools, synthetic grouped/time-indexed datasets and a model-evaluation capstone](../module-07/index.md).
+
+**Module 08:** [Twelve lessons, three executable clustering and representation notebooks, synthetic profile datasets, K-means/hierarchical/density/mixture comparisons, PCA and manifold visualisation, anomaly detectors, validation metrics, stability utilities and a responsible discovery capstone](../module-08/index.md).
 
 ## Stage 3: Deep learning and modern model families
 

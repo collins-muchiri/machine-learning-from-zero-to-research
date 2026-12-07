@@ -4,9 +4,9 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 ## Current release
 
-**Published teaching packages:** Modules 00–07 have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has an expanded lesson guide. Module 07 now has a complete validation and evaluation teaching package.
+**Published teaching packages:** Modules 00–08 have dedicated teaching pages, practical notebooks, assessments and applied work. Module 04 has an expanded lesson guide. Modules 07 and 08 now have complete evaluation and unsupervised-learning teaching packages.
 
-**Roadmap outlines only:** Modules 08–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
+**Roadmap outlines only:** Modules 09–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
 
 ## Module-by-module status
 
@@ -20,7 +20,7 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 | 05 | Data Science and Scientific Computing | Teaching package published | Twelve lessons, three notebooks, synthetic data, worked examples, exercises and solutions, tested data pipeline, case study and capstone |
 | 06 | Supervised Learning | Teaching package published | Twelve lessons, three notebooks, synthetic regression and classification datasets, tested model utilities, examples, exercises, assessment and capstone |
 | 07 | Model Evaluation and Validation | Teaching package published | Twelve lessons, three executable notebooks, synthetic grouped/time-indexed datasets, split diagnostics, metrics, calibration, bootstrap and subgroup utilities, assessment and capstone |
-| 08 | Unsupervised Learning | Roadmap outline only | Build clustering and dimensionality-reduction lessons, datasets, labs, stability exercises and assessment |
+| 08 | Unsupervised Learning | Teaching package published | Twelve lessons, three executable notebooks, synthetic service-profile and two-moons datasets, clustering/metric/stability utilities, anomaly detectors, assessment and responsible discovery capstone |
 | 09 | Ensemble Learning | Roadmap outline only | Build ensemble lessons, comparative experiments, model interpretation labs and project |
 | 10 | Advanced Statistical and Probabilistic Learning | Roadmap outline only | Build probabilistic modelling lessons, uncertainty labs, worked derivations and assessment |
 | 11 | Advanced Optimisation | Roadmap outline only | Build numerical optimisation lessons, controlled experiments, diagnostics and project |
@@ -44,14 +44,14 @@ The programme roadmap contains 29 modules. This page distinguishes material that
 
 ## Release evidence
 
-The Module 06 release was checked on 7 December 2026:
+The Module 07 release was checked on 7 December 2026:
 
 - The test workflow completed successfully, including unit tests and execution of all 23 notebooks for Modules 00–07.
 - The GitHub Pages workflow completed successfully, including the strict MkDocs build and deployment.
-- The current published release is commit `0be2989e6ba3431cbd743802fe4895571a339bed`.
+- The Module 07 merge is commit `50eff25264d85350f845cc5943b450b0068e30d6`. Its post-merge unit tests, 23 notebooks and strict documentation build passed, and GitHub Pages deployment succeeded.
 
 See the [teaching website audit](../teaching-website-audit.md) for the findings and [module development standard](../module-development-standard.md) for the publication checklist.
 
 ## Build order
 
-Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 08 is the next priority after the completed evaluation and validation module. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 09 is the next priority after the completed unsupervised-learning module. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
