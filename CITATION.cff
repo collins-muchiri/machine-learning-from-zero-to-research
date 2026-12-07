@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this course in a research project, please cite it using this metadata."
+type: software
+title: "Machine Learning, from Zero to Research"
+authors:
+  - family-names: Kamama
+    given-names: "Muchiri Collins"
+version: "0.2.0"
+date-released: 2026-12-07
+repository-code: "https://github.com/collins-muchiri/machine-learning-from-zero-to-research"
+abstract: >-
+  An open, project-led machine learning curriculum that connects mathematical
+  foundations, practical implementation, model evaluation, engineering and
+  reproducible research. Modules 00 through 10 currently have published
+  teaching packages; later modules remain curriculum outlines.
