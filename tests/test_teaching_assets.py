@@ -183,8 +183,9 @@ def test_module03_function_families_explains_origin_and_recognition():
     section = lesson[section_start:section_end]
 
     for phrase in [
-        "Where do these families exist?",
-        "Where does this formula come from?",
+        "Why do these families exist?",
+        "Where do the formulas come from?",
+        "Derivation from a simple situation",
         "How can you identify",
         "Try identifying the function form",
         "Compare the families at a glance",
