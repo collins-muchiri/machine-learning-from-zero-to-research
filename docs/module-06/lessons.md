@@ -49,8 +49,6 @@ The goal is not merely to minimise training loss. A useful model should perform 
 
 **Worked example**
 
-**Worked example**
-
 A dataset has three labelled examples: (hours=2, completed=0), (hours=4, completed=1) and (hours=5, completed=1). The feature matrix X contains the hours column and the target y contains the completion labels. A model learns a mapping from hours to completion probability. The record ID is not included as a predictor because it is only an identifier.
 
 **Practical task**
@@ -91,8 +89,6 @@ Inspect linearity, residual patterns, influential observations, collinearity and
 
 **Worked example**
 
-**Worked example**
-
 For observations (x,y) = (1,3), (2,5) and (3,7), the line y_hat = 1 + 2x predicts 3, 5 and 7. The residuals are all zero and RSS is zero. If the third outcome were 8 instead, its residual would be 1; least squares would adjust the line to balance the squared errors across all observations.
 
 ??? question "Check your understanding"
@@ -123,8 +119,6 @@ RSS(beta) + alpha * sum_j |beta_j|.
 Elastic net combines L1 and L2 penalties. Ridge tends to shrink coefficients towards zero; lasso can set some coefficients exactly to zero. Elastic net combines shrinkage and sparse feature selection behaviour. The intercept is normally not penalised.
 
 The regularisation parameter alpha controls the penalty strength. A larger value produces more shrinkage. Feature scaling is important because penalties act on coefficient magnitudes. Fit scaling inside a training-only pipeline, not on the complete dataset.
-
-**Worked example**
 
 **Worked example**
 
@@ -159,8 +153,6 @@ For multiclass problems, multinomial logistic regression uses a softmax transfor
 
 **Worked example**
 
-**Worked example**
-
 A logistic model has linear score z = -1 + 0.8(2) = 0.6. The sigmoid gives p = 1 / (1 + exp(-0.6)) ≈ 0.646. At a threshold of 0.5 the predicted class is positive. The probability is not a certainty and should be evaluated for calibration and decision costs.
 
 ??? question "Check your understanding"
@@ -187,8 +179,6 @@ d(x,z) = sqrt(sum_j (x_j-z_j)^2).
 Classification commonly uses majority vote or distance-weighted vote. Regression commonly averages neighbouring target values. A small k can be sensitive to noise; a large k produces smoother predictions and may miss local patterns.
 
 KNN is sensitive to feature scale because distances combine units. Standardisation should be fitted only on the training data and then applied consistently to later observations.
-
-**Worked example**
 
 **Worked example**
 
@@ -222,8 +212,6 @@ The naive assumption is that features are conditionally independent given the cl
 - Multinomial Naive Bayes is commonly used for non-negative count features, such as token counts.
 
 The correct variant depends on the feature representation. Do not apply MultinomialNB directly to arbitrary continuous measurements.
-
-**Worked example**
 
 **Worked example**
 
@@ -262,8 +250,6 @@ Regression trees use a numerical loss such as squared error to choose splits.
 
 **Worked example**
 
-**Worked example**
-
 A node has six positive and four negative observations. Its Gini impurity is 1 - (0.6² + 0.4²) = 0.48. A candidate split creates a pure left node of four positives and a right node of two positives and four negatives. The weighted child impurity is about 0.267, so the impurity reduction is about 0.213.
 
 ??? question "Check your understanding"
@@ -292,8 +278,6 @@ A kernel computes similarities in an implicit feature space. The radial basis fu
 K(x,z) = exp(-gamma ||x-z||^2).
 
 For the RBF kernel, gamma controls the influence radius of individual observations. SVMs are sensitive to feature scaling. Probability estimates from SVC are obtained through an additional calibration procedure and should not automatically be assumed well calibrated.
-
-**Worked example**
 
 **Worked example**
 
@@ -329,8 +313,6 @@ A Poisson model assumes conditional mean and variance are equal under its canoni
 
 **Worked example**
 
-**Worked example**
-
 A Poisson regression model uses log(E[Y|x]) = beta_0 + beta_1 x. If the linear predictor is 1, the expected count is exp(1) ≈ 2.72. If an exposure offset is needed, include it explicitly. Check overdispersion and dependence before treating the Poisson mean-variance assumption as reasonable.
 
 ??? question "Check your understanding"
@@ -357,8 +339,6 @@ A classifier may estimate P(Y=1|X). A threshold t converts this probability into
 A calibrated model has probabilities that correspond to empirical event frequencies over groups of predictions. For example, among cases assigned a probability near 0.7, about 70% should be positive in a sufficiently large representative sample if calibration holds.
 
 The decision threshold depends on the relative consequences of false positives and false negatives, capacity constraints, policy rules and the use context. It should not be chosen by inspecting the final test set repeatedly. Module 07 will study calibration curves, proper scoring rules and threshold evaluation in more depth.
-
-**Worked example**
 
 **Worked example**
 
@@ -389,8 +369,6 @@ Use ColumnTransformer and Pipeline for mixed data when appropriate. Choose encod
 
 **Worked example**
 
-**Worked example**
-
 A training pipeline imputes missing numeric values, standardises numeric columns, one-hot encodes categories and fits logistic regression. The whole pipeline is fitted only on the training fold. The validation fold receives the learned transformations without refitting them. This prevents information from validation observations leaking into preprocessing parameters.
 
 ??? question "Check your understanding"
@@ -413,8 +391,6 @@ Build a scikit-learn Pipeline that standardises numerical predictors and fits lo
 Predictive models can reproduce gaps in training data, perform differently across groups and create harms when used beyond their intended purpose. A model card should document intended task, data provenance, target definition, features, training procedure, evaluation context, limitations and appropriate use.
 
 Feature importance or coefficient magnitude is not a causal explanation. Subgroup performance comparisons require adequate sample size and a valid evaluation design. Module 07 develops robust subgroup and error analysis.
-
-**Worked example**
 
 **Worked example**
 

@@ -107,3 +107,14 @@ def test_module_overview_and_lesson_pages_have_next_previous_navigation():
             assert 'class="module-path-nav"' in text, (
                 f"{path} is missing the styled navigation component"
             )
+
+def test_modules_05_and_06_have_a_worked_example_in_every_lesson():
+    for number in [5, 6]:
+        path = DOCS / f"module-{number:02d}" / "lessons.md"
+        text = path.read_text(encoding="utf-8")
+        assert text.count("**Worked example**") == 12, (
+            f"Module {number:02d} should have one worked example for each of its 12 lessons"
+        )
+
+    module06 = (DOCS / "module-06" / "lessons.md").read_text(encoding="utf-8")
+    assert module06.count('??? question "Check your understanding"') == 11

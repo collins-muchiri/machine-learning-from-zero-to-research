@@ -41,8 +41,6 @@ A data investigation begins with a question, not a chart or a tool. A clear plan
 
 **Worked example**
 
-**Worked example**
-
 A programme manager asks, "Which service categories have the highest monthly demand?" The question becomes an analysis plan only after the analyst defines the unit of analysis (one service request), the period (calendar month), the category field and the measure (count of requests). A useful output is a monthly count by category, accompanied by a completeness check for the date and category fields.
 
 **Practical task**
@@ -66,8 +64,6 @@ A fictional programme manager asks: "Which service categories have the greatest 
 **Core ideas**
 
 CSV is portable but does not preserve rich data types. JSON supports nested structures. Excel workbooks may contain multiple sheets and formulas. Parquet is a columnar format suited to analytical workloads. SQLite stores relational tables in a local database. APIs provide programmatic access but require attention to authentication, pagination, rate limits, terms and timeouts.
-
-**Worked example**
 
 **Worked example**
 
@@ -99,8 +95,6 @@ Sensitive service records require data minimisation, access control, lawful auth
 
 **Worked example**
 
-**Worked example**
-
 A source file is acquired and its SHA-256 checksum is recorded as `hash_A`. After a documented transformation, the output checksum becomes `hash_B`. The different hashes establish that the files differ; they do not establish which file is correct. The provenance record should retain the source identity, access date, transformation script, parameters and output hash.
 
 **Practical task**
@@ -126,8 +120,6 @@ Create a provenance register for the supplied synthetic records. Generate SHA-25
 **Core ideas**
 
 A schema describes structure and expected types. A data dictionary adds meaning, definitions, units, allowed values and missing-value conventions. A primary key identifies a record. A foreign key links a record to another table. Join cardinality matters: an unexpected many-to-many join can multiply rows and distort totals.
-
-**Worked example**
 
 **Worked example**
 
@@ -157,8 +149,6 @@ Data quality is contextual. Completeness, uniqueness, validity, consistency, tim
 
 **Worked example**
 
-**Worked example**
-
 A 250-row table has 12 missing service dates. Missing-date rate is 12 / 250 = 4.8%. Five rows have duplicate identifiers and eight have invalid categories. These issue counts may overlap, so they must not be added and reported as 25 distinct bad rows. Preserve a separate row-level flag for each rule.
 
 **Practical task**
@@ -183,8 +173,6 @@ Audit the synthetic requests table. Report missingness by column, duplicate rows
 **Core ideas**
 
 Cleaning should be explicit, reversible where possible and traceable. Preserve raw source files. Store a cleaned copy and record the rules applied. Deduplication requires a definition of what makes two records duplicates. Imputation requires a reasoned model of missingness and should not be treated as a purely mechanical step.
-
-**Worked example**
 
 **Worked example**
 
@@ -216,8 +204,6 @@ EDA is a process for understanding a dataset and generating questions. It can re
 
 **Worked example**
 
-**Worked example**
-
 Monthly request counts are [8, 9, 10, 11, 45]. The mean is 16.6, while the median is 10. The high final value pulls the mean upward. Report both summaries and inspect the observation before interpreting it as a demand surge; it may be a real event, a data-entry error or a change in reporting coverage.
 
 **Practical task**
@@ -241,8 +227,6 @@ Summarise request counts and delivered quantities by service type, county and mo
 **Core ideas**
 
 Use histograms for distributions, box plots for spread and potential outliers, bar charts for category comparisons, line charts for ordered time and scatter plots for relationships between numerical variables. Avoid decorative 3D effects, truncated axes that exaggerate differences and colour choices that obscure meaning.
-
-**Worked example**
 
 **Worked example**
 
@@ -274,8 +258,6 @@ Chunking can reduce peak memory usage when processing files larger than availabl
 
 **Worked example**
 
-**Worked example**
-
 For delivered quantities [10, 20, 30] and planned quantities [20, 25, 40], the delivery rates are [0.50, 0.80, 0.75]. A vectorised NumPy expression `delivered / planned` returns the same rates as a loop. Compare the outputs before benchmarking; a faster calculation with a different result is not an improvement.
 
 **Practical task**
@@ -301,8 +283,6 @@ Compute delivered quantity rates using a loop and a vectorised NumPy expression.
 **Core ideas**
 
 A reproducible workflow documents inputs, software versions, parameters and execution steps. Notebooks are useful for exploration and teaching but should not be the only implementation of a repeatable pipeline. Separate reusable logic into importable functions and keep configuration distinct from processing code.
-
-**Worked example**
 
 **Worked example**
 
@@ -332,8 +312,6 @@ A pipeline is a repeatable sequence of transformations from source to output. Ea
 
 **Worked example**
 
-**Worked example**
-
 A pipeline expects every `site_id` in the request table to exist in the site register. A validation test checks that the unmatched-key count is zero. When one request refers to site Z, the test fails with a clear message and the pipeline stops before producing a misleading aggregate. A quality report retains the offending key for investigation.
 
 **Practical task**
@@ -357,8 +335,6 @@ Run the Module 05 service pipeline. Verify row counts, duplicate handling, join 
 **Core ideas**
 
 A useful report states the question, data sources, unit of analysis, methods, results and limitations. Every chart needs a clear message and context. Recommendations should be traceable to evidence. Distinguish what the data show from what the analyst infers.
-
-**Worked example**
 
 **Worked example**
 
