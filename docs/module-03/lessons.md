@@ -1011,6 +1011,8 @@ Use the package gradient checker on the regression loss. Then deliberately chang
 2. Why does an extremely small step not guarantee a more accurate result?
 3. What does a passing gradient check establish, and what does it not establish?
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
