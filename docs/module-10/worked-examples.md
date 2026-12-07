@@ -1,4 +1,6 @@
-# Module 10 worked examples\n\n## Complete worked walkthroughs
+# Module 10 worked examples
+
+## Complete worked walkthroughs
 
 Each example shows the reasoning before the calculation. Use the matching notebook after you can reproduce the hand calculation.
 
