@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The curriculum contains 29 modules across six stages. Modules 00 and 01 now have complete teaching materials. Remaining modules will be expanded into the same learning pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
+The curriculum contains 29 modules across six stages. Modules 00, 01 and 02 now have complete teaching materials. Remaining modules will be expanded using the same pattern: lessons, visual explanations, worked examples, labs, assessments and projects.
 
 ## Stage 0: Orientation
 
@@ -15,12 +15,14 @@ The curriculum contains 29 modules across six stages. Modules 00 and 01 now have
 | Module | Title | Main competency |
 |---:|---|---|
 | 01 | [Python Programming for Machine Learning](../module-01/index.md) | Write, test and organise Python data workflows |
-| 02 | [Linear Algebra](foundations.md#module-02-linear-algebra-for-machine-learning) | Work with vectors, matrices and decompositions |
+| 02 | [Linear Algebra for Machine Learning](../module-02/index.md) | Represent data, solve systems, fit linear models and reduce dimensions |
 | 03 | [Calculus and Optimisation Foundations](foundations.md#module-03-calculus-and-optimisation-foundations) | Understand derivatives, gradients and optimisation |
 | 04 | [Probability and Statistics](foundations.md#module-04-probability-and-statistics) | Reason about uncertainty and inference |
 | 05 | [Data Science and Scientific Computing](foundations.md#module-05-data-science-and-scientific-computing) | Prepare, inspect and communicate data |
 
-**Module 01:** [Lessons, three executable notebooks, worked solutions, assessment and data-quality capstone](../module-01/index.md).
+**Module 01:** [Lessons, three notebooks, worked solutions, assessment and data-quality capstone](../module-01/index.md).
+
+**Module 02:** [Ten lessons, three notebooks, mathematical worked examples, assessments and NumPy regression/PCA project](../module-02/index.md).
 
 ## Stage 2: Classical machine learning
 
