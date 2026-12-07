@@ -37,7 +37,7 @@ Strang, G., & Herman, E. J. (2016). *Calculus Volume 3*. OpenStax. <https://open
 | 3 | Partial derivatives and gradients | [4] |
 | 4 | Chain rule and computational graphs | [1], [3] |
 | 5 | Jacobians and Hessians | [3], [4] |
-| 6 | Taylor approximation | [1], [3] |
+| 6 | Taylor approximation | [1], [3], [4] |
 | 7 | Gradient descent and learning rates | [2], [3] |
 | 8 | Convexity and optimisation | [2], [3] |
 | 9 | Constrained optimisation | [2], [3] |
