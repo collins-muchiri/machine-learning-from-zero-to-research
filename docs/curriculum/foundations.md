@@ -100,8 +100,8 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 ## Module 04: Probability and Statistics
 
-**Prerequisites:** Algebra and basic calculus recommended.  
-**Purpose:** Develop the language of uncertainty, sampling and statistical evidence.
+**Prerequisites:** Algebra and Python; calculus is recommended.  
+**Purpose:** Develop rigorous reasoning about uncertainty, distributions, sampling and statistical evidence.
 
 ### Lessons
 1. Events, sample spaces and probability axioms
@@ -117,11 +117,13 @@ This stage builds the conceptual, computational and mathematical foundations use
 11. Correlation, confounding and uncertainty
 12. Multiple comparisons and statistical power
 
-**Lab:** Simulate sampling distributions and compare frequentist and Bayesian reasoning on a simple problem.
+**Practical notebooks:** Probability fundamentals; distributions, sampling and inference; Bayesian probabilistic modelling.
 
-**Assessment:** Interpret confidence intervals, p-values and posterior probabilities without conflating their meanings.
+**Capstone:** Model synthetic weekly service requests with a Gamma-Poisson model and referral completion with a Beta-Binomial model. Compare frequentist and Bayesian estimates, conduct posterior predictive simulation and communicate limitations.
 
-**Exit evidence:** Produce a short statistical analysis with assumptions and uncertainty clearly stated.
+**Assessment:** Probability calculations, distribution selection, sampling and inference, Bayesian reasoning, reproducible analysis and communication.
+
+**Teaching materials:** [Complete Module 04 lessons, worked examples, exercises, case study, assessment and capstone](../module-04/index.md).
 
 ## Module 05: Data Science and Scientific Computing
 
