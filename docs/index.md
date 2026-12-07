@@ -4,7 +4,7 @@
 
 Welcome to a free, open curriculum for learning machine learning through mathematics, implementation, experiments and real-world projects.
 
-**Course status:** Modules 00–06 currently have published teaching packages. Modules 07–28 are curriculum roadmaps, not completed teaching modules yet. Check the [module development status](curriculum/development-status.md), [teaching website audit](teaching-website-audit.md) and [module development standard](module-development-standard.md) before choosing a later module.
+**Course status:** Modules 00–07 currently have published teaching packages. Modules 08–28 remain curriculum roadmaps, not completed teaching modules yet. Check the [module development status](curriculum/development-status.md), [teaching website audit](teaching-website-audit.md) and [module development standard](module-development-standard.md) before choosing a later module.
 
 <div class="grid cards" markdown>
 

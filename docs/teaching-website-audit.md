@@ -1,7 +1,7 @@
 # Teaching website audit
 
 **Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
-**Reviewed release:** `0be2989e6ba3431cbd743802fe4895571a339bed`  
+**Reviewed release:** `Module 07 release pending merge`  
 **Review date:** 7 December 2026  
 **Scope:** Curriculum map, module pages, lessons, examples, exercises, notebooks, datasets, reusable code, tests, navigation and deployment workflow.
 
