@@ -31,6 +31,9 @@ flowchart TD
 
 ## Lesson 1. Functions, limits and continuity
 
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1).
+
+
 ### Learning objectives
 
 - Explain a function as a mapping from inputs to outputs.
@@ -282,6 +285,9 @@ Use NumPy to evaluate and plot $f(x)=x^2-4x+5$ over a range. Identify the input 
 
 ## Lesson 2. Derivatives and rates of change
 
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1).
+
+
 ### Learning objectives
 
 - Calculate an average rate of change.
@@ -388,6 +394,9 @@ Differentiate several polynomials by hand. Use the central difference utility in
 
 ## Lesson 3. Partial derivatives and gradients
 
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1).
+
+
 ### Learning objectives
 
 - Distinguish single-variable and multivariable functions.
@@ -491,6 +500,9 @@ Calculate a two-variable gradient by hand, verify it with numerical partial deri
 
 ## Lesson 4. Chain rule and computational graphs
 
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
+
 ### Learning objectives
 
 - Differentiate a composite function with the chain rule.
@@ -567,6 +579,9 @@ Draw the regression computation as a directed graph. Label each node with its va
 ---
 
 ## Lesson 5. Jacobians and Hessians
+
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
 
 ### Learning objectives
 
@@ -666,6 +681,9 @@ Use the numerical Jacobian and Hessian functions for small functions. Compare th
 
 ## Lesson 6. Taylor approximation
 
+**Source basis:** [OpenStax Calculus Volume 1](references.md#openstax-calculus-1); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
+
 ### Learning objectives
 
 - Construct first- and second-order Taylor approximations.
@@ -725,6 +743,9 @@ Approximate a quadratic function using first- and second-order Taylor expression
 ---
 
 ## Lesson 7. Gradient descent and learning rates
+
+**Source basis:** [Boyd and Vandenberghe (2004)](references.md#boyd-vandenberghe-2004); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
 
 ### Learning objectives
 
@@ -790,6 +811,9 @@ Train the same regression model with several learning rates. Plot the loss histo
 
 ## Lesson 8. Convexity and optimisation
 
+**Source basis:** [Boyd and Vandenberghe (2004)](references.md#boyd-vandenberghe-2004); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
+
 ### Learning objectives
 
 - Define convexity and identify simple convex functions.
@@ -838,6 +862,9 @@ Construct a quadratic objective from a symmetric matrix. Use its eigenvalues to 
 ---
 
 ## Lesson 9. Constrained optimisation
+
+**Source basis:** [Boyd and Vandenberghe (2004)](references.md#boyd-vandenberghe-2004); [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
 
 ### Learning objectives
 
@@ -908,6 +935,9 @@ Solve a two-variable quadratic objective under a linear equality constraint. Dra
 ---
 
 ## Lesson 10. Numerical differentiation and gradient checking
+
+**Source basis:** [Nocedal and Wright (2006)](references.md#nocedal-wright-2006).
+
 
 ### Learning objectives
 
