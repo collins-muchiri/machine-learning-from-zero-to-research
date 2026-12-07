@@ -172,3 +172,4 @@ Do not turn a model interval into a guaranteed operational range. Pair probabili
 ## Further study
 
 Continue with the [worked examples](worked-examples.md), [exercises and solutions](exercises-solutions.md), [case study](case-study.md), [assessment](assessment.md) and [portfolio project](project.md).
+\n## Continue through the course\n\n<div class="module-path-nav" markdown>\n\n<div markdown>\n\n<span class="path-label">PREVIOUS MODULE</span>\n\n[Module 09: Ensemble Learning](../module-09/index.md)\n\n</div>\n\n<div markdown>\n\n<span class="path-label">MODULE OVERVIEW</span>\n\n[Module 10 overview](index.md)\n\n</div>\n\n</div>\n
