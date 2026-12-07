@@ -122,3 +122,25 @@ See the [project brief](project.md), [case study](case-study.md), [assessment ru
 ## Next step
 
 Continue to [Module 06: Supervised Learning](../module-06/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 04: Probability and Statistics](../module-04/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 06: Supervised Learning](../module-06/index.md)
+
+</div>
+
+</div>

@@ -127,3 +127,25 @@ A learner completes Module 01 when their project can load a dataset, validate ex
 ## Next step
 
 Continue to [Module 02: Linear Algebra for Machine Learning](../module-02/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 00: Introduction to Machine Learning](../module-00/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+</div>

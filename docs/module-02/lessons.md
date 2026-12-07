@@ -612,3 +612,25 @@ print(np.linalg.cond(A))
 **Common pitfall:** A low residual does not guarantee a well-conditioned or interpretable model. Consider rank, scaling, sampling and model assumptions as well.
 
 **Knowledge check:** Why is lstsq generally preferable to explicitly computing the inverse of A-transpose-A and multiplying it by A-transpose-b? What does a very large condition number suggest?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 03: Calculus and Optimisation Foundations](../module-03/index.md)
+
+</div>
+
+</div>

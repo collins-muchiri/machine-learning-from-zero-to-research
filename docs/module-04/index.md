@@ -137,3 +137,25 @@ Run the notebooks with JupyterLab. The course CI workflow executes notebooks 00â
 ## Next step
 
 Continue to [Module 05: Data Science and Scientific Computing](../module-05/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 03: Calculus and Optimisation Foundations](../module-03/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 05: Data Science and Scientific Computing](../module-05/index.md)
+
+</div>
+
+</div>

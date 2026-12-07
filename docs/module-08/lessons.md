@@ -325,3 +325,28 @@ Complete the capstone report with a methods section, validation table, cluster p
 - [ ] I can measure sensitivity and stability.
 - [ ] I can profile groups in original feature units.
 - [ ] I can communicate uncertainty and prevent harmful overinterpretation.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT DEVELOPMENT STAGE</span>
+
+[Check what is published and what is still planned](../curriculum/development-status.md)
+
+</div>
+
+</div>
+
+
+*Module 09 is a roadmap outline, not a published teaching package. Complete the Module 08 capstone before selecting the next topic.*

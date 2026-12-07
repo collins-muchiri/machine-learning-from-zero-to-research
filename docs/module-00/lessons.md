@@ -313,3 +313,25 @@ Responsibility is not a final checklist. Data collection, target selection, depl
 **Check:** Why does de-identification not eliminate privacy risk? What makes human oversight meaningful? Name two events that should trigger review or suspension.
 
 **Takeaway:** A prediction is evidence to interpret, not an instruction that removes accountability from the organisation or person using it.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">COURSE ROADMAP</span>
+
+[Start with the learning roadmap](../roadmap.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+</div>

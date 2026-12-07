@@ -325,3 +325,25 @@ Complete the Module 07 capstone. Present the design before the result, show fold
 - [ ] I can estimate uncertainty and perform paired model comparisons.
 - [ ] I can investigate subgroup performance and distribution shift.
 - [ ] I can produce a reproducible evaluation report with limitations.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 06: Supervised Learning](../module-06/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+</div>

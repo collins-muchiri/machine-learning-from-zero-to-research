@@ -122,3 +122,28 @@ Submit a reproducible project containing:
 ## Next step
 
 **Module 09: Ensemble Learning is planned, not yet published.** Complete this module's capstone, exercises and assessment before advancing. The [development status](../curriculum/development-status.md) identifies what is currently available.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT DEVELOPMENT STAGE</span>
+
+[Check what is published and what is still planned](../curriculum/development-status.md)
+
+</div>
+
+</div>
+
+
+*Module 09 is a roadmap outline, not a published teaching package. Complete the Module 08 capstone before selecting the next topic.*

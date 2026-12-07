@@ -142,3 +142,25 @@ Open notebooks using JupyterLab or the notebook interface in your preferred edit
 ## Next step
 
 Continue to [Module 04: Probability and Statistics](../module-04/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 04: Probability and Statistics](../module-04/index.md)
+
+</div>
+
+</div>

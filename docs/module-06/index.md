@@ -152,3 +152,25 @@ Module 06 introduces a basic held-out test split and foundational metrics so lea
 ## Next step
 
 Continue to [Module 07: Model Evaluation and Validation](../module-07/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 05: Data Science and Scientific Computing](../module-05/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+</div>

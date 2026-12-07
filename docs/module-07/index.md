@@ -103,3 +103,25 @@ A learner completes the module when they can submit a clean, reproducible reposi
 ## Next step
 
 Continue to [Module 08: Unsupervised Learning](../module-08/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 06: Supervised Learning](../module-06/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+</div>

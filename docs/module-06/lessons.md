@@ -331,3 +331,25 @@ Complete the integrated capstone. Write a concise model report for each target, 
 - I can interpret a predicted probability separately from a final decision.
 - I can create a reproducible scikit-learn pipeline.
 - I can explain the limits of observational prediction and document intended use.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 05: Data Science and Scientific Computing](../module-05/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+</div>

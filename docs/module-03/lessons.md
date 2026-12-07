@@ -756,3 +756,25 @@ Use the package gradient checker on the regression loss. Then deliberately chang
 1. Why is central difference often preferred for checking?
 2. Why does an extremely small step not guarantee a more accurate result?
 3. What does a passing gradient check establish, and what does it not establish?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 04: Probability and Statistics](../module-04/index.md)
+
+</div>
+
+</div>

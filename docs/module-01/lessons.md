@@ -508,3 +508,25 @@ A robust audit separates detection from correction. Flag invalid values before c
 **Pitfall:** A script that exits successfully can still produce an incorrect report. Assert important invariants, test the functions and review the results.
 
 **Check:** Why does data quality depend on intended use? Why should raw data remain unchanged?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 00: Introduction to Machine Learning](../module-00/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+</div>

@@ -1,8 +1,23 @@
-# Machine Learning Complete
+<div class="course-hero" markdown>
 
-**From first principles to production systems and advanced research.**
+<span class="course-kicker">Open, project-led learning programme</span>
 
-Welcome to a free, open curriculum for learning machine learning through mathematics, implementation, experiments and real-world projects.
+# Machine Learning, from first principles to research
+
+<p class="hero-lead">Build strong foundations, understand the mathematics, run reproducible experiments and turn machine learning methods into reliable projects.</p>
+
+<div class="course-hero__actions">
+<a class="md-button md-button--primary" href="roadmap.md">Explore the learning roadmap</a>
+<a class="md-button" href="visual-learning-gallery.md">Browse visual learning aids</a>
+</div>
+
+<div class="course-stats">
+<div><strong>9</strong><span>published modules</span></div>
+<div><strong>99</strong><span>sequenced lessons</span></div>
+<div><strong>26</strong><span>executable notebooks</span></div>
+</div>
+
+</div>
 
 **Course status:** Modules 00–08 have published teaching packages. Modules 09–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 

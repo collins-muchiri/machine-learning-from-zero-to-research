@@ -102,3 +102,25 @@ You are ready for Module 01 when you can describe the decision before naming an 
 ## Next step
 
 Continue to [Module 01: Python Programming for Machine Learning](../module-01/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">COURSE ROADMAP</span>
+
+[Start with the learning roadmap](../roadmap.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+</div>
