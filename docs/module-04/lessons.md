@@ -382,6 +382,8 @@ Create a small vector of hypothetical p-values. Compare unadjusted decisions wit
 - [ ] I can reproduce the probability, inference and Bayesian notebook results.
 - [ ] I can communicate uncertainty without overstating the evidence.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
