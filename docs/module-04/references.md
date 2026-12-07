@@ -22,6 +22,12 @@ Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A pr
 
 **Relevant material:** multiple hypothesis testing and false discovery rate control.
 
+### 4. Cohen (1988): *Statistical Power Analysis for the Behavioral Sciences*, 2nd edition {#cohen-power-1988}
+
+Cohen, J. (1988). *Statistical Power Analysis for the Behavioral Sciences* (2nd ed.). Lawrence Erlbaum Associates. Publisher record: <https://www.routledge.com/Statistical-Power-Analysis-for-the-Behavioral-Sciences/Cohen/p/book/9780805802832>.
+
+**Relevant material:** effect size, power analysis and sample-size planning. Use the assumptions and conventions of the specific statistical test when applying power calculations.
+
 ## Lesson-to-source map
 
 | Lesson | Topic | Source basis |
