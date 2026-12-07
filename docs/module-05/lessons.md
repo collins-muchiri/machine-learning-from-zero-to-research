@@ -392,6 +392,8 @@ Prepare a one-page evidence brief for a non-technical programme manager. Include
 
 A learner is ready to complete the capstone when they can explain the grain of each dataset, trace its origin, identify and document defects, build a validated join, reproduce summaries and explain uncertainty and limitations.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
