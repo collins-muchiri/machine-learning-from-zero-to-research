@@ -24,7 +24,9 @@ Every substantial lesson should include:
 7. Lab or exercise with expected evidence.
 8. Assessment and solution guidance where appropriate.
 9. Real-world application and limitations.
-10. Further reading with attribution.
+10. Further reading with complete source attribution.
+11. Dataset provenance, licence and retrieval details where external data are used.
+12. A reproduction manifest for research experiments, including environment, versions, seeds and deviations.
 
 ## Code standards
 
@@ -41,6 +43,7 @@ Every substantial lesson should include:
 - [ ] The change has a clear learning purpose.
 - [ ] Technical claims and references have been checked.
 - [ ] Code examples run or limitations are stated.
-- [ ] Links and navigation work.
+- [ ] Links and navigation work, including source references.
 - [ ] No credentials or restricted data are included.
-- [ ] The website builds successfully.
+- [ ] Layout is checked at phone, tablet and desktop widths; code and tables remain usable.
+- [ ] The website builds successfully and relevant automated tests pass.

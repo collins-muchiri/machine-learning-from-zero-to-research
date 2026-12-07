@@ -1,0 +1,4 @@
+# Reproducible development and CI test toolchain
+-r requirements-labs.txt
+ruff>=0.11,<1.0
+mypy>=1.15,<2.0

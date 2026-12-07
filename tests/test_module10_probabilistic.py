@@ -54,3 +54,13 @@ def test_conformal_quantile_and_intervals():
     assert np.allclose(upper, [26, 36])
     with pytest.raises(ValueError):
         conformal_quantile([], .1)
+
+
+def test_conformal_quantile_is_infinite_when_required_order_statistic_is_unavailable():
+    # With n=2 and alpha=0.1, ceil((n + 1) * (1 - alpha)) = 3 > n.
+    residuals = [0.2, 0.5]
+    assert np.isposinf(conformal_quantile(residuals, miscoverage=0.1))
+
+    lower, upper = split_conformal_interval([10.0, 20.0], residuals, miscoverage=0.1)
+    assert np.isneginf(lower).all()
+    assert np.isposinf(upper).all()

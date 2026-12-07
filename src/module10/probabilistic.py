@@ -86,7 +86,11 @@ def conformal_quantile(calibration_residuals, miscoverage: float = 0.1) -> float
         raise ValueError("absolute residuals cannot be negative")
     if not 0 < miscoverage < 1:
         raise ValueError("miscoverage must be strictly between zero and one")
-    rank = min(int(math.ceil((residuals.size + 1) * (1 - miscoverage))), residuals.size)
+    rank = int(math.ceil((residuals.size + 1) * (1 - miscoverage)))
+    if rank > residuals.size:
+        # The (n + 1)th order statistic is +infinity. Capping the rank at
+        # n would produce a finite interval and invalidate the guarantee.
+        return float("inf")
     return float(np.sort(residuals)[rank - 1])
 
 

@@ -1,0 +1,2 @@
+# Browser automation used by tests/test_responsive_site.py
+playwright>=1.54,<2.0

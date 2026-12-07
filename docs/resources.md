@@ -48,4 +48,8 @@ This list prioritises free documentation, open textbooks, lectures and practical
 - [3Blue1Brown](https://www.3blue1brown.com/) - visual mathematics.
 - [Distill](https://distill.pub/) - interactive explanations of machine learning concepts.
 
+## Citation and attribution
+
+When using any resource above in a lesson, cite the specific claim it supports and record the edition or documentation version. Follow the [source citation and attribution standard](source-attribution.md) for full references, dataset provenance, code attribution and figure licensing.
+
 External resources are supplementary. The course should remain understandable through its own notes, examples and assessments rather than requiring a paid subscription.

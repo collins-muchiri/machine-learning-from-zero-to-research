@@ -64,7 +64,7 @@ Project datasets must have documented provenance, licensing and permitted use. N
 
 ## Website and learning experience
 
-The course website is built with MkDocs Material and published using GitHub Actions. It includes searchable curriculum navigation, readable lesson pages, copyable code, mathematical rendering, responsive tables, accessible diagrams and a visual learning gallery. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for revision, or use the [study guide](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/study-guide/) to follow the lesson, example, notebook and exercise sequence.
+The course website is built with MkDocs Material and published using GitHub Actions. Its fluid layout is designed for narrow phones through wide desktop screens, with readable lesson text, horizontally scrollable code and tables, accessible diagrams and responsive navigation. Automated Chromium checks exercise representative pages at phone, tablet, laptop, desktop and wide-screen viewport sizes. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for revision, or use the [study guide](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/study-guide/) to follow the lesson, example, notebook and exercise sequence.
 
 ## Repository structure
 
@@ -122,6 +122,8 @@ Corrections, clearer explanations, accessible diagrams, tested examples and well
 
 ## Licence
 
-Course text and original learning materials are intended to be released under the Creative Commons Attribution 4.0 International licence. Code examples are intended to be released under the MIT License. Third-party resources retain their original licences. Licence files will be added with the corresponding materials.
+- **Software source code, tests, reusable code examples and scripts:** MIT License. See [LICENSE](LICENSE).
+- **Original course text, diagrams and other non-code learning materials:** Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Third-party works:** books, papers, datasets, packages, images and linked resources retain their own licences and terms. They are not relicensed by this repository.
 
 ---
