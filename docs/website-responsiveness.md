@@ -14,7 +14,7 @@ The learning site uses a fluid content container rather than a fixed page width.
 
 ## Browser verification matrix
 
-The automated Chromium suite in tests/test_responsive_site.py builds and serves the real MkDocs output, then checks the home page, Module 10 overview and lessons, visual gallery and resource page. It tests these representative viewport sizes:
+The automated Chromium suite in tests/test_responsive_site.py builds and serves the real MkDocs output, then checks the home page, Module 10 overview and lessons, visual gallery, resources, the citation audit and representative module reference pages. It tests these representative viewport sizes:
 
 | Device class | Widths and heights (CSS pixels) |
 |---|---|
