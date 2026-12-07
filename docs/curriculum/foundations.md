@@ -22,28 +22,35 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 **Exit evidence:** A one-page problem framing document with a testable objective and limitations.
 
+**Teaching materials:** [Complete Module 00 lessons, notebooks, assessment and portfolio materials](../module-00/index.md).
+
 ## Module 01: Python Programming for Machine Learning
 
-**Prerequisites:** None.  
-**Purpose:** Develop reliable programming skills for data analysis and model development.
+**Prerequisites:** Module 00 recommended; no previous programming experience is required.  
+**Purpose:** Develop reliable programming skills for data analysis, scientific computing and machine learning workflows.
 
 ### Lessons
-1. Python installation, environments and notebooks
-2. Variables, types, operators and control flow
-3. Functions, scope, modules and packages
-4. Data structures: lists, tuples, sets and dictionaries
-5. Files, exceptions and context managers
-6. Object-oriented programming and data classes
-7. NumPy arrays, broadcasting and vectorisation
-8. pandas Series, DataFrames and data transformations
-9. Visualisation with Matplotlib
-10. Testing, debugging, logging and code organisation
+1. Python installation, virtual environments, package management and notebooks
+2. Syntax, variables, types, operators and control flow
+3. Built-in data structures: lists, tuples, dictionaries, sets and comprehensions
+4. Functions, arguments, scope, documentation, modules and packages
+5. File handling with paths, text, CSV, JSON and exception handling
+6. NumPy arrays, shapes, dtypes, indexing, broadcasting and vectorisation
+7. pandas Series and DataFrames, data transformations, missingness and joins
+8. Visualisation and exploratory diagnostics with Matplotlib
+9. Debugging, tracebacks, assertions and logging
+10. Unit testing with pytest and maintainable code organisation
+11. Integrated data-quality validation and reporting workflow
 
-**Lab:** Build a reusable data quality and summary-report script.
+**Practical notebooks:** Python foundations; NumPy, pandas and visualisation; end-to-end data-quality audit.
 
-**Assessment:** Implement tested functions for missing-value summaries, type checks, descriptive statistics and export.
+**Capstone:** Build a reusable data-quality audit toolkit that checks schema, missingness, duplicates, numeric ranges and approved categories; produces charts and a machine-readable report; preserves raw source data; and includes automated tests.
 
-**Exit evidence:** A small Python package with tests, README and reproducible environment.
+**Assessment:** Implement tested functions for schema checks, missing-value profiling, duplicate-key detection, range validation, category validation and report export.
+
+**Exit evidence:** A reproducible Python package with tests, documentation, notebooks and a data-quality interpretation brief.
+
+**Teaching materials:** [Complete Module 01 lessons, notebooks, solutions and data-quality project](../module-01/index.md).
 
 ## Module 02: Linear Algebra for Machine Learning
 
