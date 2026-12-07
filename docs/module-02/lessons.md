@@ -30,6 +30,9 @@ flowchart TD
 
 ## Lesson 1. Scalars, vectors and matrices
 
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** Define scalars, vectors and matrices; identify dimensions and shapes; represent a small dataset with NumPy.
 
 ### Scalars
@@ -107,6 +110,9 @@ Shape tells you what an operation can accept. It is not the same thing as the nu
 ---
 
 ## Lesson 2. Vector operations, norms and geometry
+
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
 
 **Learning objectives:** Add vectors, multiply by scalars, calculate norms and distances, and interpret a projection.
 
@@ -190,6 +196,9 @@ A norm measures the size of one vector. A distance measures the separation betwe
 
 ## Lesson 3. Dot products and weighted sums
 
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** Calculate a dot product, interpret it geometrically and connect it to a linear model.
 
 For equal-length vectors:
@@ -254,6 +263,9 @@ The dot product multiplies matching entries and adds the products. It is the bas
 ---
 
 ## Lesson 4. Matrices, multiplication and linear transformations
+
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
 
 **Learning objectives:** Perform matrix addition, transpose and multiplication; track shapes; interpret matrix multiplication as a transformation.
 
@@ -321,6 +333,9 @@ The matrix represents a transformation: it takes one vector and returns another.
 
 ## Lesson 5. Tensors and multidimensional operations
 
+**Source basis:** [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** Explain tensors as multidimensional arrays, distinguish tensor order from matrix rank, and perform basic tensor operations in NumPy.
 
 A tensor is a generalised array with one or more axes. In this course, tensor order means the number of axes: a scalar has order 0, a vector order 1, a matrix order 2, and a three-dimensional array order 3. This should not be confused with matrix rank, which is the dimension of a matrix's column space.
@@ -380,6 +395,9 @@ A single image has shape (28, 28), while the batch has three axes. In this modul
 ---
 
 ## Lesson 6. Linear systems, rank and least squares
+
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
 
 **Learning objectives:** Represent equations as a matrix system, identify solution cases, understand rank and compute least-squares solutions.
 
@@ -465,6 +483,9 @@ The solution is the point where both equations are true. Writing the same system
 
 ## Lesson 7. Eigenvalues and eigenvectors
 
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** Define eigenpairs, calculate them for simple matrices and connect symmetric covariance matrices to principal directions.
 
 For a square matrix A, an eigenvector v not equal to zero and eigenvalue lambda satisfy:
@@ -528,6 +549,9 @@ An eigenvector is a non-zero direction that a square matrix transforms by stretc
 
 ## Lesson 8. Singular value decomposition
 
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** State the SVD, interpret its factors and create a low-rank approximation.
 
 Every real matrix X can be decomposed as:
@@ -589,6 +613,9 @@ This retains the dominant structure but loses the second direction. SVD tells us
 
 ## Lesson 9. PCA and dimensionality reduction
 
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [Jolliffe and Cadima (2016)](references.md#jolliffe-cadima-2016); [NumPy linear algebra reference](references.md#numpy-linalg).
+
+
 **Learning objectives:** Explain PCA as a variance-maximising linear projection; calculate principal components with SVD; interpret explained variance and reconstruction error.
 
 PCA creates new orthogonal coordinates called principal components. The first component captures the greatest possible variance among unit directions. Each subsequent component captures the greatest remaining variance subject to orthogonality to earlier components.
@@ -637,6 +664,9 @@ PCA changes the coordinate system; it does not establish that height causes arm 
 ---
 
 ## Lesson 10. Numerical stability and machine learning applications
+
+**Source basis:** [Strang (2016)](references.md#strang-linear-algebra); [NumPy linear algebra reference](references.md#numpy-linalg).
+
 
 **Learning objectives:** Explain conditioning, floating-point limitations and residual checks; choose suitable NumPy linear algebra routines.
 
