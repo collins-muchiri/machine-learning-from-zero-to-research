@@ -364,6 +364,8 @@ Complete the capstone report with a methods section, validation table, cluster p
 - [ ] I can profile groups in original feature units.
 - [ ] I can communicate uncertainty and prevent harmful overinterpretation.
 
+**References:** See the [module bibliography and lesson-to-source map](references.md) for verified publication details and topic-specific source links.
+
 ## Continue through the course
 
 <div class="module-path-nav" markdown>
