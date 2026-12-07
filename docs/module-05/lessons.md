@@ -31,6 +31,9 @@ flowchart LR
 
 ### Lesson 1: The scientific data workflow
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [Sandve et al. (2013)](references.md#sandve-2013).
+
+
 **Objectives**
 
 - Distinguish an analytical question from a data-processing task.
@@ -57,6 +60,9 @@ A fictional programme manager asks: "Which service categories have the greatest 
 
 ### Lesson 2: Data acquisition and formats
 
+**Source basis:** [Sandve et al. (2013)](references.md#sandve-2013); [pandas User Guide](references.md#pandas-user-guide).
+
+
 **Objectives**
 
 - Read CSV, JSON, JSON Lines, Excel and Parquet files.
@@ -82,6 +88,9 @@ Load the same small table from CSV and JSON. Query the site table in SQLite. Com
 3. Why should an API request have a timeout and status check?
 
 ### Lesson 3: Data provenance and responsible management
+
+**Source basis:** [Sandve et al. (2013)](references.md#sandve-2013).
+
 
 **Objectives**
 
@@ -113,6 +122,9 @@ Create a provenance register for the supplied synthetic records. Generate SHA-25
 
 ### Lesson 4: Schemas and data structures
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [pandas User Guide](references.md#pandas-user-guide).
+
+
 **Objectives**
 
 - Inspect columns, data types and constraints.
@@ -139,6 +151,9 @@ Inspect requests, sites and monthly stock tables. Document each table's grain, p
 
 ### Lesson 5: Data quality assessment
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [pandas User Guide](references.md#pandas-user-guide).
+
+
 **Objectives**
 
 - Detect missing, duplicated, invalid and inconsistent records.
@@ -164,6 +179,9 @@ Audit the synthetic requests table. Report missingness by column, duplicate rows
 3. Which checks are required to validate a foreign key?
 
 ### Lesson 6: Data cleaning and transformation
+
+**Source basis:** [pandas User Guide](references.md#pandas-user-guide).
+
 
 **Objectives**
 
@@ -194,6 +212,9 @@ Standardise service labels, parse dates, identify and remove duplicate request I
 
 ### Lesson 7: Exploratory data analysis
 
+**Source basis:** [pandas User Guide](references.md#pandas-user-guide).
+
+
 **Objectives**
 
 - Summarise numerical and categorical variables.
@@ -220,6 +241,9 @@ Summarise request counts and delivered quantities by service type, county and mo
 
 ### Lesson 8: Scientific visualisation
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014).
+
+
 **Objectives**
 
 - Select plots based on the question and variable types.
@@ -245,6 +269,9 @@ Produce five charts: a time trend, category comparison, distribution, site compa
 3. What context should accompany a percentage?
 
 ### Lesson 9: Numerical and efficient scientific computing
+
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014).
+
 
 **Objectives**
 
@@ -276,6 +303,9 @@ Compute delivered quantity rates using a loop and a vectorised NumPy expression.
 
 ### Lesson 10: Reproducible scientific research
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [Sandve et al. (2013)](references.md#sandve-2013).
+
+
 **Objectives**
 
 - Organise notebooks, scripts and modules.
@@ -302,6 +332,9 @@ Move repeated cleaning and validation steps into a Python module. Add an executi
 
 ### Lesson 11: Data pipelines and validation
 
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [Sandve et al. (2013)](references.md#sandve-2013).
+
+
 **Objectives**
 
 - Organise processing into modular stages.
@@ -327,6 +360,9 @@ Run the Module 05 service pipeline. Verify row counts, duplicate handling, join 
 3. What evidence should a quality report preserve?
 
 ### Lesson 12: Scientific reporting and communication
+
+**Source basis:** [Wilson et al. (2014)](references.md#wilson-2014); [Sandve et al. (2013)](references.md#sandve-2013).
+
 
 **Objectives**
 
