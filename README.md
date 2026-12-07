@@ -9,7 +9,7 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–09 have published teaching packages with lessons and practical work. Modules 10–28 remain curriculum outlines and will be developed to the same standard.
+**Current teaching status:** Modules 00–10 have published teaching packages with lessons and practical work. Modules 11–28 remain curriculum outlines and will be developed to the same standard.
 
 This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications.
 
