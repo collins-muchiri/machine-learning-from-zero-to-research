@@ -1,0 +1,82 @@
+site_name: Machine Learning Complete
+site_description: A free, project-led journey from machine learning foundations to advanced research.
+site_url: https://collins-muchiri.github.io/machine-learning-from-zero-to-research/
+repo_url: https://github.com/collins-muchiri/machine-learning-from-zero-to-research
+repo_name: collins-muchiri/machine-learning-from-zero-to-research
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Start here:
+      - Learning roadmap: roadmap.md
+      - Learning pathways: learning-pathways.md
+      - How to study: study-guide.md
+      - Assessment policy: assessment-policy.md
+      - Resources: resources.md
+  - Curriculum:
+      - Curriculum overview: ../curriculum/README.md
+      - Foundations: ../curriculum/foundations.md
+      - Classical machine learning: ../curriculum/classical-ml.md
+      - Deep learning: ../curriculum/deep-learning.md
+      - Engineering and deployment: ../curriculum/ml-engineering.md
+      - Advanced theory and research: ../curriculum/research.md
+  - Projects:
+      - Research and Engineering Laboratory: ../projects/ml-research-engineering-lab/README.md
+  - Mathematics:
+      - Mathematics roadmap: ../mathematics/README.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/collins-muchiri
