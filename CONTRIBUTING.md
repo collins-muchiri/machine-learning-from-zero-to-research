@@ -24,7 +24,9 @@ Every substantial lesson should include:
 7. Lab or exercise with expected evidence.
 8. Assessment and solution guidance where appropriate.
 9. Real-world application and limitations.
-10. Further reading with attribution.
+10. Further reading with complete source attribution.
+11. Dataset provenance, licence and retrieval details where external data are used.
+12. A reproduction manifest for research experiments, including environment, versions, seeds and deviations.
 
 ## Code standards
 
