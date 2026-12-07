@@ -1,13 +1,13 @@
 # Teaching website audit
 
 **Repository:** [machine-learning-from-zero-to-research](https://github.com/collins-muchiri/machine-learning-from-zero-to-research)  
-**Reviewed release baseline:** `c43f10c9396959a11a76403463d8a5c46526f40f`  
+**Reviewed release baseline:** `7cca9cb27d73a2e5a4d45c6f0ffe89b966d537e0`  
 **Review date:** 7 December 2026  
 **Scope:** Curriculum map, module pages, lessons, examples, exercises, notebooks, datasets, reusable code, tests, navigation and deployment workflow.
 
 ## Executive finding
 
-The website is a working learning site for the first ten modules, not merely a syllabus. Modules 00–09 have dedicated teaching pages and practical assets. The complete 29-module roadmap is not yet a complete course: Modules 10–28 remain curriculum outlines and do not yet have equivalent full teaching packages. The site and its status page must continue to distinguish published learning materials from planned content.
+The website is a working learning site for the first eleven modules, not merely a syllabus. Modules 00–10 have dedicated teaching pages and practical assets. The complete 29-module roadmap is not yet a complete course: Modules 11–28 remain curriculum outlines and do not yet have equivalent full teaching packages. The site and its status page must continue to distinguish published learning materials from planned content.
 
 ## Evidence by published module
 
@@ -23,8 +23,9 @@ The website is a working learning site for the first ten modules, not merely a s
 | 07 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, three validation/evaluation notebooks, synthetic data generators, split/metric/calibration/bootstrap utilities and tests | Grouped and temporal validation, leakage, metrics, calibration, uncertainty and subgroup robustness |
 | 08 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, three clustering/dimensionality/anomaly notebooks, synthetic service profiles and two-moons data, clustering metrics, stability and anomaly utilities | Clustering assumptions, PCA/manifold visualisation, anomaly detection, validation, stability and responsible interpretation |
 | 09 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, three ensemble notebooks, synthetic regression data, tested bagging/forest/boosting/stacking utilities, permutation importance and diversity analysis | Bagging, random forests, Extra Trees, boosting, stacking, out-of-fold predictions, error diversity and responsible model selection |
+| 10 | 12 | Lesson guide, worked derivations, five step-by-step examples, exercises and solutions, case study, 100-point assessment, forecasting capstone, three executed notebooks, tested likelihood/Bayesian/scoring/conformal utilities and automated documentation checks | Probability estimation, Bayesian updating, predictive uncertainty, calibration and split-conformal intervals |
 
-The first ten modules contain **111 sequenced lessons and 29 notebooks**. The course also has reusable Python packages and unit tests for its practical modules.
+The first eleven modules contain **123 sequenced lessons and 32 notebooks**. The course also has reusable Python packages and unit tests for its practical modules.
 
 ## User interface and learning experience
 
