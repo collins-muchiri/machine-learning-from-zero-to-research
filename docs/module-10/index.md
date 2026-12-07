@@ -62,9 +62,9 @@ flowchart TD
 
 ## Practical notebooks
 
-- [28. Likelihood and maximum likelihood](../../notebooks/28_likelihood_and_mle.ipynb)
-- [29. Bayesian updating and predictive uncertainty](../../notebooks/29_bayesian_updating.ipynb)
-- [30. Calibration and conformal prediction](../../notebooks/30_calibration_and_conformal.ipynb)
+- [28. Likelihood and maximum likelihood](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/28_likelihood_and_mle.ipynb)
+- [29. Bayesian updating and predictive uncertainty](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/29_bayesian_updating.ipynb)
+- [30. Calibration and conformal prediction](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/30_calibration_and_conformal.ipynb)
 
 The notebooks use deterministic synthetic examples. They do not contain private records or make claims about real people or services.
 
@@ -82,4 +82,24 @@ A probability is conditional on a model, data and assumptions. A narrow interval
 
 ## Continue through the course
 
-[Previous: Module 09, Ensemble Learning](../module-09/index.md) · [Next: Module 11, Advanced Optimisation](../curriculum/classical-ml.md#module-11-advanced-optimisation)
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 09: Ensemble Learning](../module-09/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 11: Advanced Optimisation](../curriculum/classical-ml.md#module-11-advanced-optimisation)
+
+</div>
+
+</div>
