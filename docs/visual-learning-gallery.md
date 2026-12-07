@@ -1,6 +1,6 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from the published Modules 00–09. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together the main teaching visuals from the published Modules 00–10. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
 
 
 <section class="visual-learning-card" markdown>
@@ -14,6 +14,20 @@ This gallery brings together the main teaching visuals from the published Module
 **Revision prompt:** Which ensemble approach would you test when one decision tree is unstable? What evidence would show that combining models genuinely helped?
 
 [Open the module notes](module-09/index.md) · [Read the lessons](module-09/lessons.md) · [Run the ensemble capstone](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/27_ensemble_capstone.ipynb)
+
+</section>
+
+<section class="visual-learning-card" markdown>
+
+## Module 10: Advanced Statistical and Probabilistic Learning
+
+![Conceptual flow from observed data through a probability model and posterior to a predictive distribution and calibrated decision.](assets/learning/module-10-probabilistic-learning.svg)
+
+**What to notice:** Observations update a probability model. The posterior represents uncertainty about model parameters; the predictive distribution carries that uncertainty into future outcomes. Calibration and interval checks test whether uncertainty statements match observed results.
+
+**Revision prompt:** How is a posterior distribution different from a posterior predictive distribution? What assumption supports split-conformal coverage?
+
+[Open the module notes](module-10/index.md) · [Read the lessons](module-10/lessons.md) · [Run the calibration and conformal notebook](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/30_calibration_and_conformal.ipynb)
 
 </section>
 
