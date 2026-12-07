@@ -95,6 +95,7 @@ nav:
           - Module 00:
               - Overview: module-00/index.md
               - Lessons 1–8: module-00/lessons.md
+              - References and source map: module-00/references.md
               - Worked examples: module-00/worked-examples.md
               - Exercises and solutions: module-00/exercises-solutions.md
               - Case study: module-00/case-study.md
@@ -103,6 +104,7 @@ nav:
           - Module 01:
               - Overview: module-01/index.md
               - Lessons 1–11: module-01/lessons.md
+              - References and source map: module-01/references.md
               - Worked examples: module-01/worked-examples.md
               - Exercises and solutions: module-01/exercises-solutions.md
               - Case study: module-01/case-study.md
@@ -111,6 +113,7 @@ nav:
           - Module 02:
               - Overview: module-02/index.md
               - Lessons 1–10: module-02/lessons.md
+              - References and source map: module-02/references.md
               - Worked examples: module-02/worked-examples.md
               - Exercises and solutions: module-02/exercises-solutions.md
               - Case study: module-02/case-study.md
@@ -119,6 +122,7 @@ nav:
           - Module 03:
               - Overview: module-03/index.md
               - Lessons 1–10: module-03/lessons.md
+              - References and source map: module-03/references.md
               - Worked examples: module-03/worked-examples.md
               - Exercises and solutions: module-03/exercises-solutions.md
               - Case study: module-03/case-study.md
@@ -127,6 +131,7 @@ nav:
           - Module 04:
               - Overview: module-04/index.md
               - Lessons 1–12: module-04/lessons.md
+              - References and source map: module-04/references.md
               - Worked examples: module-04/worked-examples.md
               - Exercises and solutions: module-04/exercises-solutions.md
               - Case study: module-04/case-study.md
@@ -135,6 +140,7 @@ nav:
           - Module 05:
               - Overview: module-05/index.md
               - Lessons 1–12: module-05/lessons.md
+              - References and source map: module-05/references.md
               - Worked examples: module-05/worked-examples.md
               - Exercises and solutions: module-05/exercises-solutions.md
               - Case study: module-05/case-study.md
@@ -144,6 +150,7 @@ nav:
           - Module 06:
               - Overview: module-06/index.md
               - Lessons 1–12: module-06/lessons.md
+              - References and source map: module-06/references.md
               - Worked examples: module-06/worked-examples.md
               - Exercises and solutions: module-06/exercises-solutions.md
               - Case study: module-06/case-study.md
@@ -152,6 +159,7 @@ nav:
           - Module 07:
               - Overview: module-07/index.md
               - Lessons 1–12: module-07/lessons.md
+              - References and source map: module-07/references.md
               - Worked examples: module-07/worked-examples.md
               - Exercises and solutions: module-07/exercises-solutions.md
               - Case study: module-07/case-study.md
@@ -160,6 +168,7 @@ nav:
           - Module 08:
               - Overview: module-08/index.md
               - Lessons 1–12: module-08/lessons.md
+              - References and source map: module-08/references.md
               - Worked examples: module-08/worked-examples.md
               - Exercises and solutions: module-08/exercises-solutions.md
               - Case study: module-08/case-study.md
@@ -168,6 +177,7 @@ nav:
           - Module 09:
               - Overview: module-09/index.md
               - Lessons 1–12: module-09/lessons.md
+              - References and source map: module-09/references.md
               - Worked examples: module-09/worked-examples.md
               - Exercises and solutions: module-09/exercises-solutions.md
               - Case study: module-09/case-study.md
@@ -176,6 +186,7 @@ nav:
           - Module 10:
               - Overview: module-10/index.md
               - Lessons 1–12: module-10/lessons.md
+              - References and source map: module-10/references.md
               - Worked examples: module-10/worked-examples.md
               - Exercises and solutions: module-10/exercises-solutions.md
               - Case study: module-10/case-study.md
