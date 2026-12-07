@@ -3,7 +3,7 @@ site_description: A free, project-led journey from machine learning foundations 
 site_url: https://collins-muchiri.github.io/machine-learning-from-zero-to-research/
 repo_url: https://github.com/collins-muchiri/machine-learning-from-zero-to-research
 repo_name: collins-muchiri/machine-learning-from-zero-to-research
-docs_dir: .
+docs_dir: docs
 site_dir: site
 edit_uri: edit/main/
 
@@ -59,13 +59,13 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - Home: docs/index.md
+  - Home: index.md
   - Start here:
-      - Learning roadmap: docs/roadmap.md
-      - Learning pathways: docs/learning-pathways.md
-      - How to study: docs/study-guide.md
-      - Assessment policy: docs/assessment-policy.md
-      - Resources: docs/resources.md
+      - Learning roadmap: roadmap.md
+      - Learning pathways: learning-pathways.md
+      - How to study: study-guide.md
+      - Assessment policy: assessment-policy.md
+      - Resources: resources.md
   - Curriculum:
       - Curriculum overview: curriculum/README.md
       - Foundations: curriculum/foundations.md
