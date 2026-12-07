@@ -34,7 +34,7 @@ Welcome to a free, open curriculum for learning machine learning through mathema
 
     ---
 
-    Learn [Python Programming for Machine Learning](module-01/index.md), from core syntax to NumPy, pandas, testing and a data-quality project.
+    Learn [Python Programming for Machine Learning](module-01/index.md), from environments and core syntax to NumPy, pandas, testing and a data-quality project.
 
 -   :material-math-integral: **Start Module 02**
 

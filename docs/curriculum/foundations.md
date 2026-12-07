@@ -20,6 +20,8 @@ This stage builds the conceptual, computational and mathematical foundations use
 
 **Assessment:** Explain when a rule-based system is preferable to ML and identify at least five risks in a proposed predictive system.
 
+**Exit evidence:** A one-page problem framing document with a testable objective and limitations.
+
 **Teaching materials:** [Complete Module 00 lessons, notebooks, assessment and portfolio materials](../module-00/index.md).
 
 ## Module 01: Python Programming for Machine Learning
@@ -64,6 +66,10 @@ This stage builds the conceptual, computational and mathematical foundations use
 **Practical notebooks:** Vector and matrix operations; linear systems and decompositions; an integrated regression and PCA project.
 
 **Capstone:** Implement reusable NumPy linear algebra utilities, fit a least-squares regression model, perform SVD-based PCA, compare low-rank reconstructions and document numerical limitations.
+
+**Assessment:** Solve small matrix problems by hand and verify computationally; implement regression and PCA; explain rank, residuals, singular values and explained variance.
+
+**Exit evidence:** A reproducible notebook or package that demonstrates linear regression and dimensionality reduction with documented mathematics, tests and interpretation.
 
 **Teaching materials:** [Complete Module 02 lessons, notebooks, worked examples and portfolio project](../module-02/index.md).
 

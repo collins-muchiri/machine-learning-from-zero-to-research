@@ -51,7 +51,7 @@ The curriculum contains 29 modules across six stages. Modules 00, 01, 02 and 03 
 | 19 | [Graph Machine Learning](deep-learning.md#module-19-graph-machine-learning) | Learn from graph-structured data |
 | 20 | [Multimodal Machine Learning](deep-learning.md#module-20-multimodal-machine-learning) | Combine multiple data modalities |
 
-## Stage 4: Data, systems and deployment
+## Stage 4: Engineering and deployment
 
 | Module | Title | Main competency |
 |---:|---|---|
