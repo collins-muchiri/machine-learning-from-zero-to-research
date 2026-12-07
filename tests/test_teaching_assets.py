@@ -55,3 +55,17 @@ def test_visual_learning_gallery_covers_all_published_modules():
     for number in range(9):
         module = f"Module {number:02d}:"
         assert module in text, f"Visual gallery is missing {module}"
+
+
+def test_course_navigation_uses_clear_published_and_future_groups():
+    config_text = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    assert "Foundations (Modules 00–05)" in config_text
+    assert "Classical ML (Modules 06–08)" in config_text
+    assert "Future curriculum outlines" in config_text
+    assert "visual-learning-gallery.md" in config_text
+
+
+def test_module_00_exercise_page_is_linked_from_its_landing_page():
+    index_text = (DOCS / "module-00" / "index.md").read_text(encoding="utf-8")
+    assert "exercises-solutions.md" in index_text
+    assert (DOCS / "module-00" / "exercises-solutions.md").is_file()

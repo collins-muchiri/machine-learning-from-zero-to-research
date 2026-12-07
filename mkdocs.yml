@@ -85,83 +85,86 @@ nav:
       - Development status: curriculum/development-status.md
   - Curriculum:
       - Curriculum overview: curriculum/README.md
-      - Foundations: curriculum/foundations.md
-      - Module 00:
-          - Overview: module-00/index.md
-          - Lessons 1–8: module-00/lessons.md
-          - Worked examples: module-00/worked-examples.md
-          - Exercises and solutions: module-00/exercises-solutions.md
-          - Case study: module-00/case-study.md
-          - Assessment: module-00/assessment.md
-          - Portfolio assignment: module-00/portfolio.md
-      - Module 01:
-          - Overview: module-01/index.md
-          - Lessons 1–11: module-01/lessons.md
-          - Worked examples: module-01/worked-examples.md
-          - Exercises and solutions: module-01/exercises-solutions.md
-          - Case study: module-01/case-study.md
-          - Assessment: module-01/assessment.md
-          - Data-quality project: module-01/project.md
-      - Module 02:
-          - Overview: module-02/index.md
-          - Lessons 1–10: module-02/lessons.md
-          - Worked examples: module-02/worked-examples.md
-          - Exercises and solutions: module-02/exercises-solutions.md
-          - Case study: module-02/case-study.md
-          - Assessment: module-02/assessment.md
-          - NumPy linear algebra project: module-02/project.md
-      - Module 03:
-          - Overview: module-03/index.md
-          - Lessons 1–10: module-03/lessons.md
-          - Worked examples: module-03/worked-examples.md
-          - Exercises and solutions: module-03/exercises-solutions.md
-          - Case study: module-03/case-study.md
-          - Assessment: module-03/assessment.md
-          - Gradient descent project: module-03/project.md
-      - Module 04:
-          - Overview: module-04/index.md
-          - Lessons 1–12: module-04/lessons.md
-          - Worked examples: module-04/worked-examples.md
-          - Exercises and solutions: module-04/exercises-solutions.md
-          - Case study: module-04/case-study.md
-          - Assessment: module-04/assessment.md
-          - Probabilistic modelling project: module-04/project.md
-      - Module 05:
-          - Overview: module-05/index.md
-          - Lessons 1–12: module-05/lessons.md
-          - Worked examples: module-05/worked-examples.md
-          - Exercises and solutions: module-05/exercises-solutions.md
-          - Case study: module-05/case-study.md
-          - Assessment: module-05/assessment.md
-          - Data investigation project: module-05/project.md
-      - Module 06:
-          - Overview: module-06/index.md
-          - Lessons 1–12: module-06/lessons.md
-          - Worked examples: module-06/worked-examples.md
-          - Exercises and solutions: module-06/exercises-solutions.md
-          - Case study: module-06/case-study.md
-          - Assessment: module-06/assessment.md
-          - Supervised learning project: module-06/project.md
-      - Module 07:
-          - Overview: module-07/index.md
-          - Lessons 1–12: module-07/lessons.md
-          - Worked examples: module-07/worked-examples.md
-          - Exercises and solutions: module-07/exercises-solutions.md
-          - Case study: module-07/case-study.md
-          - Assessment: module-07/assessment.md
-          - Evaluation capstone: module-07/project.md
-      - Module 08:
-          - Overview: module-08/index.md
-          - Lessons 1–12: module-08/lessons.md
-          - Worked examples: module-08/worked-examples.md
-          - Exercises and solutions: module-08/exercises-solutions.md
-          - Case study: module-08/case-study.md
-          - Assessment: module-08/assessment.md
-          - Unsupervised learning capstone: module-08/project.md
-      - Classical machine learning: curriculum/classical-ml.md
-      - Deep learning: curriculum/deep-learning.md
-      - Engineering and deployment: curriculum/ml-engineering.md
-      - Advanced theory and research: curriculum/research.md
+      - Foundations overview: curriculum/foundations.md
+      - Foundations (Modules 00–05):
+          - Module 00:
+              - Overview: module-00/index.md
+              - Lessons 1–8: module-00/lessons.md
+              - Worked examples: module-00/worked-examples.md
+              - Exercises and solutions: module-00/exercises-solutions.md
+              - Case study: module-00/case-study.md
+              - Assessment: module-00/assessment.md
+              - Portfolio assignment: module-00/portfolio.md
+          - Module 01:
+              - Overview: module-01/index.md
+              - Lessons 1–11: module-01/lessons.md
+              - Worked examples: module-01/worked-examples.md
+              - Exercises and solutions: module-01/exercises-solutions.md
+              - Case study: module-01/case-study.md
+              - Assessment: module-01/assessment.md
+              - Data-quality project: module-01/project.md
+          - Module 02:
+              - Overview: module-02/index.md
+              - Lessons 1–10: module-02/lessons.md
+              - Worked examples: module-02/worked-examples.md
+              - Exercises and solutions: module-02/exercises-solutions.md
+              - Case study: module-02/case-study.md
+              - Assessment: module-02/assessment.md
+              - NumPy linear algebra project: module-02/project.md
+          - Module 03:
+              - Overview: module-03/index.md
+              - Lessons 1–10: module-03/lessons.md
+              - Worked examples: module-03/worked-examples.md
+              - Exercises and solutions: module-03/exercises-solutions.md
+              - Case study: module-03/case-study.md
+              - Assessment: module-03/assessment.md
+              - Gradient descent project: module-03/project.md
+          - Module 04:
+              - Overview: module-04/index.md
+              - Lessons 1–12: module-04/lessons.md
+              - Worked examples: module-04/worked-examples.md
+              - Exercises and solutions: module-04/exercises-solutions.md
+              - Case study: module-04/case-study.md
+              - Assessment: module-04/assessment.md
+              - Probabilistic modelling project: module-04/project.md
+          - Module 05:
+              - Overview: module-05/index.md
+              - Lessons 1–12: module-05/lessons.md
+              - Worked examples: module-05/worked-examples.md
+              - Exercises and solutions: module-05/exercises-solutions.md
+              - Case study: module-05/case-study.md
+              - Assessment: module-05/assessment.md
+              - Data investigation project: module-05/project.md
+      - Classical ML (Modules 06–08):
+          - Module 06:
+              - Overview: module-06/index.md
+              - Lessons 1–12: module-06/lessons.md
+              - Worked examples: module-06/worked-examples.md
+              - Exercises and solutions: module-06/exercises-solutions.md
+              - Case study: module-06/case-study.md
+              - Assessment: module-06/assessment.md
+              - Supervised learning project: module-06/project.md
+          - Module 07:
+              - Overview: module-07/index.md
+              - Lessons 1–12: module-07/lessons.md
+              - Worked examples: module-07/worked-examples.md
+              - Exercises and solutions: module-07/exercises-solutions.md
+              - Case study: module-07/case-study.md
+              - Assessment: module-07/assessment.md
+              - Evaluation capstone: module-07/project.md
+          - Module 08:
+              - Overview: module-08/index.md
+              - Lessons 1–12: module-08/lessons.md
+              - Worked examples: module-08/worked-examples.md
+              - Exercises and solutions: module-08/exercises-solutions.md
+              - Case study: module-08/case-study.md
+              - Assessment: module-08/assessment.md
+              - Unsupervised learning capstone: module-08/project.md
+      - Future curriculum outlines:
+          - Classical machine learning: curriculum/classical-ml.md
+          - Deep learning: curriculum/deep-learning.md
+          - Engineering and deployment: curriculum/ml-engineering.md
+          - Advanced theory and research: curriculum/research.md
   - Projects:
       - Research and Engineering Laboratory: projects/ml-research-engineering-lab/README.md
   - Mathematics:
