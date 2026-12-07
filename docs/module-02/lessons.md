@@ -86,13 +86,15 @@ A feature matrix is often denoted by X, a target vector by y, and model weights 
 
 ### Worked example
 
-A dataset with 3 observations and 2 measurements can be written as a matrix with 3 rows and 2 columns:
+A dataset with 3 observations and 2 measurements can be written as this table:
 
-[
-X=egin{bmatrix}10&2\12&3\15&4end{bmatrix}
-]
+| Observation (row) | Feature 1 | Feature 2 |
+|---:|---:|---:|
+| 1 | 10 | 2 |
+| 2 | 12 | 3 |
+| 3 | 15 | 4 |
 
-One row represents one observation; one column represents one feature. Its shape is (3, 2). A single measurement such as 12 is a scalar; the first column [10, 12, 15] is a vector; the full table is a matrix.
+The same information can be stored as a matrix X with shape (3, 2). The first number in the shape is the number of rows (3 observations); the second is the number of columns (2 features). A single measurement such as 12 is a scalar; the first column [10, 12, 15] is a vector; the full table is a matrix.
 
 Shape tells you what an operation can accept. It is not the same thing as the number of values in the array.
 
