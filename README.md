@@ -62,9 +62,9 @@ Project datasets must have documented provenance, licensing and permitted use. N
 - [Practitioner pathway](docs/learning-pathways.md#practitioner-pathway)
 - [Advanced and research pathway](docs/learning-pathways.md#advanced-and-research-pathway)
 
-## Website
+## Website and learning experience
 
-The course website is built with MkDocs Material and published using GitHub Actions. Its navigation is generated from the curriculum so that lesson notes, labs, diagrams and assessments can be browsed in one place.
+The course website is built with MkDocs Material and published using GitHub Actions. It includes searchable curriculum navigation, readable lesson pages, copyable code, mathematical rendering, responsive tables, accessible diagrams and a visual learning gallery. Start with the [visual learning gallery](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/visual-learning-gallery/) for revision, or use the [study guide](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/study-guide/) to follow the lesson, example, notebook and exercise sequence.
 
 ## Repository structure
 

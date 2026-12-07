@@ -1,5 +1,8 @@
 # Module 03: Calculus and Optimisation Foundations
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Mathematical foundations  
 **Suggested duration:** 2 weeks | **Study effort:** 20–30 hours  
 **Level:** Beginner to intermediate calculus, with computational extensions  
@@ -134,3 +137,30 @@ PYTHONPATH=src python -m pytest tests/test_module03_calculus.py tests/test_modul
 ~~~
 
 Open notebooks using JupyterLab or the notebook interface in your preferred editor. The automated course workflow also executes all three notebooks.
+
+
+## Next step
+
+Continue to [Module 04: Probability and Statistics](../module-04/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 04: Probability and Statistics](../module-04/index.md)
+
+</div>
+
+</div>

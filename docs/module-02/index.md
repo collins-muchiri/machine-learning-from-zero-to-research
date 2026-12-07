@@ -1,5 +1,8 @@
 # Module 02: Linear Algebra for Machine Learning
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Mathematical foundations  
 **Suggested duration:** 4 weeks | **Study effort:** 35–45 hours  
 **Level:** Beginner to intermediate mathematics, with computational extensions  
@@ -105,3 +108,30 @@ flowchart TD
 You are ready for Module 03 when you can explain the dimensions of each operation; calculate dot products and matrix products by hand for small examples; solve a small linear system; distinguish an exact solution from a least-squares fit; interpret eigenvectors and singular values; implement regression and PCA with NumPy; and explain the assumptions and limitations of the results.
 
 **Responsible computation:** all notebook datasets are synthetic. Record array shapes, units and preprocessing decisions. Do not interpret a principal component as a causal factor, and do not treat a numerically produced solution as reliable without checking residuals and conditioning.
+
+
+## Next step
+
+Continue to [Module 03: Calculus and Optimisation Foundations](../module-03/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 03: Calculus and Optimisation Foundations](../module-03/index.md)
+
+</div>
+
+</div>

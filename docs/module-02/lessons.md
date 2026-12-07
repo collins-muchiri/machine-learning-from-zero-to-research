@@ -4,6 +4,28 @@ Linear algebra provides a compact way to represent data and computations. Each l
 
 ---
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Represent observations as matrix X] --> B[Inspect shape and units]
+ B --> C[Center or scale when justified]
+ C --> D[Study directions and covariance]
+ D --> E[Use eigenvectors or SVD]
+ E --> F[Project into lower dimensions]
+~~~
+
+![Synthetic elongated point cloud with the first principal component aligned to its direction of greatest variance.](../assets/learning/module-02-pca-directions.svg)
+
+*PCA rotates the coordinate system toward directions that explain variance. A component is a mathematical direction, not automatically a causal factor.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/04_linear_algebra_basics.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/05_linear_systems_eigen_svd.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/06_regression_and_pca_project.ipynb)
+
+
 ## Lesson 1. Scalars, vectors and matrices
 
 **Learning objectives:** Define scalars, vectors and matrices; identify dimensions and shapes; represent a small dataset with NumPy.
@@ -590,3 +612,25 @@ print(np.linalg.cond(A))
 **Common pitfall:** A low residual does not guarantee a well-conditioned or interpretable model. Consider rank, scaling, sampling and model assumptions as well.
 
 **Knowledge check:** Why is lstsq generally preferable to explicitly computing the inverse of A-transpose-A and multiplying it by A-transpose-b? What does a very large condition number suggest?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 03: Calculus and Optimisation Foundations](../module-03/index.md)
+
+</div>
+
+</div>

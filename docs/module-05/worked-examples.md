@@ -61,3 +61,27 @@ The two results should be tested for equivalence. Benchmarking should use repeat
 ## 8. Storage formats
 
 CSV is portable and human-readable. Parquet is columnar and can store types and compression efficiently. Compare file size and read time using the same dataset, hardware, library versions and selected columns. Record the method and do not assume one format wins for every workload.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Create a defensible data-quality indicator
+
+A monthly service report contains 250 records. Twelve have a missing service date, five have duplicate request identifiers, and eight contain an invalid category. The issue sets may overlap.
+
+1. Report missing dates as 12 / 250 = 4.8%.
+2. Report duplicate identifiers as five affected rows or five duplicate keys, and define which count is being used.
+3. Report invalid categories as 8 / 250 = 3.2%.
+4. Do not add 12 + 5 + 8 and claim that 25 unique rows are defective. A row may be missing a date and have an invalid category.
+5. Preserve a row-level issue flag and a summary by rule. Document which problems were corrected, quarantined or left unresolved.
+
+**Check:** A percentage without its denominator, rule definition and treatment of overlaps is difficult to interpret.
+
+### Walkthrough B: Protect totals when joining operational tables
+
+Suppose a request table contains one row per request, while a site table contains one row per site. Before merging, verify that the site identifier is unique in the site table. If it is not, resolve duplicates using a documented rule rather than allowing a many-to-many join.
+
+After the join, compare request row counts, unmatched site IDs and totals of a stable numeric field. Use a many-to-one validation assertion in pandas. If the number of request rows increases unexpectedly, stop the pipeline and inspect the duplicated keys.
+
+**Check:** A join that executes without an error can still produce analytically wrong totals. Test row grain and key cardinality as part of the pipeline.

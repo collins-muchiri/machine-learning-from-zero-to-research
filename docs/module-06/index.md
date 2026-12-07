@@ -1,5 +1,8 @@
 # Module 06: Supervised Learning
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 **Stage:** Classical machine learning  
 **Duration:** 4 weeks | **Estimated effort:** 40–48 hours  
 **Level:** Beginner to intermediate, with advanced extensions  
@@ -144,3 +147,30 @@ Module 06 introduces a basic held-out test split and foundational metrics so lea
 - [scikit-learn: Pipelines and composite estimators](https://scikit-learn.org/stable/modules/compose.html)
 - [scikit-learn: Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls.html)
 - [An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/), James, Witten, Hastie, Tibshirani and Taylor. The authors' official site provides the Python edition and companion learning materials.
+
+
+## Next step
+
+Continue to [Module 07: Model Evaluation and Validation](../module-07/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 05: Data Science and Scientific Computing](../module-05/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+</div>

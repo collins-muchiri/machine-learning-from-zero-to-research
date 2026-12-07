@@ -216,3 +216,34 @@ $$
 $$
 
 For this quadratic, central difference gives the exact derivative for any nonzero $h$ in exact arithmetic. In floating-point arithmetic, the result is still affected by round-off.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Perform one gradient descent update
+
+Minimise f(w) = (w - 3)^2. Its derivative is f'(w) = 2(w - 3). Start at w_0 = 0 and use learning rate eta = 0.1.
+
+1. Evaluate the gradient at the current value: f'(0) = 2(0 - 3) = -6.
+2. Apply the update: w_1 = w_0 - eta f'(w_0) = 0 - 0.1(-6) = 0.6.
+3. Evaluate the new loss: f(0.6) = (0.6 - 3)^2 = 5.76.
+4. Compare with the starting loss: f(0) = 9. The update reduced the loss.
+
+The negative gradient points toward increasing w, so subtracting the gradient moves the parameter to the right. The minimum is at w = 3, where the gradient is zero. Repeating the update approaches the minimum for this learning rate.
+
+**Check:** A much larger learning rate can jump across the minimum and may cause oscillation or divergence. Always inspect the loss curve rather than assuming that a larger step is faster.
+
+### Walkthrough B: Verify a derivative numerically
+
+Let f(x) = x squared. The exact derivative is f'(x) = 2x, so f'(2) = 4.
+
+Use the central finite-difference approximation with h = 0.001:
+
+[f(2 + h) - f(2 - h)] / (2h)
+= [4.004001 - 3.996001] / 0.002
+= 4.
+
+The numerical estimate agrees with the analytical derivative to the displayed precision. In code, compare several coordinates and use a scale-aware tolerance. Very small h can amplify floating-point cancellation; very large h introduces approximation error.
+
+**Check:** A gradient check is a debugging tool for an implementation. It does not prove that the objective is scientifically appropriate.

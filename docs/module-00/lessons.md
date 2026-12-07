@@ -4,6 +4,29 @@ These eight lessons are designed to be read in sequence. Each includes the centr
 
 ---
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Operational question] --> B[Define prediction target]
+ B --> C[Identify data and prediction time]
+ C --> D[Choose task and baseline]
+ D --> E[Train and evaluate]
+ E --> F[Communicate evidence and limits]
+ F -->|New evidence| A
+~~~
+
+![Side-by-side examples of regression predicting a number and classification predicting a class.](../assets/learning/module-00-task-types.svg)
+
+*Use the target type to distinguish regression from classification. The scatter points are illustrative, not measured data.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Portfolio assignment](portfolio.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/00_framing_and_regression_baseline.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/01_data_splits_and_leakage.ipynb)
+
+
 ## Lesson 1. What machine learning is
 
 **Objectives:** Define machine learning; identify task, experience, performance measure, model and learning procedure; explain why unseen-data evaluation matters.
@@ -290,3 +313,25 @@ Responsibility is not a final checklist. Data collection, target selection, depl
 **Check:** Why does de-identification not eliminate privacy risk? What makes human oversight meaningful? Name two events that should trigger review or suspension.
 
 **Takeaway:** A prediction is evidence to interpret, not an instruction that removes accountability from the organisation or person using it.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">COURSE ROADMAP</span>
+
+[Start with the learning roadmap](../roadmap.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 01: Python Programming for Machine Learning](../module-01/index.md)
+
+</div>
+
+</div>

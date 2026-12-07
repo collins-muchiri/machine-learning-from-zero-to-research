@@ -140,3 +140,34 @@ A validation rule detects a violation. A cleaning rule changes the data. Keep th
 4. Axis 0 reduces rows and returns one value per column; axis 1 reduces columns and returns one value per row.  
 5. \`df.groupby("county").size()\`.  
 6. \`invalid = ~df["age"].between(0, 120)\` (then inspect missing ages separately).
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Calculate missingness without confusing it with zero
+
+A delivered-quantity column contains [12, missing, 0, 18, missing].
+
+1. There are five records in the denominator.
+2. Two records are missing, so missingness is 2 / 5 = 0.40 or 40%.
+3. The observed zero is a valid recorded value unless the data dictionary says otherwise.
+4. Report the missing count, denominator, percentage and any known reason for missingness.
+
+In pandas, use `series.isna().sum()` for the missing count and `series.isna().mean()` for the proportion. Do not replace the missing values with zero simply to make a summary easier. Zero means a measured or recorded absence; missing means the value is unknown or unavailable.
+
+**Check:** If the two missing values are replaced by zero, the mean changes and the analyst has silently made an assumption about the unobserved quantities.
+
+### Walkthrough B: Detect a join that multiplies records
+
+A request table contains three rows with site IDs A, B and A. The site register should contain one row per site, but it contains two rows for site A and one for site B.
+
+A many-to-one join is intended: many requests may map to one site record. The duplicate A entries violate that relationship. Joining before resolving the duplicate produces four output rows, because each request for A matches both A rows. Counts and totals can therefore be inflated.
+
+1. Check that the site key is unique in the site register.
+2. Investigate why site A appears twice.
+3. Apply a documented business rule or stop the pipeline for manual resolution.
+4. Validate the relationship with a join validation such as `validate="many_to_one"`.
+5. Compare row counts before and after the join and inspect unmatched keys.
+
+**Check:** A successful SQL or pandas join is not proof that the join is analytically correct. Cardinality is part of data quality.

@@ -6,6 +6,28 @@ This guide develops probability and statistical reasoning for machine learning. 
 
 **Companion notebooks:** [10 Probability Fundamentals](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/10_probability_fundamentals.ipynb), [11 Distributions, Sampling and Inference](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/11_distributions_sampling_inference.ipynb), and [12 Bayesian Probabilistic Modelling Project](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/12_bayesian_probabilistic_modeling_project.ipynb).
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Define population and question] --> B[Specify probability model]
+ B --> C[Observe sample data]
+ C --> D[Calculate likelihood and uncertainty]
+ D --> E[Check assumptions and sensitivity]
+ E --> F[Communicate estimate and uncertainty]
+~~~
+
+![Binomial probability mass function for ten independent trials with a 0.30 success probability.](../assets/learning/module-04-binomial-distribution.svg)
+
+*The distribution shows uncertainty across possible counts. Its expected value is three, but other outcomes remain possible.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/10_probability_fundamentals.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/11_distributions_sampling_inference.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/12_bayesian_probabilistic_modeling_project.ipynb)
+
+
 ## Lesson 1: Events, sample spaces and probability axioms
 
 ### Learning objectives
@@ -321,3 +343,25 @@ Create a small vector of hypothetical p-values. Compare unadjusted decisions wit
 - [ ] I can identify confounding and multiple-testing risks.
 - [ ] I can reproduce the probability, inference and Bayesian notebook results.
 - [ ] I can communicate uncertainty without overstating the evidence.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 03: Calculus and Optimisation Foundations](../module-03/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 05: Data Science and Scientific Computing](../module-05/index.md)
+
+</div>
+
+</div>

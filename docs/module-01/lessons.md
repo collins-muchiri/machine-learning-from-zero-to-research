@@ -4,6 +4,28 @@ The lessons move from the Python runtime to data structures, scientific librarie
 
 ---
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart LR
+ A[Raw files and APIs] --> B[Inspect format and schema]
+ B --> C[Validate types and constraints]
+ C --> D[Transform with a log]
+ D --> E[Explore and visualise]
+ E --> F[Test and export a report]
+~~~
+
+![Grouped bars show flagged issues and the subset with a review action recorded for four data-quality checks.](../assets/learning/module-01-quality-checks.svg)
+
+*A quality profile makes defects visible. Keep unresolved rows flagged or quarantined instead of silently deleting them.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/01_python_foundations.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/02_numpy_pandas_visualisation.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/03_data_quality_project.ipynb)
+
+
 ## Lesson 1. Python installation, environments and notebooks
 
 **Objectives:** Explain the role of the Python interpreter; create an isolated environment; install packages; run a script and notebook.
@@ -486,3 +508,25 @@ A robust audit separates detection from correction. Flag invalid values before c
 **Pitfall:** A script that exits successfully can still produce an incorrect report. Assert important invariants, test the functions and review the results.
 
 **Check:** Why does data quality depend on intended use? Why should raw data remain unchanged?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 00: Introduction to Machine Learning](../module-00/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+</div>

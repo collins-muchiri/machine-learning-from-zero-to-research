@@ -49,3 +49,10 @@ For each substantial experiment, record:
 ## Troubleshooting
 
 When results differ from expectations, check data leakage, label quality, preprocessing, train/test contamination, class imbalance, metric choice, random seeds, numerical stability and environment versions before assuming the algorithm is at fault.
+
+
+## How to learn from diagrams and charts
+
+Use the [visual learning gallery](visual-learning-gallery.md) alongside the lesson notes. For each diagram, trace the arrows and explain why each step comes next. For each chart, read the title, axes, units, legend and data note before interpreting the pattern. Then write one evidence-based observation and one limitation. Treat teaching visuals as aids to reasoning, not as substitutes for reading the method or checking the underlying notebook.
+
+A reliable follow-through sequence is: **read the lesson → reproduce the worked example → run the matching notebook → attempt the exercises without looking at the solution → compare your reasoning → record one unresolved question.**

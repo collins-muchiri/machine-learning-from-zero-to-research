@@ -4,6 +4,29 @@ This guide contains the ten core lessons. Work through the mathematical example 
 
 ---
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Define objective or loss] --> B[Compute gradient]
+ B --> C[Choose learning rate]
+ C --> D[Update parameters]
+ D --> E{Has stopping rule been met?}
+ E -- No --> B
+ E -- Yes --> F[Check loss and gradient behaviour]
+~~~
+
+![Quadratic loss curve with successive gradient descent steps moving toward a low-loss point.](../assets/learning/module-03-gradient-descent.svg)
+
+*Each update uses the gradient at the current parameter value. A learning rate that is too large can overshoot or diverge.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/07_functions_and_derivatives.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/08_gradients_and_computational_graphs.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/09_gradient_descent_linear_regression.ipynb)
+
+
 ## Lesson 1. Functions, limits and continuity
 
 ### Learning objectives
@@ -733,3 +756,25 @@ Use the package gradient checker on the regression loss. Then deliberately chang
 1. Why is central difference often preferred for checking?
 2. Why does an extremely small step not guarantee a more accurate result?
 3. What does a passing gradient check establish, and what does it not establish?
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 02: Linear Algebra for Machine Learning](../module-02/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 04: Probability and Statistics](../module-04/index.md)
+
+</div>
+
+</div>

@@ -99,3 +99,19 @@ Link the next lesson, notebook and references.
 - **In review:** content is on a branch or pull request and is not yet part of the published site.
 
 The status is an evidence statement, not a marketing label.
+
+
+## Readability, accessibility and visual learning standard
+
+Every published module and its website presentation must also satisfy these learner-interface requirements:
+
+- Use a clear page title, short orientation paragraph, descriptive headings and a predictable sequence. Keep paragraphs focused and define specialist terms when they first appear.
+- Keep the main reading column comfortable for long-form study. On small screens, prevent tables, code and diagrams from forcing horizontal page overflow.
+- Use meaningful link labels and provide a clear route from each lesson to worked examples, exercises and solutions, case study, assessment, project and matching notebook.
+- Provide accessible text alternatives for informative visuals. Add captions that explain what the learner should notice, identify illustrative or synthetic data and state important interpretation limits.
+- Use diagrams to show relationships or process order and charts to support a defined analytical point. Do not use decorative visuals as substitutes for explanation.
+- Ensure keyboard focus is visible, colour is not the only way to encode meaning, contrast remains usable in light and dark themes, and motion respects reduced-motion preferences.
+- Check layouts on desktop and narrow mobile widths. Tables and equations must remain readable and navigable.
+- Provide a printable reading layout and retain sufficient text information when images are unavailable.
+
+New modules should use the shared stylesheet and visual gallery patterns rather than inventing inconsistent page layouts.

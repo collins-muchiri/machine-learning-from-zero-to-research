@@ -4,6 +4,29 @@ The goal of these lessons is to develop evaluation judgement. Every reported sco
 
 Use the companion notebooks after reading each lesson. Keep a short evaluation log: write down the prediction unit, target, prediction time, split design, metric and limitations before running a model comparison.
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[State deployment prediction task] --> B[Choose a valid split design]
+ B --> C[Fit preprocessing inside training folds]
+ C --> D[Select model and threshold]
+ D --> E[Lock all decisions]
+ E --> F[Evaluate once on held-out test data]
+ F --> G[Report uncertainty and subgroup limits]
+~~~
+
+![Calibration plot comparing predicted probability with observed event frequency and the ideal diagonal.](../assets/learning/module-07-calibration-curve.svg)
+
+*Calibration is about the agreement between predicted probabilities and observed frequencies, not just class accuracy.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/19_validation_designs.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/20_metrics_and_calibration.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/21_robustness_evaluation_capstone.ipynb)
+
+
 ## Lesson 1: Evaluation goals, prediction units and generalisation
 
 ### Learning objectives
@@ -302,3 +325,25 @@ Complete the Module 07 capstone. Present the design before the result, show fold
 - [ ] I can estimate uncertainty and perform paired model comparisons.
 - [ ] I can investigate subgroup performance and distribution shift.
 - [ ] I can produce a reproducible evaluation report with limitations.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 06: Supervised Learning](../module-06/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+</div>

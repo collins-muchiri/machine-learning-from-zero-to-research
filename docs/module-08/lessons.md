@@ -4,6 +4,29 @@ Unsupervised analysis is exploratory and assumption-dependent. It can reveal pat
 
 Use the notebooks after the corresponding lessons. Keep an experiment log containing the feature set, scaling method, distance, algorithm, parameters, random seed, validation measures and interpretation limits.
 
+
+## Visual roadmap
+
+Use this map to see how the module's ideas connect. Read the explanation, trace the example, run the linked practical, attempt the questions, and record one limitation before moving on.
+
+~~~mermaid
+flowchart TD
+ A[Frame an exploratory question] --> B[Choose features and representation]
+ B --> C[Scale and inspect distance assumptions]
+ C --> D[Compare clustering or anomaly methods]
+ D --> E[Check internal scores and stability]
+ E --> F[Profile groups in original units]
+ F --> G[Communicate uncertainty and limits]
+~~~
+
+![Three illustrative groups of points and isolated observations representing possible noise.](../assets/learning/module-08-cluster-structure.svg)
+
+*Clusters depend on the features, distance and algorithm. Treat discovered groups as hypotheses to investigate, not automatic real-world categories.*
+
+**Follow-up materials:** [Worked examples](worked-examples.md) | [Exercises and solutions](exercises-solutions.md) | [Case study](case-study.md) | [Assessment](assessment.md) | [Project brief](project.md)  
+**Practical notebooks:** [Notebook 1](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/22_clustering_methods.ipynb) | [Notebook 2](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/23_dimensionality_reduction.ipynb) | [Notebook 3](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/24_unsupervised_capstone.ipynb)
+
+
 ## Lesson 1: Unsupervised problem framing and discovery objectives
 
 ### Learning objectives
@@ -302,3 +325,28 @@ Complete the capstone report with a methods section, validation table, cluster p
 - [ ] I can measure sensitivity and stability.
 - [ ] I can profile groups in original feature units.
 - [ ] I can communicate uncertainty and prevent harmful overinterpretation.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 07: Model Evaluation and Validation](../module-07/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT DEVELOPMENT STAGE</span>
+
+[Check what is published and what is still planned](../curriculum/development-status.md)
+
+</div>
+
+</div>
+
+
+*Module 09 is a roadmap outline, not a published teaching package. Complete the Module 08 capstone before selecting the next topic.*

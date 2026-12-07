@@ -94,3 +94,33 @@ If the observations are clustered, resample groups rather than rows. If the test
 2. Compare the error profile of two models with similar MAE but different RMSE.
 3. Describe how you would select a threshold when false-negative costs are uncertain.
 4. Design a grouped bootstrap for a dataset with repeated sites.
+
+
+
+## Complete worked walkthroughs
+
+### Walkthrough A: Calculate precision, recall and specificity
+
+A binary classifier produces TP = 40, FP = 10, FN = 20 and TN = 130.
+
+- Precision = 40 / (40 + 10) = 0.80.
+- Recall (sensitivity) = 40 / (40 + 20) = 0.667.
+- Specificity = 130 / (130 + 10) = 0.929.
+- Accuracy = (40 + 130) / 200 = 0.85.
+- Balanced accuracy = (0.667 + 0.929) / 2 ≈ 0.798.
+
+The model has high specificity but misses one third of the positive cases. Accuracy alone hides this difference. The relative importance of precision and recall depends on the consequences of false alerts and missed cases.
+
+**Check:** Always report the positive class definition and confusion-matrix counts alongside rates, especially when classes are imbalanced.
+
+### Walkthrough B: Match the split to the deployment question
+
+A dataset contains 24 monthly observations for each of 30 service sites.
+
+- If the goal is to predict a future month for sites already represented in training, preserve time order. Train on earlier months and evaluate on later months.
+- If the goal is to predict outcomes for sites never seen during training, keep all records for each site together and hold out complete sites.
+- If the goal is future prediction at new sites, a combined group-and-time design may be needed.
+
+Randomly splitting individual rows can place records from the same site and nearby months in both partitions. That can make a model appear more accurate than it will be in the intended deployment setting.
+
+**Check:** The split is part of the scientific question. State what a test observation represents before calculating a score.

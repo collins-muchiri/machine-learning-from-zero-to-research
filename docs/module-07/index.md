@@ -1,5 +1,8 @@
 # Module 07: Model Evaluation and Validation
 
+> **Visual revision:** [Open the course gallery](../visual-learning-gallery.md) for a labelled chart, concept prompt and revision questions linked to this module.
+
+
 ## Purpose
 
 A predictive model is useful only when its evaluation estimates performance under the conditions in which it will be used. This module teaches learners to design credible evaluation experiments, prevent leakage, choose validation strategies for independent, grouped, spatial and time-dependent data, select decision-relevant metrics, assess probability calibration, quantify uncertainty and investigate robustness across important subgroups.
@@ -95,3 +98,30 @@ A learner completes the module when they can submit a clean, reproducible reposi
 - [scikit-learn model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html)
 - [scikit-learn probability calibration](https://scikit-learn.org/stable/modules/calibration.html)
 - [Module development standard](../module-development-standard.md)
+
+
+## Next step
+
+Continue to [Module 08: Unsupervised Learning](../module-08/index.md). Review the completion standard above before progressing.
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 06: Supervised Learning](../module-06/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 08: Unsupervised Learning](../module-08/index.md)
+
+</div>
+
+</div>
