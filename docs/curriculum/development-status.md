@@ -4,9 +4,9 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–09 have dedicated teaching pages, practical notebooks, assessments and applied work. The current release contains 111 sequenced lessons and 29 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families.
+**Published teaching packages:** Modules 00–09 have dedicated teaching pages, practical notebooks, assessments and applied work. The current release contains 111 sequenced lessons and 29 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. **Module 10 is in review:** its 12 lessons, three notebooks, worked examples, exercises, assessment, case study and tested utilities are on a pull request and are not yet part of the published site.
 
-**Roadmap outlines only:** Modules 10–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
+**Roadmap outlines only:** Modules 11–28 are curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. They must not be presented as finished course content.
 
 ## Module-by-module status
 
@@ -22,7 +22,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 07 | Model Evaluation and Validation | Teaching package published | Twelve lessons, three executable notebooks, synthetic grouped/time-indexed datasets, split diagnostics, metrics, calibration, bootstrap and subgroup utilities, assessment and capstone |
 | 08 | Unsupervised Learning | Teaching package published | Twelve lessons, three executable notebooks, synthetic service-profile and two-moons datasets, clustering/metric/stability utilities, anomaly detectors, assessment and responsible discovery capstone |
 | 09 | Ensemble Learning | Teaching package published | Twelve lessons, three executable notebooks, tested bagging/forest/boosting/stacking utilities, permutation importance, diversity analysis, assessment and capstone |
-| 10 | Advanced Statistical and Probabilistic Learning | Roadmap outline only | Build probabilistic modelling lessons, uncertainty labs, worked derivations and assessment |
+| 10 | Advanced Statistical and Probabilistic Learning | In review | Twelve beginner-first lessons, three notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment and capstone; awaiting CI and review |
 | 11 | Advanced Optimisation | Roadmap outline only | Build numerical optimisation lessons, controlled experiments, diagnostics and project |
 | 12 | Feature Engineering and Representation Learning | Roadmap outline only | Build preprocessing lessons, leakage-safe labs, feature-design case study and assessment |
 | 13 | Causal Machine Learning | Roadmap outline only | Build causal reasoning lessons, identification exercises, reproducible case study and safeguards |

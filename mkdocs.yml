@@ -136,7 +136,7 @@ nav:
               - Case study: module-05/case-study.md
               - Assessment: module-05/assessment.md
               - Data investigation project: module-05/project.md
-      - Classical ML (Modules 06–09):
+      - Classical ML (Modules 06–10):
           - Module 06:
               - Overview: module-06/index.md
               - Lessons 1–12: module-06/lessons.md
@@ -169,6 +169,14 @@ nav:
               - Case study: module-09/case-study.md
               - Assessment: module-09/assessment.md
               - Ensemble model-selection project: module-09/project.md
+          - Module 10:
+              - Overview: module-10/index.md
+              - Lessons 1–12: module-10/lessons.md
+              - Worked examples: module-10/worked-examples.md
+              - Exercises and solutions: module-10/exercises-solutions.md
+              - Case study: module-10/case-study.md
+              - Assessment: module-10/assessment.md
+              - Probabilistic forecasting project: module-10/project.md
       - Future curriculum outlines:
           - Classical machine learning: curriculum/classical-ml.md
           - Deep learning: curriculum/deep-learning.md

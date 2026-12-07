@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–09 have published teaching packages. Modules 10–13 on this page are curriculum outlines only; their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–09 have published teaching packages. Module 10 is in review with a complete draft teaching package; Modules 11–13 remain curriculum outlines only. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -131,21 +131,32 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 10: Advanced Statistical and Probabilistic Learning
 
+**Status:** In review. See the [complete Module 10 teaching package](../module-10/index.md).  
+**Prerequisites:** Modules 04, 06, 07 and 09.  
+**Duration:** Four weeks (40–48 hours).  
+**Purpose:** Estimate probability models, update beliefs with evidence, generate predictive distributions, evaluate calibration and communicate uncertainty.
+
 ### Lessons
-1. Generative and discriminative modelling
-2. Bayesian decision theory
-3. Naive Bayes and graphical model foundations
-4. Gaussian processes
-5. Hidden Markov models
-6. Latent-variable models
-7. Expectation maximisation in detail
-8. Probabilistic calibration and predictive uncertainty
-9. Conformal prediction foundations
-10. Model criticism and posterior predictive checks
+1. Probability models and random variables
+2. Likelihood: how data support parameter values
+3. Maximum likelihood estimation
+4. Bayesian inference: prior, likelihood and posterior
+5. Beta-Binomial updating by hand
+6. Posterior predictive distributions
+7. Confidence intervals, credible intervals and prediction intervals
+8. Aleatoric and epistemic uncertainty
+9. Probability calibration
+10. Proper scoring rules: log loss and Brier score
+11. Conformal prediction intervals
+12. Communicating uncertainty for decisions
 
-**Lab:** Produce probabilistic predictions and evaluate calibration and uncertainty.
+**Practical notebooks:** Likelihood and maximum likelihood; Bayesian updating and predictive uncertainty; calibration and conformal prediction.
 
-**Exit evidence:** Distinguish uncertainty about parameters, data and model specification.
+**Core methods:** Bernoulli and Binomial likelihoods, maximum likelihood estimation, Beta-Binomial conjugate updating, posterior predictive simulation, Brier score, log loss, Gaussian negative log likelihood and split conformal intervals.
+
+**Capstone:** Build a probabilistic service-demand forecast, report point estimates and uncertainty intervals, evaluate calibration and coverage, and communicate assumptions and operational limitations.
+
+**Exit evidence:** A reproducible uncertainty report that distinguishes parameter uncertainty from outcome variability, states the meaning of each interval and checks the assumptions behind predictive coverage.
 
 ## Module 11: Advanced Optimisation
 

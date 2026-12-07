@@ -25,7 +25,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements-labs.txt -r requirements.txt
-      - name: Run unit tests for Modules 00 to 09
+      - name: Run unit tests for Modules 00 to 10
         env:
           PYTHONPATH: src
         run: python -m pytest -q
@@ -34,7 +34,7 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/src
         run: |
           mkdir -p /tmp/course-notebooks
-          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb notebooks/04_linear_algebra_basics.ipynb notebooks/05_linear_systems_eigen_svd.ipynb notebooks/06_regression_and_pca_project.ipynb notebooks/07_functions_and_derivatives.ipynb notebooks/08_gradients_and_computational_graphs.ipynb notebooks/09_gradient_descent_linear_regression.ipynb notebooks/10_probability_fundamentals.ipynb notebooks/11_distributions_sampling_inference.ipynb notebooks/12_bayesian_probabilistic_modeling_project.ipynb notebooks/13_data_acquisition_and_provenance.ipynb notebooks/14_data_quality_cleaning_and_eda.ipynb notebooks/15_reproducible_scientific_data_pipeline.ipynb notebooks/16_supervised_regression.ipynb notebooks/17_supervised_classification.ipynb notebooks/18_supervised_learning_capstone.ipynb notebooks/19_validation_designs.ipynb notebooks/20_metrics_and_calibration.ipynb notebooks/21_robustness_evaluation_capstone.ipynb notebooks/22_clustering_methods.ipynb notebooks/23_dimensionality_reduction.ipynb notebooks/24_unsupervised_capstone.ipynb notebooks/25_bagging_random_forests.ipynb notebooks/26_boosting_stacking.ipynb notebooks/27_ensemble_capstone.ipynb; do
+          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb notebooks/04_linear_algebra_basics.ipynb notebooks/05_linear_systems_eigen_svd.ipynb notebooks/06_regression_and_pca_project.ipynb notebooks/07_functions_and_derivatives.ipynb notebooks/08_gradients_and_computational_graphs.ipynb notebooks/09_gradient_descent_linear_regression.ipynb notebooks/10_probability_fundamentals.ipynb notebooks/11_distributions_sampling_inference.ipynb notebooks/12_bayesian_probabilistic_modeling_project.ipynb notebooks/13_data_acquisition_and_provenance.ipynb notebooks/14_data_quality_cleaning_and_eda.ipynb notebooks/15_reproducible_scientific_data_pipeline.ipynb notebooks/16_supervised_regression.ipynb notebooks/17_supervised_classification.ipynb notebooks/18_supervised_learning_capstone.ipynb notebooks/19_validation_designs.ipynb notebooks/20_metrics_and_calibration.ipynb notebooks/21_robustness_evaluation_capstone.ipynb notebooks/22_clustering_methods.ipynb notebooks/23_dimensionality_reduction.ipynb notebooks/24_unsupervised_capstone.ipynb notebooks/25_bagging_random_forests.ipynb notebooks/26_boosting_stacking.ipynb notebooks/27_ensemble_capstone.ipynb notebooks/28_likelihood_and_mle.ipynb notebooks/29_bayesian_updating.ipynb notebooks/30_calibration_and_conformal.ipynb; do
             jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 --output-dir=/tmp/course-notebooks "$notebook"
           done
       - name: Build documentation in strict mode
