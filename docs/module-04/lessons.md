@@ -211,7 +211,7 @@ Recreate the table in pandas, calculate row and column totals, then calculate ma
 ### Concept and intuition
 A population parameter describes a target population or data-generating process. A statistic is computed from observed data and estimates a parameter. An estimator's bias is its expected difference from the target parameter across repeated samples. Its variance describes how much the estimate changes between samples. The standard error is the standard deviation of an estimator's sampling distribution.
 
-For a sample mean under independent observations with finite variance, the standard error is estimated by s / √n. This formula does not repair a biased sampling design.
+For an independent, identically distributed sample with finite variance, the standard error of the sample mean is estimated by s / √n, where s estimates the common population standard deviation. The formula assumes a sampling design that supports this calculation; it does not repair selection bias, clustering or dependence between observations.
 
 ### Worked example
 A programme wants to estimate mean waiting time across all service points. A sample drawn only from the busiest urban site may contain many observations but still fail to represent rural sites. A large sample reduces random sampling variability only under a suitable sampling design; it does not automatically remove selection bias.
@@ -346,7 +346,7 @@ Draw a causal diagram for training attendance, baseline capacity, case complexit
 
 ## Lesson 12: Multiple comparisons and statistical power
 
-**Source basis:** [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook); [Benjamini and Hochberg (1995)](references.md#benjamini-hochberg-1995); [Cohen (1988)](references.md#cohen-power-1988).
+**Source basis:** [NIST/SEMATECH e-Handbook](references.md#nist-stat-handbook); [Benjamini and Hochberg (1995)](references.md#benjamini-hochberg-1995); [Benjamini and Yekutieli (2001)](references.md#benjamini-yekutieli-2001); [Cohen (1988)](references.md#cohen-power-1988).
 
 
 ### Learning objectives
@@ -356,7 +356,7 @@ Draw a causal diagram for training attendance, baseline capacity, case complexit
 - Explain why a non-significant result is not proof of no effect.
 
 ### Concept and intuition
-When many hypotheses are tested, the chance of at least one false positive can increase. Bonferroni controls family-wise error by comparing each p-value with α/m, where m is the number of tests. False-discovery-rate procedures instead control the expected proportion of false discoveries among rejected hypotheses under their assumptions.
+When many hypotheses are tested, the chance of at least one false positive can increase. Bonferroni controls family-wise error by comparing each p-value with α/m, where m is the number of tests; this union-bound guarantee does not require independence. The original Benjamini–Hochberg step-up procedure controls the false discovery rate under independent test statistics. Benjamini–Yekutieli establish control under positive regression dependency and provide a conservative modification for more general dependency structures. State the dependence assumptions when choosing an FDR procedure.
 
 Power is the probability of rejecting a specified null when a particular alternative is true. It depends on effect size, variability, sample size, significance threshold and study design. Power calculations should be based on a meaningful target effect, not a desired significant result.
 
