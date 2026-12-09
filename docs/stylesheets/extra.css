@@ -183,6 +183,17 @@ canvas {
   background: color-mix(in srgb, var(--course-soft) 65%, transparent);
 }
 
+.md-typeset mjx-container[display="true"],
+.md-typeset .MathJax_Display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: .15rem;
+}
+
 .md-typeset pre {
   max-width: 100%;
   overflow-x: auto;

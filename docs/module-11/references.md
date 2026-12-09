@@ -48,7 +48,11 @@ Reddi, S. J., Kale, S., & Kumar, S. (2018). On the convergence of Adam and beyon
 
 Relevant material: a counterexample to convergence for Adam under a convex online setting, and the motivation for AMSGrad. Cite this paper when explaining that empirical performance is not a universal convergence guarantee.
 
-### Learning-rate schedules\n\nLearning-rate schedules are algorithm design choices rather than convergence guarantees. Use the schedule definition and the installed framework version when describing exact implementation semantics.\n\n### Smith (2017): Cyclical Learning Rates for Training Neural Networks
+### Learning-rate schedules
+
+Learning-rate schedules are algorithm design choices rather than convergence guarantees. Use the schedule definition and the installed framework version when describing exact implementation semantics.
+
+### Smith (2017): Cyclical Learning Rates for Training Neural Networks
 
 Smith, L. N. (2017). Cyclical learning rates for training neural networks. 2017 IEEE Winter Conference on Applications of Computer Vision, 464–472. https://doi.org/10.1109/WACV.2017.58.
 
@@ -108,7 +112,11 @@ Relevant APIs: GridSearchCV, RandomizedSearchCV, HalvingGridSearchCV and Halving
 
 NumPy Developers. Array operations and linear algebra: https://numpy.org/doc/stable/reference/routines.linalg.html. Use version-aware documentation when a numerical API or default is version-sensitive.
 
-## Reproducible optimisation experiments\n\nBottou, Curtis and Nocedal (2018) discuss large-scale optimisation methods and practical experiment behaviour. Nocedal and Wright (2006) provide the numerical optimisation foundations for line searches, stopping rules and computational diagnostics. Reproducibility claims should also cite the exact software environment, dataset-generation procedure and experiment protocol used by the course.\n\n## Lesson-to-source map
+## Reproducible optimisation experiments
+
+Bottou, Curtis and Nocedal (2018) discuss large-scale optimisation methods and practical experiment behaviour. Nocedal and Wright (2006) provide the numerical optimisation foundations for line searches, stopping rules and computational diagnostics. Reproducibility claims should also cite the exact software environment, dataset-generation procedure and experiment protocol used by the course.
+
+## Lesson-to-source map
 
 | Lesson | Core claims and methods | Primary source locator |
 |---|---|---|
