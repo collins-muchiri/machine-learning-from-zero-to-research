@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from typing import Any
 
+import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin, clone
 from sklearn.compose import ColumnTransformer
@@ -187,12 +189,12 @@ class _SchemaValidator(BaseEstimator, TransformerMixin):
         self.schema.validate_frame(X)
         return X
 
-    def get_feature_names_out(self, input_features: object = None) -> Any:
+    def get_feature_names_out(
+        self,
+        input_features: Sequence[str] | None = None,
+    ) -> np.ndarray:
         """Expose the original DataFrame column names to downstream pipelines."""
         check_is_fitted(self, attributes=["feature_names_in_"])
-        if input_features is None:
-            return self.feature_names_in_.copy()
-        names = list(input_features)  # type: ignore[arg-type]
-        if names != list(self.feature_names_in_):
+        if input_features is not None and tuple(input_features) != tuple(self.feature_names_in_):
             raise ValueError("input_features must match the fitted DataFrame columns")
         return self.feature_names_in_.copy()

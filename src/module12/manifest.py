@@ -96,9 +96,12 @@ class FeatureManifest:
             source = item.get("source")
             transformation = item.get("transformation")
             description = item.get("description", "")
-            if not all(
-                isinstance(value, str)
-                for value in (name, dtype, source, transformation, description)
+            if (
+                not isinstance(name, str)
+                or not isinstance(dtype, str)
+                or not isinstance(source, str)
+                or not isinstance(transformation, str)
+                or not isinstance(description, str)
             ):
                 raise ValueError("feature definition fields must be strings")
             features.append(
@@ -116,7 +119,11 @@ class FeatureManifest:
         source_snapshot = payload.get("source_snapshot")
         fit_data_cutoff = payload.get("fit_data_cutoff")
         code_revision = payload.get("code_revision")
-        if not all(isinstance(value, str) for value in (name, version, source_snapshot)):
+        if (
+            not isinstance(name, str)
+            or not isinstance(version, str)
+            or not isinstance(source_snapshot, str)
+        ):
             raise ValueError("manifest name, version and source_snapshot must be strings")
         if fit_data_cutoff is not None and not isinstance(fit_data_cutoff, str):
             raise ValueError("fit_data_cutoff must be a string or None")

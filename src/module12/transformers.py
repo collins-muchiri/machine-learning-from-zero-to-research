@@ -227,12 +227,12 @@ class DateTimeFeatureExtractor(BaseEstimator, TransformerMixin):
             if self.include_day:
                 output[f"{column}__day"] = parsed.dt.day.astype(float)
             if self.include_dayofweek:
-                output[f"{column}__dayofweek"] = parsed.dt.dayofweek.astype(float)
+                output[f"{column}__dayofweek"] = parsed.dt.day_of_week.astype(float)
             if self.include_hour:
                 output[f"{column}__hour"] = parsed.dt.hour.astype(float)
             if self.include_cyclical:
                 month = parsed.dt.month.astype(float)
-                weekday = parsed.dt.dayofweek.astype(float)
+                weekday = parsed.dt.day_of_week.astype(float)
                 hour = parsed.dt.hour.astype(float)
                 output[f"{column}__month_sin"] = np.sin(2 * np.pi * (month - 1) / 12)
                 output[f"{column}__month_cos"] = np.cos(2 * np.pi * (month - 1) / 12)
