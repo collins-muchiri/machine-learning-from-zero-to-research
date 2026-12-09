@@ -66,6 +66,12 @@ class NumpyMLP:
         self.hidden_units, self.activation = hidden_units, activation
         self.learning_rate, self.epochs, self.batch_size = float(learning_rate), epochs, batch_size
         self.optimizer, self.l2, self.random_state = optimizer, float(l2), random_state
+        self.W1_: FloatArray = np.empty((0, 0), dtype=float)
+        self.b1_: FloatArray = np.empty((0, 0), dtype=float)
+        self.W2_: FloatArray = np.empty((0, 0), dtype=float)
+        self.b2_: FloatArray = np.empty((0, 0), dtype=float)
+        self.n_features_in_: int = 0
+        self.history_: dict[str, FloatArray] = {}
         self.is_fitted_ = False
 
     def _activation(self, z: FloatArray) -> FloatArray:
@@ -83,7 +89,9 @@ class NumpyMLP:
         logits = a1 @ self.W2_ + self.b2_
         return z1, a1, logits, _sigmoid(logits)
 
-    def _loss_gradients(self, X: FloatArray, y: FloatArray):
+    def _loss_gradients(
+        self, X: FloatArray, y: FloatArray
+    ) -> tuple[float, tuple[FloatArray, FloatArray, FloatArray, FloatArray]]:
         z1, a1, logits, p = self._forward(X)
         n = X.shape[0]
         data_loss = np.mean(np.maximum(logits, 0.0) - logits * y[:, None] + np.log1p(np.exp(-np.abs(logits))))
@@ -96,11 +104,14 @@ class NumpyMLP:
         db1 = dz1.sum(axis=0, keepdims=True)
         return loss, (dW1, db1, dW2, db2)
 
-    def loss_and_gradients(self, X: object, y: object):
+    def loss_and_gradients(
+        self, X: object, y: object
+    ) -> tuple[float, tuple[FloatArray, FloatArray, FloatArray, FloatArray]]:
         """Return current full-batch loss and gradients after fit initialises weights."""
         if not self.is_fitted_:
             raise RuntimeError("fit must initialise the network before gradients are requested")
-        x, labels = _features(X), _labels(y, len(np.asarray(X)))
+        x = _features(X)
+        labels = _labels(y, x.shape[0])
         if x.shape[1] != self.n_features_in_:
             raise ValueError("X has a different number of features from the fitted network")
         return self._loss_gradients(x, labels)

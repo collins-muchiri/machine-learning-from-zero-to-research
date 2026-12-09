@@ -1,5 +1,6 @@
 """Transparent estimators for introductory causal inference exercises."""
 from __future__ import annotations
+from typing import Any, cast
 import numpy as np
 from numpy.typing import NDArray
 from sklearn.base import clone
@@ -25,7 +26,7 @@ def propensity_scores(covariates: object, treatment: object, *, model: object | 
     validate_same_length(X=X, treatment=a)
     if np.unique(a).size != 2:
         raise ValueError("treatment must contain both 0 and 1")
-    estimator = clone(model) if model is not None else LogisticRegression(max_iter=1000)
+    estimator: Any = clone(cast(Any, model)) if model is not None else LogisticRegression(max_iter=1000)
     estimator.fit(X, a.astype(int))
     probabilities = np.asarray(estimator.predict_proba(X), dtype=float)
     classes = np.asarray(estimator.classes_)
@@ -80,7 +81,7 @@ def aipw_ate(
 
 def cross_fitted_aipw_ate(
     covariates: object, treatment: object, outcome: object, *,
-    propensity_model: object | None = None, outcome_model: object | None = None,
+    propensity_model: Any | None = None, outcome_model: Any | None = None,
     n_splits: int = 5, clip: float = 0.01, random_state: int = 13,
 ) -> float:
     """Fit propensity and arm-specific outcome models out of fold, then AIPW.
@@ -116,8 +117,8 @@ def cross_fitted_aipw_ate(
             store[test_idx] = fitted.predict(X_test)
     return aipw_ate(y, a, e_hat, m0_hat, m1_hat, clip=clip)
 
-def wald_iv_ate(outcome: object, treatment: object, instrument: object) -> float:
-    """Return the binary-instrument Wald ratio; validity assumptions are external."""
+def wald_iv_late(outcome: object, treatment: object, instrument: object) -> float:
+    """Return the binary-instrument Wald LATE ratio for compliers."""
     y = as_vector(outcome, "outcome")
     a = as_vector(treatment, "treatment", binary=True)
     z = as_vector(instrument, "instrument", binary=True)

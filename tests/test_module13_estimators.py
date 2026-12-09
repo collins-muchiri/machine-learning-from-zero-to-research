@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 from module13.estimators import (
     aipw_ate, cross_fitted_aipw_ate, difference_in_differences,
-    difference_in_means, ipw_ate, sharp_rdd_local_linear, wald_iv_ate,
+    difference_in_means, ipw_ate, sharp_rdd_local_linear, wald_iv_late,
 )
 from module13.simulation import make_confounded_data
 
@@ -28,7 +28,7 @@ def test_cross_fitted_aipw_is_finite_and_close_to_truth():
 
 def test_wald_iv_and_did_known_contrasts():
     z = np.tile([0, 1], 100)
-    assert wald_iv_ate(3.0 + 2.0*z, z, z) == pytest.approx(2.0)
+    assert wald_iv_late(3.0 + 2.0*z, z, z) == pytest.approx(2.0)
     did = difference_in_differences(
         [10, 12, 11, 13, 10, 15, 14, 19],
         [0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 0, 0, 1, 1],
