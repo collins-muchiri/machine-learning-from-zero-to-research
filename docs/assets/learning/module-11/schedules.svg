@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Learning-rate schedules</title><desc id="desc">Illustrative constant, step, exponential, cosine and warm-up cosine learning-rate schedules.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Learning-rate schedules</text>
+<path d="M100 420V100 M100 420H890" class="axis"/>
+<path d="M100 180H890 M100 260H890 M100 340H890" class="grid"/>
+<text x="40" y="120" class="small">High</text><text x="50" y="415" class="small">Low</text><text x="420" y="470" class="body">Training step →</text>
+<path d="M110 145 H870" class="blue"/>
+<path d="M110 150 H300 V220 H520 V300 H700 V370 H870" class="orange"/>
+<path d="M110 145 C260 205 420 275 600 330 S780 382 870 395" class="teal"/>
+<path d="M110 145 C260 150 390 180 500 235 S720 360 870 395" class="purple"/>
+<path d="M110 420 L180 145 C310 145 420 210 520 270 S730 365 870 395" fill="none" stroke="#be185d" stroke-width="5"/>
+<g transform="translate(130 80)"><path d="M0 0H30" class="blue"/><text x="40" y="6" class="small">Constant</text><path d="M155 0H185" class="orange"/><text x="195" y="6" class="small">Step</text><path d="M285 0H315" class="teal"/><text x="325" y="6" class="small">Exponential</text><path d="M470 0H500" class="purple"/><text x="510" y="6" class="small">Cosine</text><path d="M625 0H655" stroke="#be185d" stroke-width="5"/><text x="665" y="6" class="small">Warm-up + decay</text></g>
+<text x="100" y="445" class="small">Shapes are conceptual; schedule units and parameters must be reported.</text>
+</svg>

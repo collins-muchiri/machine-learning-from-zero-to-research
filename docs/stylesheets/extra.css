@@ -148,7 +148,10 @@ canvas {
   border-radius: .2rem;
 }
 
-.md-typeset__scrollwrap {
+.md-typeset__scrollwrap,
+.md-typeset__table {
+  display: block;
+  width: 100%;
   max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
@@ -181,6 +184,17 @@ canvas {
 
 .md-typeset table:not([class]) tr:hover td {
   background: color-mix(in srgb, var(--course-soft) 65%, transparent);
+}
+
+.md-typeset mjx-container[display="true"],
+.md-typeset .MathJax_Display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: .15rem;
 }
 
 .md-typeset pre {
@@ -450,6 +464,12 @@ canvas {
 }
 
 @media (max-width: 700px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   .md-content__inner {
     width: 100%;
     padding-inline: .75rem;

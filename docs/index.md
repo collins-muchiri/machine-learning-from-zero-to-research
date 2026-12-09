@@ -20,7 +20,7 @@
 
 </div>
 
-**Course status:** Modules 00–10 have published teaching packages. Modules 11–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–10 have published teaching packages. Module 11 is an implementation candidate under review. Modules 12–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -47,7 +47,7 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     ---
 
-    Review labelled teaching charts and concept maps for Modules 00–10 in one place.
+    Review labelled teaching charts and concept maps from published modules and the Module 11 implementation candidate.
 
 -   :material-flask-outline: **Build a portfolio**
 
@@ -120,6 +120,12 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
     ---
 
     Learn [Advanced Statistical and Probabilistic Learning](module-10/index.md), estimate likelihoods, update Bayesian beliefs, quantify predictive uncertainty, evaluate calibration and construct conformal intervals.
+
+-   :material-tune-variant: **Module 11: Advanced Optimisation (review candidate)**
+
+    ---
+
+    Explore [numerical conditioning, stochastic optimisation, momentum, proximal and second-order methods, constraints, Pareto analysis and hyperparameter search](module-11/index.md). The full package is under review and is not yet counted as published.
     
 </div>
 

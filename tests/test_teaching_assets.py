@@ -7,7 +7,7 @@ DOCS = ROOT / "docs"
 
 
 def test_published_modules_have_complete_navigation_pages():
-    for number in range(11):
+    for number in range(12):
         module = DOCS / f"module-{number:02d}"
         required = [
             "index.md",
@@ -60,7 +60,7 @@ def test_visual_learning_gallery_covers_all_published_modules():
 def test_course_navigation_uses_clear_published_and_future_groups():
     config_text = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     assert "Foundations (Modules 00–05)" in config_text
-    assert "Classical ML (Modules 06–10)" in config_text
+    assert "Classical ML (Modules 06–11)" in config_text
     assert "Future curriculum outlines" in config_text
     assert "visual-learning-gallery.md" in config_text
 
@@ -93,7 +93,7 @@ def test_course_homepage_gallery_and_responsive_theme_are_integrated():
     assert "extra_css:" in mkdocs and "stylesheets/extra.css" in mkdocs
     assert "course-hero" in homepage.read_text(encoding="utf-8")
     gallery_text = gallery.read_text(encoding="utf-8")
-    assert gallery_text.count('class="visual-learning-card"') == 11
+    assert gallery_text.count('class="visual-learning-card"') == 12
 
 
 def test_module_overview_and_lesson_pages_have_next_previous_navigation():

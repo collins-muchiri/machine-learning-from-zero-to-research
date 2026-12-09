@@ -31,6 +31,9 @@ SITE_PATHS = (
     "/module-04/references/",
     "/module-09/references/",
     "/module-10/references/",
+    "/module-11/",
+    "/module-11/lessons/",
+    "/module-11/references/",
 )
 VIEWPORTS = (
     (320, 568),   # narrow legacy phone
@@ -107,10 +110,36 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
           const typeset = document.querySelector(".md-typeset");
           const contentRect = content.getBoundingClientRect();
           const overflowingImages = [...document.querySelectorAll(".md-typeset img")]
-            .filter((image) => image.getBoundingClientRect().right > window.innerWidth + 1)
+            .filter((image) => image.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
             .map((image) => image.getAttribute("src"));
+          const overflowingElements = [...document.querySelectorAll("body *")]
+            .map((element) => {
+              const rect = element.getBoundingClientRect();
+              const style = getComputedStyle(element);
+              return {
+                tag: element.tagName,
+                id: element.id,
+                className: typeof element.className === "string" ? element.className : "",
+                left: Math.round(rect.left * 100) / 100,
+                right: Math.round(rect.right * 100) / 100,
+                width: Math.round(rect.width * 100) / 100,
+                scrollWidth: element.scrollWidth,
+                clientWidth: element.clientWidth,
+                overflowX: style.overflowX,
+                position: style.position
+              };
+            })
+            .filter((element) => element.width > 0 && element.right > document.documentElement.clientWidth + 1)
+            .sort((a, b) => b.right - a.right)
+            .slice(0, 20);
           return {
             viewportWidth: window.innerWidth,
+            viewportClientWidth: document.documentElement.clientWidth,
+            bodyRect: {
+              width: document.body.getBoundingClientRect().width,
+              right: document.body.getBoundingClientRect().right
+            },
+            overflowingElements,
             documentWidth: document.documentElement.scrollWidth,
             bodyWidth: document.body.scrollWidth,
             contentLeft: contentRect.left,
