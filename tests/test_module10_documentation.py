@@ -58,9 +58,10 @@ def test_each_notebook_has_purpose_requirements_docstrings_comments_and_assertio
                 assert ast.get_docstring(node), f"{path.name}: {node.name} needs a docstring"
 
 
-def test_module_10_is_marked_as_published():
-    """Ensure the released package is recorded as published."""
+def test_modules_10_and_11_are_marked_as_published():
+    """Ensure both released packages are recorded as published."""
     status = (ROOT / "docs" / "curriculum" / "development-status.md").read_text(encoding="utf-8")
     assert "| 10 | Advanced Statistical and Probabilistic Learning | Teaching package published |" in status
-    assert "Module 11 implementation candidate" in status
+    assert "| 11 | Advanced Optimisation | Teaching package published |" in status
+    assert "Published through [pull request #19]" in status
     assert "Modules 12–28 remain curriculum outlines" in status
