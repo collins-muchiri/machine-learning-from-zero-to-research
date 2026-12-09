@@ -586,3 +586,34 @@ Write a reproducibility checklist for an optimisation experiment. Include at lea
 Lesson 10 provides the reporting standard for the Module 11 capstone. Your final report must justify why the selected optimiser is appropriate for the stated objective and constraints, not merely report which run had the lowest score.
 
 **Further study:** Bottou, Curtis and Nocedal (2018); Nocedal and Wright; the repository's research reproduction protocol. See [References](references.md#reproducible-optimisation-experiments).
+
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 10: Advanced Statistical and Probabilistic Learning](../module-10/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">MODULE OVERVIEW</span>
+
+[Module 11 overview](index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 12: Feature Engineering and Representation Learning](../curriculum/classical-ml.md#module-12-feature-engineering-and-representation-learning)
+
+</div>
+
+</div>

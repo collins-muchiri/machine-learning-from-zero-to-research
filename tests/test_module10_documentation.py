@@ -62,4 +62,5 @@ def test_module_10_is_marked_as_published():
     """Ensure the released package is recorded as published."""
     status = (ROOT / "docs" / "curriculum" / "development-status.md").read_text(encoding="utf-8")
     assert "| 10 | Advanced Statistical and Probabilistic Learning | Teaching package published |" in status
-    assert "Modules 11–28 are curriculum outlines" in status
+    assert "Module 11 implementation candidate" in status
+    assert "Modules 12–28 remain curriculum outlines" in status

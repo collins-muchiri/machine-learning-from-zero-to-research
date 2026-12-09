@@ -100,3 +100,26 @@ Read the intuition before the equation. Work each numerical example by hand, the
 Complete all lessons, attempt the exercises and knowledge checks, run all three notebooks from clean kernels, and submit a capstone that meets its acceptance criteria. The module may be labelled published only after the full module development and release standards pass.
 
 See the [module development standard](../module-development-standard.md), [academic verification standard](../research/ACADEMIC_VERIFICATION_STANDARD.md) and [instructional quality audit](../research/INSTRUCTIONAL_QUALITY_AUDIT.md).
+
+
+## Continue through the course
+
+<div class="module-path-nav" markdown>
+
+<div markdown>
+
+<span class="path-label">PREVIOUS MODULE</span>
+
+[Module 10: Advanced Statistical and Probabilistic Learning](../module-10/index.md)
+
+</div>
+
+<div markdown>
+
+<span class="path-label">NEXT MODULE</span>
+
+[Module 12: Feature Engineering and Representation Learning](../curriculum/classical-ml.md#module-12-feature-engineering-and-representation-learning)
+
+</div>
+
+</div>
