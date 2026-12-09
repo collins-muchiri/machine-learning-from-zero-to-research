@@ -9,9 +9,9 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–11 have published teaching packages with lessons and practical work. Module 12 is a complete implementation candidate in review. Modules 13–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–12 have published teaching packages with lessons and practical work. Modules 13 and 14 are complete teaching-package candidates in review on the current feature branch. Modules 15–28 remain curriculum outlines.
 
-This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [published Module 11: Advanced Optimisation teaching package](docs/module-11/index.md) contains ten lesson guides, three executable notebooks, tested utilities, assessments and a practical benchmarking capstone. The [Module 12: Feature Engineering and Representation Learning candidate](docs/module-12/index.md) is in review and is not yet included in published counts.
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [Module 12: Feature Engineering and Representation Learning package](docs/module-12/index.md) is merged into main. The new [Module 13: Causal Machine Learning](docs/module-13/index.md) and [Module 14: Neural Network Foundations](docs/module-14/index.md) packages are under review and are not counted as published until CI and review are complete.
 
 Learners will work with:
 - Python, NumPy, pandas, SciPy and scientific computing
@@ -35,7 +35,7 @@ The current learning sequence includes [Module 07: Model Evaluation and Validati
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first twelve published modules (Modules 00–11) are available as integrated teaching packages covering orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning and advanced optimisation.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The thirteen released teaching packages (Modules 00–12) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning, advanced optimisation and feature engineering. Modules 13 and 14 add candidate materials for causal inference and neural networks, pending review.
 
 ## How learning works
 

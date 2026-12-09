@@ -1,6 +1,6 @@
 # Stage 3: Deep learning and modern model families
 
-> **Teaching status:** Modules 14–20 are curriculum outlines only. Their complete lesson guides, labs, solutions and assessments are still to be developed. See the [development status](development-status.md).
+> **Teaching status:** Module 14 has a complete candidate teaching package under review. Modules 15–20 remain curriculum outlines. See the [development status](development-status.md).
 
 This stage moves from neural network fundamentals to specialist architectures. Learners should focus on the relationship between data, architecture, objective, optimisation, evaluation and computational cost.
 
@@ -19,6 +19,8 @@ This stage moves from neural network fundamentals to specialist architectures. L
 10. Reproducibility and hardware-aware training
 
 **Lab:** Implement a small neural network using NumPy, then reproduce it with a deep learning framework.
+
+**Teaching materials (in review):** [Ten complete lessons, three notebooks, a tested NumPy MLP, gradient-check tests, worked examples, exercises, case study, assessment and capstone](../module-14/index.md).
 
 **Exit evidence:** Explain a forward and backward pass and diagnose overfitting from learning curves.
 

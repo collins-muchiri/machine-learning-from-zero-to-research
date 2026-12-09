@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–11 have published teaching packages. Modules 12–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–12 have published teaching packages. Modules 13 and 14 have full candidate teaching packages under review; Modules 15–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -41,7 +41,7 @@ The roadmap contains 29 modules across six stages. **Modules 00–11 have publis
 | 10 | [Advanced Statistical and Probabilistic Learning](classical-ml.md#module-10-advanced-statistical-and-probabilistic-learning) | Model uncertainty and probabilistic predictions |
 | 11 | [Advanced Optimisation](classical-ml.md#module-11-advanced-optimisation) | Understand numerical and constrained optimisation |
 | 12 | [Feature Engineering and Representation Learning](classical-ml.md#module-12-feature-engineering-and-representation-learning) | Construct useful representations |
-| 13 | [Causal Machine Learning](classical-ml.md#module-13-causal-machine-learning) | Distinguish prediction from causal reasoning |
+| 13 | [Causal Machine Learning](../module-13/index.md) | Distinguish prediction from causal reasoning |
 
 **Module 06:** [Twelve lessons, three executable notebooks, synthetic regression and classification datasets, model comparison utilities and a supervised-learning capstone](../module-06/index.md).
 
@@ -55,19 +55,23 @@ The roadmap contains 29 modules across six stages. **Modules 00–11 have publis
 
 **Module 11 (published):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md).
 
-**Module 12 (in review):** [Ten lessons, three feature-engineering notebooks, tested preprocessing and representation utilities, a leakage-safe pipeline, a synthetic case study, assessment and reproducible capstone](../module-12/index.md). This candidate is not yet counted among published teaching packages.
+**Module 12 (published):** [Ten lessons, three feature-engineering notebooks, tested preprocessing and representation utilities, a leakage-safe pipeline, a synthetic case study, assessment and reproducible capstone](../module-12/index.md).
+
+**Module 13 (in review):** [Twelve lessons, three causal-inference notebooks, tested estimators and diagnostics, worked examples, exercises and solutions, a programme-evaluation case study, assessment and causal-analysis capstone](../module-13/index.md). This package is on a feature branch and is not yet part of the published site.
 
 ## Stage 3: Deep learning and modern model families
 
 | Module | Title | Main competency |
 |---:|---|---|
-| 14 | [Neural Network Foundations](deep-learning.md#module-14-neural-network-foundations) | Build and train neural networks |
+| 14 | [Neural Network Foundations](../module-14/index.md) | Build and train neural networks |
 | 15 | [Computer Vision](deep-learning.md#module-15-computer-vision) | Develop image and video learning systems |
 | 16 | [Sequence Models and NLP](deep-learning.md#module-16-sequence-models-and-natural-language-processing) | Model sequential and language data |
 | 17 | [Generative Modelling](deep-learning.md#module-17-generative-modelling) | Understand and evaluate generative models |
 | 18 | [Reinforcement Learning](deep-learning.md#module-18-reinforcement-learning) | Learn policies from interaction and reward |
 | 19 | [Graph Machine Learning](deep-learning.md#module-19-graph-machine-learning) | Learn from graph-structured data |
 | 20 | [Multimodal Machine Learning](deep-learning.md#module-20-multimodal-machine-learning) | Combine multiple data modalities |
+
+**Module 14 (in review):** [Ten lessons, three neural-network notebooks, a NumPy MLP with backpropagation and gradient checks, exercises and solutions, a nonlinear classification case study, assessment and capstone](../module-14/index.md). An optional PyTorch dependency group is documented; the base course and CI do not install a deep-learning runtime.
 
 ## Stage 4: Engineering and deployment
 
