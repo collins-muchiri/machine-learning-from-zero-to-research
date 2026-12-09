@@ -15,7 +15,10 @@ def best_cv_configuration(
     """
     if "params" not in cv_results or "mean_test_score" not in cv_results:
         raise ValueError("cv_results must include params and mean_test_score")
-    parameters = list(cv_results["params"])  # type: ignore[arg-type]
+    raw_parameters = cv_results["params"]
+    if not isinstance(raw_parameters, (list, tuple)):
+        raise ValueError("params must be a list or tuple of configurations")
+    parameters = list(raw_parameters)
     scores = np.asarray(cv_results["mean_test_score"], dtype=float)
     if len(parameters) == 0 or scores.ndim != 1 or scores.size != len(parameters):
         raise ValueError("params and mean_test_score must be non-empty and have matching lengths")
