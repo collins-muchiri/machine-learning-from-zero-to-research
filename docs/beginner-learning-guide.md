@@ -17,8 +17,10 @@ Study the published modules in this order. Each module prepares you for the next
 | 7 | [06. Supervised Learning](module-06/index.md) | How to learn from examples that have known answers |
 | 8 | [07. Model Evaluation and Validation](module-07/index.md) | How to test whether a model is likely to work on new data |
 | 9 | [08. Unsupervised Learning](module-08/index.md) | How to explore groups, patterns and unusual observations when no target answer is supplied |
+| 10 | [09. Ensemble Learning](module-09/index.md) | How to combine many models — bagging, random forests, boosting and stacking — to make better decisions than any single model |
+| 11 | [10. Advanced Statistical and Probabilistic Learning](module-10/index.md) | How to quantify uncertainty: likelihoods, Bayesian updating, calibration and prediction intervals |
 
-Modules 09–28 are future curriculum outlines. They are not yet published teaching packages. Check the [development status](curriculum/development-status.md) before moving beyond Module 08.
+Modules 11–28 are future curriculum outlines. They are not yet published teaching packages. Check the [development status](curriculum/development-status.md) before moving beyond Module 10.
 
 ## How to read a mathematical expression
 

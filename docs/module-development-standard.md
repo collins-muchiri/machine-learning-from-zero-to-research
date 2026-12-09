@@ -183,3 +183,26 @@ Every published module and its website presentation must also satisfy these lear
 - Provide a printable reading layout and retain sufficient text information when images are unavailable.
 
 New modules should use the shared stylesheet and visual gallery patterns rather than inventing inconsistent page layouts.
+
+## Mathematics rendering standard
+
+All teaching pages render formulas with MathJax v3 through
+`pymdownx.arithmatex` (`generic: true`). To keep output consistent across
+modules and editors, use one delimiter convention site-wide:
+
+- Inline math: `\( ... \)` — for example, `\(y = X\beta + \varepsilon\)`.
+- Display math: `\[ ... \]` on its own lines.
+- Do not use `$$ ... $$` or `\begin{equation}` in new content. Legacy
+  `$$` blocks in Modules 02–03 are tolerated by the MathJax configuration
+  and flagged as warnings; convert them opportunistically when editing
+  those files.
+- Never write pseudo-LaTeX variable syntax such as `${theta}` in prose —
+  it renders as literal text. Use inline math or `` `code` `` instead.
+- Every formula must follow the existing rule set above: define each
+  symbol near the formula, state whether it is a definition, derivation,
+  assumption or algorithm rule, and pair it with a worked numeric example.
+
+CI enforces this with `python tools/check_math.py`, which fails on
+unbalanced delimiters or literal `${...}` sequences outside code fences
+and warns on legacy `$$` usage. Run it locally before opening a pull
+request that touches any file under `docs/`.

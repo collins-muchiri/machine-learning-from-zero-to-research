@@ -75,9 +75,9 @@ Feature importance is not causality. Ensemble predictions can encode historical 
 
 <div markdown>
 
-<span class="path-label">NEXT DEVELOPMENT STAGE</span>
+<span class="path-label">NEXT MODULE</span>
 
-[Module 10: Advanced Statistical and Probabilistic Learning](../curriculum/classical-ml.md#module-10-advanced-statistical-and-probabilistic-learning)
+[Module 10: Advanced Statistical and Probabilistic Learning](../module-10/index.md)
 
 </div>
 
