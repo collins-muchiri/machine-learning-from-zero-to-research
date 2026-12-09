@@ -45,6 +45,24 @@ The Module 01 software references were compared with the repository's committed 
 
 This is a bounded documentation-version check, not a complete claim-level source verification.
 
+## Mathematical foundations and probability/statistics audit tranche (9 December 2026)
+
+The next source-mapping tranche covers all published lessons in Modules 02–04: 10 linear-algebra lessons, 10 calculus/optimisation lessons and 12 probability/statistics lessons.
+
+### Work completed in this tranche
+
+1. **Module 02, linear algebra:** expanded the bibliography to section-level links for Strang's 5th edition (vectors, dot products, matrices, rank, projections, least squares, eigenvalues, SVD, PCA and numerical conditioning), plus the specific NumPy API references used by the exercises. Added the NumPy broadcasting reference and kept the PCA review as a statistical-method source.
+2. **Module 03, calculus and optimisation:** mapped single-variable calculus to OpenStax Volume 1 §§1.1–1.2, 1.5, 2.2, 2.4, 3.1, 3.3–3.4, 3.6 and 4.2–4.3/4.7; mapped multivariable calculus to OpenStax Volume 3 §§4.1–4.8. Added the Baydin et al. (2018) survey for automatic differentiation and connected gradient descent and constrained optimisation to the corresponding chapters of Boyd and Vandenberghe.
+3. **Module 04, probability and statistics:** mapped the lessons to Wasserman's relevant chapters and NIST Handbook 151's distribution, MLE, p-value, confidence-interval and Bonferroni sections. Added Benjamini and Yekutieli (2001) alongside Benjamini and Hochberg (1995) so the FDR source map distinguishes independence from dependent-test results.
+4. **Mathematical and statistical wording:** repaired malformed matrix and fraction markup found in Module 02 and Module 03 lesson files. Clarified IID assumptions for the sample-mean standard error and classical CLT, the independent/common-p probability model for Beta-Binomial conjugacy, the normal-population assumption for the illustrative t interval, and the dependence assumptions for BH/BY procedures.
+5. **Worked-example spot checks:** recalculated representative dot products, matrix products, least-squares and PCA quantities; derivatives, gradients, Hessian eigenvalues, Taylor approximations and gradient-descent updates; and the base-rate, Beta-Binomial, Gamma-Poisson, confidence-interval and multiple-testing examples. This was a targeted arithmetic and dimensional-consistency review, not an independent verification of every exercise and notebook result.
+
+### Scope and limits
+
+This tranche improves source traceability and corrects identified notation/assumption problems. It does **not** establish that every paragraph in Modules 02–04 now has a source citation placed next to each claim. Exact page-level locators, full proof and derivation checks, every exercise and notebook output, code provenance, dataset terms and the rights register for figures and diagrams remain part of the full editorial audit.
+
+The reference count for the repository's first-pass map was 47. The four new module-specific records added in this tranche bring the mapped bibliography to 51 entries. Treat that as a count of bibliography records, not a measure of citation completeness.
+
 ## Priority follow-up work
 
 The following work remains necessary before calling the citation audit complete.

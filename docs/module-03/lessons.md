@@ -560,9 +560,9 @@ Similarly, $\\partial J/\\partial b=e$. Summing over observations and dividing b
 
 Let (u=x^2+1) and (y=3u). The output (y) depends on (x) through the intermediate value (u). First differentiate the outer rule: (dy/du=3). Then differentiate the inner rule: (du/dx=2x). Multiply the two rates:
 
-[
-rac{dy}{dx}=rac{dy}{du}rac{du}{dx}=3(2x)=6x
-]
+$$
+\frac{dy}{dx}=\frac{dy}{du}\frac{du}{dx}=3(2x)=6x
+$$
 
 At x=2, the derivative is 12. The chain rule multiplies the rate at each link of a sequence of dependent operations.
 
@@ -659,9 +659,9 @@ For any vector $v$, $v^THv=\\|Av\\|^2/m\\ge0$. Therefore the least-squares objec
 
 Let (F(x,y)=[x^2+y,xy]^T). There are two inputs and two outputs. Its Jacobian is:
 
-[
-J_F(x,y)=egin{bmatrix}2x&1\y&xend{bmatrix}
-]
+$$
+J_F(x,y)=\begin{bmatrix}2x&1\y&x\end{bmatrix}
+$$
 
 At (2,3), this becomes [[4,1],[3,2]]. The first row describes how the first output changes with x and y; the second row does the same for the second output.
 
@@ -726,7 +726,7 @@ Gradient descent uses first-order information to select a descent direction. New
 
 Use (f(x)=x^2) near (x=3). The function value is 9, the first derivative is 6, and the second derivative is 2. Move a small distance (h=0.1).
 
-The first-order approximation is (9+6(0.1)=9.6). The second-order approximation also includes (rac12(2)(0.1)^2=0.01), giving 9.61. The true value is (3.1^2=9.61).
+The first-order approximation is (9+6(0.1)=9.6). The second-order approximation also includes (\frac12(2)(0.1)^2=0.01), giving 9.61. The true value is (3.1^2=9.61).
 
 The example shows why curvature improves a local straight-line approximation.
 
@@ -791,9 +791,9 @@ Common criteria include maximum iteration count, small gradient norm, small chan
 
 Minimise (J(w)=(w-4)^2), starting with (w_0=0) and learning rate (alpha=0.1). The derivative is (J'(w)=2(w-4)). At zero, the gradient is -8. The update is:
 
-[
+$$
 w_1=0-0.1(-8)=0.8
-]
+$$
 
 The starting loss is 16. The new loss is ((0.8-4)^2=10.24), which is smaller. Subtracting a negative gradient moves the weight to the right, towards 4.
 
@@ -994,10 +994,10 @@ A passing check does not prove every aspect of the model is correct. It checks c
 
 Estimate the derivative of (f(x)=x^2) at x=3 using central difference with h=0.1:
 
-[
-rac{f(3+0.1)-f(3-0.1)}{2(0.1)}
-=rac{9.61-8.41}{0.2}=6
-]
+$$
+\frac{f(3+0.1)-f(3-0.1)}{2(0.1)}
+=\frac{9.61-8.41}{0.2}=6
+$$
 
 The exact derivative is (2x), which is also 6 at x=3. A numerical derivative uses nearby function values to approximate the slope. It is useful for checking code, but its accuracy depends on the step size and floating-point precision.
 

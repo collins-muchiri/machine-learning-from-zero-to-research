@@ -319,9 +319,21 @@ Applying B and then A gives A(Bx)=(AB)x. The order matters because transformatio
 
 ### Worked example
 
-Consider (A=egin{bmatrix}1&0\0&2end{bmatrix}) and (x=egin{bmatrix}3\4end{bmatrix}). Then (Ax=egin{bmatrix}3\8end{bmatrix}). The first coordinate remains 3; the second doubles from 4 to 8.
+Consider the matrix and vector:
 
-The matrix represents a transformation: it takes one vector and returns another. The shape check is (2 by 2) times (2 by 1), giving a (2 by 1) output.
+$$
+A=\begin{bmatrix}1&0\\0&2\end{bmatrix},
+\qquad
+x=\begin{bmatrix}3\\4\end{bmatrix}.
+$$
+
+Multiplying gives:
+
+$$
+Ax=\begin{bmatrix}3\\8\end{bmatrix}.
+$$
+
+The first coordinate remains 3; the second doubles from 4 to 8. The matrix represents a transformation that maps one vector to another. The shape check is a 2-by-2 matrix times a 2-by-1 column vector, giving a 2-by-1 output.
 
 **Activity:** Multiply a 2-by-3 matrix by a 3-by-2 matrix by hand. Verify with NumPy and explain why the reverse product may have a different shape.
 
@@ -535,7 +547,21 @@ Eigenvectors are not unique in sign: v and -v represent the same direction. If e
 
 ### Worked example
 
-Let (A=egin{bmatrix}2&0\0&3end{bmatrix}) and (v=egin{bmatrix}1\0end{bmatrix}). Multiplication gives (Av=egin{bmatrix}2\0end{bmatrix}=2v). The direction of (v) has not changed; its length has doubled. Therefore, (v) is an eigenvector and 2 is its eigenvalue.
+Let:
+
+$$
+A=\begin{bmatrix}2&0\\0&3\end{bmatrix},
+\qquad
+v=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+
+Multiplication gives:
+
+$$
+Av=\begin{bmatrix}2\\0\end{bmatrix}=2v.
+$$
+
+The direction of v has not changed; its length has doubled. Therefore, v is an eigenvector and 2 is its eigenvalue.
 
 An eigenvector is a non-zero direction that a square matrix transforms by stretching, shrinking or reversing, without turning it into a different direction.
 
@@ -595,11 +621,17 @@ For a centred data matrix X-centred, SVD produces principal directions in the ro
 
 ### Worked example
 
-Consider (X=egin{bmatrix}3&0\0&1end{bmatrix}). Its two singular values are 3 and 1. A rank-one approximation keeps the component associated with the largest singular value and removes the smaller one:
+Consider:
 
-[
-X_1=egin{bmatrix}3&0\0&0end{bmatrix}
-]
+$$
+X=\begin{bmatrix}3&0\\0&1\end{bmatrix}.
+$$
+
+Its two singular values are 3 and 1. A rank-one approximation keeps the component associated with the largest singular value and removes the smaller one:
+
+$$
+X_1=\begin{bmatrix}3&0\\0&0\end{bmatrix}.
+$$
 
 This retains the dominant structure but loses the second direction. SVD tells us which directions carry more magnitude, making it useful for compression and low-rank approximation.
 
