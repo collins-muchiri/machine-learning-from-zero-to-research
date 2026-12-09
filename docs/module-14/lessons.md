@@ -353,5 +353,12 @@ Neural networks can encode biased sampling, measurement and historical decisions
 ### Guided activity
 Prepare a one-page experiment record for the XOR model and a second plan for a real-world task. List what would need to change before the latter could be used operationally.
 
+### Knowledge check
+1. Why should a report include the split, random seed, optimiser and software versions?
+2. Does a high score on a synthetic task establish fitness for a real-world decision?
+3. Why might GPU acceleration fail to improve the runtime of a small tabular model?
+
+**Answer guidance:** These details make the experiment reproducible; no, synthetic results do not establish external validity or fairness; data-transfer and launch overhead can outweigh the compute saved.
+
 ### Completion check
 Can you explain the forward pass, derive a gradient, inspect a training curve, distinguish train from evaluation behaviour, reproduce a run and state what the experiment cannot establish? If not, revisit the relevant lesson and notebook.
