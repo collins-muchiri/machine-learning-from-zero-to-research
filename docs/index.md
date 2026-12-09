@@ -13,14 +13,14 @@
 </div>
 
 <div class="course-stats">
-<div><strong>11</strong><span>published modules</span></div>
-<div><strong>123</strong><span>sequenced lessons</span></div>
-<div><strong>32</strong><span>executable notebooks</span></div>
+<div><strong>12</strong><span>published modules</span></div>
+<div><strong>133</strong><span>sequenced lessons</span></div>
+<div><strong>35</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
 
-**Course status:** Modules 00–10 have published teaching packages. Module 11 is an implementation candidate under review. Modules 12–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–11 have published teaching packages. Modules 12–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -47,7 +47,7 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     ---
 
-    Review labelled teaching charts and concept maps from published modules and the Module 11 implementation candidate.
+    Review labelled teaching charts and concept maps from the published course modules, including Module 11.
 
 -   :material-flask-outline: **Build a portfolio**
 
@@ -121,11 +121,11 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     Learn [Advanced Statistical and Probabilistic Learning](module-10/index.md), estimate likelihoods, update Bayesian beliefs, quantify predictive uncertainty, evaluate calibration and construct conformal intervals.
 
--   :material-tune-variant: **Module 11: Advanced Optimisation (review candidate)**
+-   :material-tune-variant: **Module 11: Advanced Optimisation**
 
     ---
 
-    Explore [numerical conditioning, stochastic optimisation, momentum, proximal and second-order methods, constraints, Pareto analysis and hyperparameter search](module-11/index.md). The full package is under review and is not yet counted as published.
+    Explore [numerical conditioning, stochastic optimisation, momentum, proximal and second-order methods, constraints, Pareto analysis and hyperparameter search](module-11/index.md). The complete teaching package is published with ten lessons, three notebooks and an optimisation benchmarking capstone.
     
 </div>
 

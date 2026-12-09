@@ -9,9 +9,9 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–10 have published teaching packages with lessons and practical work. Module 11 is an implementation candidate under review. Modules 12–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–11 have published teaching packages with lessons and practical work. Modules 12–28 remain curriculum outlines.
 
-This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [Module 11: Advanced Optimisation release candidate](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/tree/feat/module-11-advanced-optimisation) contains the proposed complete teaching package and is awaiting CI and pull-request review.
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [published Module 11: Advanced Optimisation teaching package](docs/module-11/index.md) contains ten lesson guides, three executable notebooks, tested utilities, assessments and a practical benchmarking capstone.
 
 Learners will work with:
 - Python, NumPy, pandas, SciPy and scientific computing
@@ -35,7 +35,7 @@ The current learning sequence includes [Module 07: Model Evaluation and Validati
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first eleven published modules (Modules 00–10) are available as integrated teaching packages covering orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles and probabilistic learning.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first twelve published modules (Modules 00–11) are available as integrated teaching packages covering orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning and advanced optimisation.
 
 ## How learning works
 

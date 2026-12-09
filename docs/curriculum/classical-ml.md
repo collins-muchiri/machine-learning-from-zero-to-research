@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–10 have published teaching packages. Module 11 is an implementation candidate under review. Modules 12–13 remain curriculum outlines only. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–11 have published teaching packages. Modules 12–13 remain curriculum outlines only. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -160,7 +160,7 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 11: Advanced Optimisation
 
-**Status:** Implementation candidate under review. See the [complete Module 11 learning package](../module-11/index.md).
+**Status:** Teaching package published. See the [complete Module 11 learning package](../module-11/index.md).
 
 ### Lessons
 1. Numerical conditioning and stability

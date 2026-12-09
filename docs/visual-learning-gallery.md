@@ -1,6 +1,6 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from published Modules 00–10 and the Module 11 implementation candidate. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together the main teaching visuals from published Modules 00–11. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
 
 
 <section class="visual-learning-card" markdown>
@@ -90,7 +90,7 @@ This gallery brings together the main teaching visuals from published Modules 00
 
 **Revision prompt:** Explain why a lower objective value alone is not enough to declare an optimisation experiment successful.
 
-[Open the Module 11 release-candidate notes](module-11/index.md) · [Read the lessons](module-11/lessons.md) · [Run Notebook 31](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/31_first_order_stochastic_optimisation.ipynb)
+[Open the Module 11 notes](module-11/index.md) · [Read the lessons](module-11/lessons.md) · [Run Notebook 31](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/31_first_order_stochastic_optimisation.ipynb)
 
 </section>
 

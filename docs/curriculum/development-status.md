@@ -4,11 +4,11 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–10 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 123 sequenced lessons and 32 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction.
+**Published teaching packages:** Modules 00–11 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 133 sequenced lessons and 35 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments.
 
-**Module 11 implementation candidate:** The feature branch contains ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams. It is awaiting CI and pull-request review and is not counted as published.
+**Module 11 release:** Published through [pull request #19](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19), merged on 9 December 2026. The package includes ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams.
 
-**Roadmap outlines only:** Modules 12–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Module 11 is a release candidate pending verification; it must not be presented as published before merge and deployment.
+**Roadmap outlines only:** Modules 12–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Module 11 is published and included in the current lesson and notebook counts.
 
 ## Module-by-module status
 
@@ -25,7 +25,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 08 | Unsupervised Learning | Teaching package published | Twelve lessons, three executable notebooks, synthetic service-profile and two-moons datasets, clustering/metric/stability utilities, anomaly detectors, assessment and responsible discovery capstone |
 | 09 | Ensemble Learning | Teaching package published | Twelve lessons, three executable notebooks, tested bagging/forest/boosting/stacking utilities, permutation importance, diversity analysis, assessment and capstone |
 | 10 | Advanced Statistical and Probabilistic Learning | Teaching package published | Twelve beginner-first lessons, three executed notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment, case study and capstone |
-| 11 | Advanced Optimisation | Implementation candidate under review | Ten lesson guides, three notebooks, tested utilities, exercises, assessment, original diagrams and optimisation benchmarking capstone; awaiting CI and PR review |
+| 11 | Advanced Optimisation | Teaching package published | Ten lesson guides, three notebooks, tested utilities, exercises, assessment, original diagrams and optimisation benchmarking capstone |
 | 12 | Feature Engineering and Representation Learning | Roadmap outline only | Build preprocessing lessons, leakage-safe labs, feature-design case study and assessment |
 | 13 | Causal Machine Learning | Roadmap outline only | Build causal reasoning lessons, identification exercises, reproducible case study and safeguards |
 | 14 | Neural Network Foundations | Roadmap outline only | Build mathematics, backpropagation lessons, implementation labs, exercises and capstone |
@@ -67,4 +67,11 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 
 ## Build order
 
-Complete the Module 11 release candidate through CI, final review, merge and deployment. After that release, Module 12: Feature Engineering and Representation Learning is next in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+**Module 11 release evidence:**
+
+- **Merge commit:** `93cc0ed607c413bf1d78cffeaa78756fdddaa93c`
+- **Pull request:** [#19: Add Module 11: Advanced Optimisation](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19)
+- **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
+- **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
+
+Module 11 is now published. Module 12: Feature Engineering and Representation Learning is next in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).

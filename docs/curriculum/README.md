@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–10 have published teaching packages. Module 11 has a complete implementation candidate under review; Modules 12–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–11 have published teaching packages. Modules 12–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -53,7 +53,7 @@ The roadmap contains 29 modules across six stages. **Modules 00–10 have publis
 
 **Module 10:** [Twelve lessons, three probabilistic learning notebooks, tested likelihood/Bayesian/scoring/conformal utilities, worked examples, assessment and forecasting capstone](../module-10/index.md).
 
-**Module 11 (release candidate):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md). This package is awaiting CI and pull-request review; it is not yet counted as published.
+**Module 11 (published):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md).
 
 ## Stage 3: Deep learning and modern model families
 
