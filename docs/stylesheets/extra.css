@@ -464,6 +464,12 @@ canvas {
 }
 
 @media (max-width: 700px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   .md-content__inner {
     width: 100%;
     padding-inline: .75rem;
