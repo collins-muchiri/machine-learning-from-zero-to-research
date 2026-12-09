@@ -70,7 +70,7 @@ For H = diag(1,100), the condition number is 100. If a rescaling produces compar
 ### Application and limitations
 In regression, features measured in thousands and fractions can create poorly scaled numerical problems. Scaling is often useful, but retain original units for interpretation and document the transformation. A condition number is meaningful only after specifying the matrix and norm being used.
 
-**Further study:** Nocedal and Wright, Chapters 1–3; NumPy linear algebra documentation. See [References](references.md#numerical-conditioning-and-numerical-optimisation).
+**Further study:** Nocedal and Wright, Chapters 1–3; NumPy linear algebra documentation. See [References](references.md#core-numerical-optimisation).
 
 ---
 
@@ -133,7 +133,7 @@ Use the four gradients above. Calculate the average for observations two and fou
 ### Common mistakes
 Do not compare epochs without accounting for how many updates each method performs. Do not claim that the smallest batch is always fastest. Measure wall-clock time and function evaluations on the same hardware and data.
 
-**Further study:** Bottou, Curtis and Nocedal (2018), especially the discussion of stochastic gradient methods. See [References](references.md#large-scale-and-stochastic-optimisation).
+**Further study:** Bottou, Curtis and Nocedal (2018), especially the discussion of stochastic gradient methods. See [References](references.md#core-numerical-optimisation).
 
 ---
 
@@ -217,7 +217,7 @@ Calculate the first two momentum states for gradients 3 and -1 with β=0.8 and i
 ### Application
 Compare SGD with momentum and Adam on identical training and validation data. Record learning-rate settings, number of updates, training time and validation performance. Avoid changing the model architecture while comparing optimisers.
 
-**Further study:** Polyak (1964); Duchi, Hazan and Singer (2011); Kingma and Ba (2015); Reddi, Kale and Kumar (2018). See [References](references.md#adaptive-first-order-methods).
+**Further study:** Polyak (1964); Duchi, Hazan and Singer (2011); Kingma and Ba (2015); Reddi, Kale and Kumar (2018). See [References](references.md#first-order-stochastic-and-adaptive-methods).
 
 ---
 
@@ -378,7 +378,7 @@ A Hessian can be singular, indefinite or poorly conditioned. Newton directions c
 ### Practical activity
 Use SciPy's minimisation interface to compare BFGS and L-BFGS-B on a suitable objective. Provide the function and gradient, record iteration and function-evaluation counts, and inspect the termination message.
 
-**Further study:** Nocedal and Wright, Chapters 3–7; official SciPy optimisation documentation. See [References](references.md#second-order-and-quasi-newton-methods).
+**Further study:** Nocedal and Wright, Chapters 3–7; official SciPy optimisation documentation. See [References](references.md#core-numerical-optimisation).
 
 ---
 
@@ -444,7 +444,7 @@ The projection Π returns a nearest feasible point under the chosen norm. For bo
 ### Guided practice
 A problem has the constraint x₁+x₂≤10, with both variables non-negative. Classify (4,5), (6,5) and (-1,3) as feasible or infeasible. Explain which constraint each infeasible point violates.
 
-**Further study:** Boyd and Vandenberghe, Chapters 4–5 and 10–12; SciPy constrained optimisation documentation. See [References](references.md#constrained-optimisation).
+**Further study:** Boyd and Vandenberghe, Chapters 4–5 and 10–12; SciPy constrained optimisation documentation. See [References](references.md#core-numerical-optimisation).
 
 ---
 
