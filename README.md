@@ -35,7 +35,7 @@ The current learning sequence includes [Module 07: Model Evaluation and Validati
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first six modules are available as integrated teaching materials: orientation, Python, linear algebra, calculus and optimisation, probability and statistics, and data science/scientific computing.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The first eleven published modules (Modules 00–10) are available as integrated teaching packages covering orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles and probabilistic learning.
 
 ## How learning works
 

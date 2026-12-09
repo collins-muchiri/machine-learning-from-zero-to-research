@@ -67,4 +67,4 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 
 ## Build order
 
-Develop the remaining modules in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Module 11 is the next priority after the completed probabilistic-learning module. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+Complete the Module 11 release candidate through CI, final review, merge and deployment. After that release, Module 12: Feature Engineering and Representation Learning is next in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
