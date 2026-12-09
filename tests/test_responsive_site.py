@@ -110,7 +110,7 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
           const typeset = document.querySelector(".md-typeset");
           const contentRect = content.getBoundingClientRect();
           const overflowingImages = [...document.querySelectorAll(".md-typeset img")]
-            .filter((image) => image.getBoundingClientRect().right > window.innerWidth + 1)
+            .filter((image) => image.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
             .map((image) => image.getAttribute("src"));
           const overflowingElements = [...document.querySelectorAll("body *")]
             .map((element) => {
@@ -129,7 +129,7 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
                 position: style.position
               };
             })
-            .filter((element) => element.width > 0 && element.right > window.innerWidth + 1)
+            .filter((element) => element.width > 0 && element.right > document.documentElement.clientWidth + 1)
             .sort((a, b) => b.right - a.right)
             .slice(0, 20);
           return {
