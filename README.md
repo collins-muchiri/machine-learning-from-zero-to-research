@@ -9,9 +9,9 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–10 have published teaching packages with lessons and practical work. Modules 11–28 remain curriculum outlines and will be developed to the same standard.
+**Current teaching status:** Modules 00–10 have published teaching packages with lessons and practical work. Module 11 is an implementation candidate under review. Modules 12–28 remain curriculum outlines.
 
-This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications.
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [Module 11: Advanced Optimisation release candidate](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/tree/feat/module-11-advanced-optimisation) contains the proposed complete teaching package and is awaiting CI and pull-request review.
 
 Learners will work with:
 - Python, NumPy, pandas, SciPy and scientific computing
