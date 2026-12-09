@@ -61,7 +61,7 @@ The next source-mapping tranche covers all published lessons in Modules 02–04:
 
 This tranche improves source traceability and corrects identified notation/assumption problems. It does **not** establish that every paragraph in Modules 02–04 now has a source citation placed next to each claim. Exact page-level locators, full proof and derivation checks, every exercise and notebook output, code provenance, dataset terms and the rights register for figures and diagrams remain part of the full editorial audit.
 
-The reference count for the repository's first-pass map was 47. The three new module-specific records added in this tranche bring the mapped bibliography to 50 entries. Treat that as a count of bibliography records, not a measure of citation completeness.
+The reference count for the repository's first-pass map was 47. The three new module-specific records added in this tranche bring the mapped bibliography to 51 entries. Treat that as a count of bibliography records, not a measure of citation completeness.
 
 ## Priority follow-up work
 
