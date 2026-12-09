@@ -14,7 +14,7 @@ def test_quadratic_value_and_gradient() -> None:
     matrix = np.diag([2.0, 4.0])
     center = np.array([1.0, -1.0])
     point = np.array([2.0, 1.0])
-    assert quadratic_objective(point, matrix, center) == pytest.approx(5.0)
+    assert quadratic_objective(point, matrix, center) == pytest.approx(9.0)
     np.testing.assert_allclose(
         quadratic_gradient(point, matrix, center), np.array([2.0, 8.0])
     )
