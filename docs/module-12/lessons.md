@@ -521,6 +521,10 @@ PSI is descriptive. It is sensitive to bin definitions and sample size. It is no
 4. When labels become available, evaluate predictive performance and subgroup behaviour.
 5. Decide whether to investigate, retrain or roll back using evidence and operational risk.
 
+### Guided activity
+
+Using the synthetic reference and current samples in Notebook 36, calculate a PSI value for one numeric feature and one categorical feature. Then write a short investigation note that separates the observed distribution change from any claim about model performance. List at least two additional checks you would request before recommending retraining.
+
 ### Knowledge check
 
 1. Why must numeric drift use the same bin edges for reference and current data?
