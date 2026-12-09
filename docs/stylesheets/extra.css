@@ -148,7 +148,10 @@ canvas {
   border-radius: .2rem;
 }
 
-.md-typeset__scrollwrap {
+.md-typeset__scrollwrap,
+.md-typeset__table {
+  display: block;
+  width: 100%;
   max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
