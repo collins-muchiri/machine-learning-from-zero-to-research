@@ -51,7 +51,9 @@ The roadmap contains 29 modules across six stages. **Modules 00–10 have publis
 
 **Module 09:** [Twelve lessons, three executable ensemble notebooks, tested bagging/forest/boosting/stacking utilities, diversity and permutation-importance analysis, assessment and model-selection capstone](../module-09/index.md).
 
-**Module 10:** [Twelve lessons, three probabilistic learning notebooks, tested likelihood/Bayesian/scoring/conformal utilities, worked examples, assessment and forecasting capstone](../module-10/index.md).\n\n**Module 11 (release candidate):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md). This package is awaiting CI and pull-request review; it is not yet counted as published.
+**Module 10:** [Twelve lessons, three probabilistic learning notebooks, tested likelihood/Bayesian/scoring/conformal utilities, worked examples, assessment and forecasting capstone](../module-10/index.md).
+
+**Module 11 (release candidate):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md). This package is awaiting CI and pull-request review; it is not yet counted as published.
 
 ## Stage 3: Deep learning and modern model families
 

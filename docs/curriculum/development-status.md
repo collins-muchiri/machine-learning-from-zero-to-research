@@ -4,7 +4,9 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–10 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 123 sequenced lessons and 32 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction.\n\n**Module 11 implementation candidate:** The feature branch contains ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams. It is awaiting CI and pull-request review and is not counted as published.
+**Published teaching packages:** Modules 00–10 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 123 sequenced lessons and 32 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction.
+
+**Module 11 implementation candidate:** The feature branch contains ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams. It is awaiting CI and pull-request review and is not counted as published.
 
 **Roadmap outlines only:** Modules 12–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Module 11 is a release candidate pending verification; it must not be presented as published before merge and deployment.
 
