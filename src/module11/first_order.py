@@ -207,3 +207,72 @@ def mini_batch_gradient_descent(
         history=np.asarray(history, dtype=float),
         gradient_norms=np.asarray(norms, dtype=float),
     )
+
+
+def adam_descent(
+    objective: Objective,
+    gradient: Gradient,
+    initial: object,
+    learning_rate: float = 0.001,
+    beta1: float = 0.9,
+    beta2: float = 0.999,
+    epsilon: float = 1e-8,
+    max_iter: int = 1000,
+    tolerance: float = 1e-8,
+) -> OptimizationResult:
+    """Minimise a smooth objective using Adam with bias-corrected moments.
+
+    This teaching implementation uses element-wise first and second moment
+    estimates. It follows the Adam update convention described by Kingma and
+    Ba (2015). It does not imply a universal convergence guarantee.
+    """
+    x = as_float_vector(initial, "initial")
+    if not np.isfinite(learning_rate) or learning_rate <= 0:
+        raise ValueError("learning_rate must be finite and positive")
+    if not np.isfinite(beta1) or not 0 <= beta1 < 1:
+        raise ValueError("beta1 must be finite and in the interval [0, 1)")
+    if not np.isfinite(beta2) or not 0 <= beta2 < 1:
+        raise ValueError("beta2 must be finite and in the interval [0, 1)")
+    if not np.isfinite(epsilon) or epsilon <= 0:
+        raise ValueError("epsilon must be finite and positive")
+    validate_positive_int(max_iter, "max_iter")
+    validate_nonnegative_float(tolerance, "tolerance")
+
+    first_moment = np.zeros_like(x)
+    second_moment = np.zeros_like(x)
+    history = [_checked_objective(objective, x)]
+    norms: list[float] = []
+    success = False
+    message = "maximum iterations reached"
+    updates = 0
+
+    for step in range(1, max_iter + 1):
+        grad = _checked_gradient(gradient, x)
+        grad_norm = float(np.linalg.norm(grad))
+        norms.append(grad_norm)
+        if grad_norm <= tolerance:
+            success = True
+            message = "gradient norm reached tolerance"
+            break
+
+        first_moment = beta1 * first_moment + (1.0 - beta1) * grad
+        second_moment = beta2 * second_moment + (1.0 - beta2) * np.square(grad)
+        corrected_first = first_moment / (1.0 - beta1**step)
+        corrected_second = second_moment / (1.0 - beta2**step)
+        x = x - learning_rate * corrected_first / (np.sqrt(corrected_second) + epsilon)
+        history.append(_checked_objective(objective, x))
+        updates += 1
+
+    if not success and float(np.linalg.norm(_checked_gradient(gradient, x))) <= tolerance:
+        success = True
+        message = "gradient norm reached tolerance"
+
+    return OptimizationResult(
+        x=x,
+        fun=history[-1],
+        n_iter=updates,
+        success=success,
+        message=message,
+        history=np.asarray(history, dtype=float),
+        gradient_norms=np.asarray(norms, dtype=float),
+    )

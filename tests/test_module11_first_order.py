@@ -2,6 +2,7 @@ import numpy as np
 import pytest
 
 from module11.first_order import (
+    adam_descent,
     gradient_descent,
     mini_batch_gradient_descent,
     momentum_descent,
@@ -63,3 +64,16 @@ def test_gradient_descent_rejects_invalid_learning_rate() -> None:
 def test_gradient_descent_rejects_invalid_gradient_shape() -> None:
     with pytest.raises(ValueError, match="same shape"):
         gradient_descent(objective, lambda point: np.array([1.0, 2.0]), [1.0], 0.1)
+
+
+def test_adam_first_update_uses_bias_corrected_moments() -> None:
+    result = adam_descent(
+        objective, gradient, [2.0], learning_rate=0.1, max_iter=1
+    )
+    np.testing.assert_allclose(result.x, [1.9], atol=1e-7)
+    assert result.n_iter == 1
+
+
+def test_adam_rejects_invalid_moment_coefficients() -> None:
+    with pytest.raises(ValueError, match="beta1"):
+        adam_descent(objective, gradient, [1.0], beta1=1.0)

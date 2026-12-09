@@ -8,6 +8,7 @@ from module11.constraints import (
 )
 from module11.diagnostics import finite_difference_gradient, gradient_check
 from module11.first_order import (
+    adam_descent,
     gradient_descent,
     mini_batch_gradient_descent,
     momentum_descent,
@@ -31,6 +32,7 @@ from module11.second_order import newton_direction, newton_step
 
 __all__ = [
     "OptimizationResult",
+    "adam_descent",
     "cosine_decay",
     "dominates",
     "exponential_decay",
