@@ -7,7 +7,7 @@
 
 ## Executive finding
 
-The website is a working learning site for the first eleven modules, not merely a syllabus. Modules 00–10 have dedicated teaching pages and practical assets. The complete 29-module roadmap is not yet a complete course: Modules 11–28 remain curriculum outlines and do not yet have equivalent full teaching packages. The site and its status page must continue to distinguish published learning materials from planned content.
+The website has published teaching packages for Modules 00–10 and a complete Module 11 implementation candidate under review. Modules 00–10 have dedicated teaching pages and practical assets. Module 11 has ten lesson guides, practical notebooks, reusable code, tests, worked examples, visual diagrams, assessment and a capstone, but it must remain marked as a candidate until CI, review, merge and deployment succeed. Modules 12–28 remain curriculum outlines and do not yet have equivalent full teaching packages.
 
 ## Evidence by published module
 
@@ -25,11 +25,11 @@ The website is a working learning site for the first eleven modules, not merely 
 | 09 | 12 | Lesson guide, worked examples, exercises and solutions, case study, assessment, three ensemble notebooks, synthetic regression data, tested bagging/forest/boosting/stacking utilities, permutation importance and diversity analysis | Bagging, random forests, Extra Trees, boosting, stacking, out-of-fold predictions, error diversity and responsible model selection |
 | 10 | 12 | Lesson guide, worked derivations, five step-by-step examples, exercises and solutions, case study, 100-point assessment, forecasting capstone, three executed notebooks, tested likelihood/Bayesian/scoring/conformal utilities and automated documentation checks | Probability estimation, Bayesian updating, predictive uncertainty, calibration and split-conformal intervals |
 
-The first eleven modules contain **123 sequenced lessons and 32 notebooks**. The course also has reusable Python packages and unit tests for its practical modules.
+The eleven published modules (00–10) contain **123 sequenced lessons and 32 notebooks**. Module 11 adds a release candidate with ten lessons and three additional notebooks, not yet included in the published counts. The course also has reusable Python packages and unit tests for its practical modules.
 
 ## User interface and learning experience
 
-The refreshed website uses a shared reading stylesheet with a constrained long-form reading column, clearer heading hierarchy, responsive tables and diagrams, consistent chart framing, visible keyboard focus, reduced-motion support and print styling. The homepage and study guide provide a clearer study route. The curriculum navigation separates foundation modules, the published classical-ML sequence and roadmap-only outlines. A visual learning gallery offers revision prompts for the published modules.
+The refreshed website uses a shared reading stylesheet with a constrained long-form reading column, clearer heading hierarchy, responsive tables and diagrams, consistent chart framing, visible keyboard focus, reduced-motion support and print styling. The homepage and study guide provide a clearer study route. The curriculum navigation separates foundation modules, the published classical-ML sequence, the Module 11 candidate package and roadmap-only outlines. A visual learning gallery offers revision prompts for the published modules.
 
 The interface has not yet been assessed through a formal user study. The next usability review should observe a first-time learner finding the next lesson, locating an answer after attempting an exercise, and reading tables and diagrams on a narrow mobile screen.
 
@@ -43,21 +43,21 @@ This is a structural and instructional-content check, not a substitute for obser
 
 ## What works well
 
-- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for Modules 00–10.
+- The MkDocs Material site has a home page, curriculum map, learning pathways, search, mathematical rendering, Mermaid diagrams and navigation for published Modules 00–10 plus the Module 11 review candidate.
 - The visual-learning quality pass adds a Mermaid concept map and an accessible, labelled SVG chart to every published module lesson page, plus a consolidated [visual learning gallery](visual-learning-gallery.md).
 - Published modules have worked-example pages with step-by-step walkthroughs and dedicated exercises or solutions where specified by their module packages.
 - Module landing pages explain intended outcomes and study sequence.
 - Worked examples and answer keys support independent study.
 - Practical notebooks connect mathematical and conceptual material to executable work.
 - Case studies and portfolio projects use applied contexts rather than relying only on textbook exercises.
-- The Module 09 pull-request workflow passed unit tests for Modules 00–09, executed all 29 notebooks and completed a strict MkDocs build. Module 10's pull-request workflow passed the full unit-test suite, executed all 32 notebooks and completed a strict MkDocs build.
+- The Module 09 pull-request workflow passed unit tests for Modules 00–09, executed all 29 notebooks and completed a strict MkDocs build. Module 10's pull-request workflow passed the full unit-test suite, executed all 32 notebooks and completed a strict MkDocs build. The Module 11 implementation candidate is being validated separately; its release status remains under review until its complete workflow and deployment succeed.
 - The GitHub Pages deployment workflow for the Module 09 merge commit completed successfully.
 
 ## Gaps and risks
 
 ### 1. The roadmap is larger than the published teaching site
 
-Modules 11–28 remain outlines in the stage curriculum documents. A list of topics or a lab description is not a teachable module. Each requires full lesson content, examples, practice with solutions, reproducible data or simulations, assessed work and website navigation.
+Modules 12–28 remain outlines in the stage curriculum documents. Module 11 has a complete implementation candidate, but it is not published until its CI and pull-request release gates pass. A list of topics or a lab description is not a teachable module. Each remaining module requires full lesson content, examples, practice with solutions, reproducible data or simulations, assessed work and website navigation.
 
 ### 2. Teaching depth should continue to be reviewed
 
@@ -88,7 +88,7 @@ Every module also needs a clear assessment rubric and portfolio-ready evidence. 
 | Priority | Work | Completion evidence |
 |---|---|---|
 | 1 | Maintain Modules 00–10 and their working examples, notebooks and tests | Strict docs build, passing tests, all 32 notebooks execute |
-| 2 | Complete Modules 11–13: advanced optimisation, feature engineering and causal machine learning | Complete teaching package for every module, linked and tested |
+| 2 | Pass Module 11 release gates, then complete Modules 12–13: feature engineering and causal machine learning | Green CI, reviewed and merged Module 11 PR, successful Pages deployment, then complete teaching packages for Modules 12 and 13 |
 | 3 | Complete Modules 14–20: deep learning and modern model families | Theory-to-code lessons, suitable datasets, practical labs, evaluations and projects |
 | 4 | Complete Modules 21–23: engineering and deployment | Reproducible pipelines, APIs, Docker, CI/CD, benchmarking, monitoring and deployment assessments |
 | 5 | Complete Modules 24–28: advanced theory and research | Mathematical problem sets, paper-reading guides, reproduction projects and research-writing assessments |
