@@ -12,7 +12,7 @@ Wasserman, L. (2004). *All of Statistics: A Concise Course in Statistical Infere
 
 ### 2. NIST/SEMATECH: *e-Handbook of Statistical Methods* {#nist-stat-handbook}
 
-Heckert, N. A., Filliben, J. J., Croarkin, C. M., Hembree, B., Guthrie, W. F., Tobias, P., & Prinz, J. (2002). *Handbook 151: NIST/SEMATECH e-Handbook of Statistical Methods*. National Institute of Standards and Technology. https://doi.org/10.18434/M32189. The handbook records a significant update in April 2012; access the [official online handbook](https://www.itl.nist.gov/div898/handbook/).
+Heckert, N. A., Filliben, J. J., Croarkin, C. M., Hembree, B., Guthrie, W. F., Tobias, P., & Prinz, J. (2002). *Handbook 151: NIST/SEMATECH e-Handbook of Statistical Methods*. National Institute of Standards and Technology. https://doi.org/10.18434/M32189. The handbook records a significant update in April 2012; access the [official online handbook](https://www.itl.nist.gov/div898/handbook/) (accessed 9 December 2026).
 
 **Relevant sections:** §1.3.6 and subsections for probability distributions; §1.3.6.5.2 for maximum likelihood; §§7.1.3.1–7.1.5 for p-values, confidence intervals and the relationship between tests and intervals; §7.4.7.3 for Bonferroni multiple comparisons. These sections give practical statistical-method guidance; they do not replace a theory text for general probability proofs.
 
@@ -40,10 +40,10 @@ Cohen, J. (1988). *Statistical Power Analysis for the Behavioral Sciences* (2nd 
 |---|---|---|
 | 1 | Events, sample spaces and probability axioms | Wasserman Ch. 1; NIST §1.3.6.1 |
 | 2 | Conditional probability and Bayes' theorem | Wasserman Ch. 1; Ch. 11 for Bayesian interpretation |
-| 3 | Independence and dependence | Wasserman Chs. 1–2 and 15; Benjamini and Yekutieli (2001) is relevant only to the multiple-testing dependence case |
+| 3 | Independence and dependence | Wasserman Chs. 1–2 and 15 |
 | 4 | Random variables and common distributions | Wasserman Ch. 2; NIST §1.3.6 and distribution-specific subsections |
-| 5 | Expectation, variance and covariance | Wasserman Ch. 3; Strang (2016), §§12.1–12.2 may be used for linear-algebra links to covariance |
-| 6 | Joint, marginal and conditional distributions | Wasserman Chs. 1–2 and 15 |
+| 5 | Expectation, variance and covariance | Wasserman Ch. 3 for expectation and variance; Ch. 14 for multivariate models and covariance |
+| 6 | Joint, marginal and conditional distributions | Wasserman Chs. 1–2, 14 and 15 |
 | 7 | Sampling, estimators and sampling distributions | Wasserman Chs. 5 and 7; NIST §7.1.2 for common assumptions |
 | 8 | Law of Large Numbers and Central Limit Theorem | Wasserman Ch. 5 |
 | 9 | Confidence intervals and hypothesis testing | Wasserman Chs. 9–10; NIST §§7.1.3.1–7.1.5 |
