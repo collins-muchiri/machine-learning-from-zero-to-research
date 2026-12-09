@@ -77,9 +77,9 @@ Proposed pass mark: 70%. See [Assessment](assessment.md).
 
 | Notebook | Focus | Lessons |
 |---|---|---|
-| [31: First-order and stochastic optimisation](../../notebooks/31_first_order_stochastic_optimisation.ipynb) | Conditioning, batch sizes, momentum and schedules | 1–4 |
-| [32: Proximal, second-order and constrained optimisation](../../notebooks/32_proximal_second_order_constrained.ipynb) | Proximal methods, Newton methods and constraints | 5–7 |
-| [33: Multi-objective and hyperparameter experiments](../../notebooks/33_multiobjective_hyperparameter_experiments.ipynb) | Pareto analysis, search and reproducibility | 8–10 |
+| [31: First-order and stochastic optimisation](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/feat/module-11-advanced-optimisation/notebooks/31_first_order_stochastic_optimisation.ipynb) | Conditioning, batch sizes, momentum and schedules | 1–4 |
+| [32: Proximal, second-order and constrained optimisation](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/feat/module-11-advanced-optimisation/notebooks/32_proximal_second_order_constrained.ipynb) | Proximal methods, Newton methods and constraints | 5–7 |
+| [33: Multi-objective and hyperparameter experiments](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/feat/module-11-advanced-optimisation/notebooks/33_multiobjective_hyperparameter_experiments.ipynb) | Pareto analysis, search and reproducibility | 8–10 |
 
 ## Module resources
 
