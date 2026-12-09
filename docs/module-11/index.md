@@ -90,6 +90,8 @@ Proposed pass mark: 70%. See [Assessment](assessment.md).
 - [Assessment and marking rubric](assessment.md)
 - [Capstone project](project.md)
 - [References and source map](references.md)
+- [Dataset provenance register](../research/DATASET_PROVENANCE_REGISTER.csv)
+- [Visual asset licence register](../research/VISUAL_ASSET_LICENCE_REGISTER.csv)
 
 ## How to study
 
