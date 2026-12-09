@@ -30,6 +30,8 @@ def standardized_mean_differences(
     validate_same_length(X=X, treatment=a)
     if not np.any(a == 0) or not np.any(a == 1):
         raise ValueError("both treatment groups must be represented")
+    if np.sum(a == 0) < 2 or np.sum(a == 1) < 2:
+        raise ValueError("each treatment group needs at least two observations")
     w = np.ones(X.shape[0]) if weights is None else as_vector(weights, "weights")
     validate_same_length(X=X, weights=w)
     if np.any(w < 0):

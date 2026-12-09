@@ -30,7 +30,7 @@ def test_wald_iv_and_did_known_contrasts():
     z = np.tile([0, 1], 100)
     assert wald_iv_ate(3.0 + 2.0*z, z, z) == pytest.approx(2.0)
     did = difference_in_differences(
-        [10, 12, 11, 13, 10, 15, 11, 16],
+        [10, 12, 11, 13, 10, 15, 14, 19],
         [0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 0, 0, 1, 1],
     )
     assert did == pytest.approx(3.0)
