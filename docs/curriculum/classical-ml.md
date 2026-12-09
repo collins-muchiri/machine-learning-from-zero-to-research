@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–10 have published teaching packages. Modules 11–13 remain curriculum outlines only. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–10 have published teaching packages. Module 11 is an implementation candidate under review. Modules 12–13 remain curriculum outlines only. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -160,6 +160,8 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 11: Advanced Optimisation
 
+**Status:** Implementation candidate under review. See the [complete Module 11 learning package](../module-11/index.md).
+
 ### Lessons
 1. Numerical conditioning and stability
 2. Stochastic and mini-batch gradient descent
@@ -172,9 +174,15 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 9. Hyperparameter optimisation
 10. Reproducible optimisation experiments
 
-**Lab:** Compare optimisation algorithms on controlled objectives and a learning task.
+**Practical notebooks:** First-order and stochastic optimisation; proximal, second-order and constrained optimisation; multi-objective and hyperparameter experiments.
 
-**Exit evidence:** Diagnose optimisation behaviour using loss curves, gradient norms and computational cost.
+**Core methods:** Batch, stochastic and mini-batch gradient descent, momentum, AdaGrad, RMSProp, Adam, learning-rate schedules, coordinate descent, proximal gradient, Newton, BFGS, L-BFGS, projected gradient, constrained solvers, Pareto analysis, grid/random/successive-halving/Bayesian search.
+
+**Capstone:** Build an optimisation benchmarking and model-training decision system using mathematical benchmarks and a synthetic supervised learning task.
+
+**Teaching materials:** [Ten lessons, worked examples, exercises and solutions, case study, assessment, capstone, references and three practical notebooks](../module-11/index.md).
+
+**Exit evidence:** Diagnose optimisation behaviour using objective histories, gradient norms, constraint violations, function evaluations and computational cost; defend an algorithm-selection decision using reproducible evidence.
 
 ## Module 12: Feature Engineering and Representation Learning
 
