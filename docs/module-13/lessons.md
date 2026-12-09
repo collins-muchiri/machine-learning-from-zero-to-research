@@ -423,5 +423,15 @@ A rigorous report starts with the question, not the estimator. Include populatio
 ### Ethics and safeguards
 Causal recommendations can change who receives services. Analyse effects and harms, assess distributional consequences, document who is excluded by poor overlap, protect privacy, and involve relevant communities in defining meaningful outcomes. Do not infer that a policy is safe or fair from an average effect alone.
 
+### Guided practice
+Prepare a two-paragraph briefing for a programme director. The first paragraph must state the estimand, design, estimate and uncertainty. The second must identify the strongest assumption, one diagnostic and one limitation. Rewrite any sentence that implies the estimator itself proves causality.
+
+### Knowledge check
+1. What makes an estimated contrast causal rather than merely associational?
+2. Why should an average effect not be the only input to a programme decision?
+3. Which details must accompany an estimate so another analyst can reproduce it?
+
+**Answer guidance:** A defensible design and credible identifying assumptions; distributional effects and potential harms matter; population, estimand, design, assumptions, data, specifications, diagnostics and uncertainty must be documented.
+
 ### Completion check
 Can you state the estimand, draw a plausible DAG, explain why the chosen design identifies it, calculate an estimate, inspect diagnostics, discuss at least one failed assumption and communicate a cautious conclusion? If not, return to the relevant lesson before presenting a causal recommendation.

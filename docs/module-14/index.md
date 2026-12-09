@@ -20,6 +20,8 @@ A neural network is a parameterised function built by composing simple transform
 
 This module makes those ideas visible. Learners calculate a neuron by hand, implement a one-hidden-layer network in NumPy, inspect gradients numerically, and compare the result with a maintained machine-learning framework. The XOR problem is used because a linear classifier cannot separate its classes with one straight boundary, whereas a network with a nonlinear hidden layer can represent the pattern.
 
+All datasets used in the core course examples and notebooks are **synthetic**. They demonstrate mathematical and software behaviour; they do not establish performance, fairness or operational validity for any real population.
+
 ## Learning outcomes
 
 By the end of this module, learners should be able to:
