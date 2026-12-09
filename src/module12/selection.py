@@ -31,6 +31,8 @@ class CorrelationFilter(BaseEstimator, TransformerMixin):
             raise ValueError("X must contain at least one row")
         if not X.columns.is_unique:
             raise ValueError("X must not contain duplicate column names")
+        if isinstance(self.threshold, bool) or not isinstance(self.threshold, (int, float)):
+            raise ValueError("threshold must be numeric and strictly between zero and one")
         if not 0 < self.threshold < 1:
             raise ValueError("threshold must be strictly between zero and one")
         if not all(pd.api.types.is_numeric_dtype(X[column]) for column in X.columns):

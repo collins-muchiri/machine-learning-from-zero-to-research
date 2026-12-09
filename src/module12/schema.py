@@ -23,12 +23,21 @@ class FeatureSchema:
     text: tuple[str, ...] = ()
 
     def __post_init__(self) -> None:
-        groups = {
-            "numeric": tuple(self.numeric),
-            "categorical": tuple(self.categorical),
-            "datetime": tuple(self.datetime),
-            "text": tuple(self.text),
+        raw_groups = {
+            "numeric": self.numeric,
+            "categorical": self.categorical,
+            "datetime": self.datetime,
+            "text": self.text,
         }
+        groups: dict[str, tuple[str, ...]] = {}
+        for group_name, raw_columns in raw_groups.items():
+            if isinstance(raw_columns, str):
+                raise ValueError(f"{group_name} must be a sequence of column names, not a string")
+            try:
+                groups[group_name] = tuple(raw_columns)
+            except TypeError as exc:
+                raise ValueError(f"{group_name} must be a sequence of column names") from exc
+
         seen: set[str] = set()
         for group_name, columns in groups.items():
             if any(not isinstance(column, str) or not column.strip() for column in columns):
@@ -103,8 +112,14 @@ def infer_feature_schema(
     if not frame.columns.is_unique:
         raise ValueError("frame must not contain duplicate column names")
 
+    if isinstance(datetime_features, str) or isinstance(text_features, str):
+        raise ValueError("explicit feature groups must be sequences of column names, not strings")
     explicit_datetime = tuple(datetime_features)
     explicit_text = tuple(text_features)
+    if len(explicit_datetime) != len(set(explicit_datetime)):
+        raise ValueError("datetime_features must not contain duplicates")
+    if len(explicit_text) != len(set(explicit_text)):
+        raise ValueError("text_features must not contain duplicates")
     requested = set(explicit_datetime).union(explicit_text)
     missing = sorted(requested.difference(frame.columns))
     if missing:

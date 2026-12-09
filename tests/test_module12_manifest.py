@@ -58,6 +58,13 @@ def test_manifest_requires_unique_features_and_valid_cutoff() -> None:
         )
 
 
+def test_manifest_from_dict_rejects_malformed_feature_fields() -> None:
+    payload = sample_manifest().to_dict()
+    payload["features"] = [{"name": "x", "dtype": None, "source": "source", "transformation": "identity"}]
+    with pytest.raises(ValueError, match="fields must be strings"):
+        FeatureManifest.from_dict(payload)
+
+
 def test_feature_definition_requires_non_empty_fields() -> None:
     with pytest.raises(ValueError, match="name"):
         FeatureDefinition("", "float64", "source", "identity")

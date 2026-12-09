@@ -91,19 +91,22 @@ class FeatureManifest:
         for item in raw_features:
             if not isinstance(item, dict):
                 raise ValueError("each feature definition must be a dictionary")
-            required = ("name", "dtype", "source", "transformation")
-            values = [item.get(key) for key in required]
-            if not all(isinstance(value, str) for value in values):
-                raise ValueError("each feature definition needs string name, dtype, source and transformation")
+            name = item.get("name")
+            dtype = item.get("dtype")
+            source = item.get("source")
+            transformation = item.get("transformation")
             description = item.get("description", "")
-            if not isinstance(description, str):
-                raise ValueError("feature description must be a string")
+            if not all(
+                isinstance(value, str)
+                for value in (name, dtype, source, transformation, description)
+            ):
+                raise ValueError("feature definition fields must be strings")
             features.append(
                 FeatureDefinition(
-                    name=values[0],
-                    dtype=values[1],
-                    source=values[2],
-                    transformation=values[3],
+                    name=name,
+                    dtype=dtype,
+                    source=source,
+                    transformation=transformation,
                     description=description,
                 )
             )

@@ -66,7 +66,13 @@ class RareCategoryGrouper(BaseEstimator, TransformerMixin):
                 raise ValueError("integer min_frequency must be at least one")
         elif not 0 < value <= 1:
             raise ValueError("fractional min_frequency must be in (0, 1]")
-        if not self.rare_label or not self.unknown_label or self.rare_label == self.unknown_label:
+        if (
+            not isinstance(self.rare_label, str)
+            or not isinstance(self.unknown_label, str)
+            or not self.rare_label.strip()
+            or not self.unknown_label.strip()
+            or self.rare_label == self.unknown_label
+        ):
             raise ValueError("rare_label and unknown_label must be distinct non-empty strings")
 
     def fit(self, X: pd.DataFrame, y: object = None) -> "RareCategoryGrouper":

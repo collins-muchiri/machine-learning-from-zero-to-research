@@ -12,6 +12,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import Normalizer, OneHotEncoder, PolynomialFeatures, StandardScaler
+from sklearn.utils.validation import check_is_fitted
 
 from module12.schema import FeatureSchema
 from module12.transformers import DateTimeFeatureExtractor, RareCategoryGrouper
@@ -38,6 +39,8 @@ def make_preprocessor(
         raise ValueError("polynomial_degree must be an integer")
     if polynomial_degree < 1:
         raise ValueError("polynomial_degree must be at least one")
+    if not isinstance(scale_numeric, bool):
+        raise ValueError("scale_numeric must be a boolean")
     if isinstance(text_max_features, bool) or not isinstance(text_max_features, int):
         raise ValueError("text_max_features must be a positive integer")
     if text_max_features < 1:
@@ -156,6 +159,10 @@ def make_text_embedding_pipeline(
     for name, value in (("max_features", max_features), ("n_components", n_components)):
         if isinstance(value, bool) or not isinstance(value, int) or value < 1:
             raise ValueError(f"{name} must be a positive integer")
+    if random_state is not None and (
+        isinstance(random_state, bool) or not isinstance(random_state, int)
+    ):
+        raise ValueError("random_state must be an integer or None")
     return Pipeline(
         [
             ("tfidf", TfidfVectorizer(max_features=max_features, strip_accents="unicode")),
@@ -179,3 +186,13 @@ class _SchemaValidator(BaseEstimator, TransformerMixin):
     def transform(self, X: pd.DataFrame) -> pd.DataFrame:
         self.schema.validate_frame(X)
         return X
+
+    def get_feature_names_out(self, input_features: object = None) -> Any:
+        """Expose the original DataFrame column names to downstream pipelines."""
+        check_is_fitted(self, attributes=["feature_names_in_"])
+        if input_features is None:
+            return self.feature_names_in_.copy()
+        names = list(input_features)  # type: ignore[arg-type]
+        if names != list(self.feature_names_in_):
+            raise ValueError("input_features must match the fitted DataFrame columns")
+        return self.feature_names_in_.copy()

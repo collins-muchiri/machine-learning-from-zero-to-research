@@ -20,7 +20,9 @@ def test_feature_schema_can_reject_undeclared_columns() -> None:
         schema.validate_frame(frame, allow_extra_features=False)
 
 
-def test_feature_schema_rejects_duplicate_and_overlapping_names() -> None:
+def test_feature_schema_rejects_string_groups_and_duplicate_and_overlapping_names() -> None:
+    with pytest.raises(ValueError, match="not a string"):
+        FeatureSchema(numeric="amount")
     with pytest.raises(ValueError, match="multiple groups"):
         FeatureSchema(numeric=("age",), categorical=("age",))
     with pytest.raises(ValueError, match="unique"):

@@ -50,6 +50,7 @@ def test_preprocessor_handles_mixed_columns_and_unseen_categories() -> None:
     assert transformed.shape[0] == 2
     assert training.shape[1] == transformed.shape[1]
     assert preprocessor.named_steps["columns"].get_feature_names_out().size == training.shape[1]
+    assert preprocessor.get_feature_names_out().size == training.shape[1]
 
 
 def test_model_pipeline_fits_and_predicts_from_raw_dataframe() -> None:
