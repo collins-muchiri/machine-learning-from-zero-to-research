@@ -35,6 +35,8 @@ def build_lag_features(
     columns = tuple(value_columns)
     if not columns or len(columns) != len(set(columns)):
         raise ValueError("value_columns must contain unique feature names")
+    if entity_column in columns or time_column in columns:
+        raise ValueError("value_columns must not include the entity or time column")
     required = (entity_column, time_column) + columns
     missing = [column for column in required if column not in frame.columns]
     if missing:
@@ -55,6 +57,17 @@ def build_lag_features(
     reserved = {"__module12_row_order__", "__module12_sort_time__"}
     if reserved.intersection(frame.columns):
         raise ValueError("frame contains a reserved internal column name")
+    generated = {
+        *(f"{column}__lag_{lag}" for column in columns for lag in lag_values),
+        *(
+            f"{column}__rolling_mean_{window}"
+            for column in columns
+            for window in window_values
+        ),
+    }
+    collisions = sorted(generated.intersection(frame.columns))
+    if collisions:
+        raise ValueError(f"generated feature names already exist in frame: {collisions}")
 
     work = frame.copy().reset_index(drop=True)
     work["__module12_row_order__"] = range(len(work))

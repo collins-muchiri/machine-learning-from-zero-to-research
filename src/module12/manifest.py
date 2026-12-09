@@ -23,6 +23,8 @@ class FeatureDefinition:
             value = getattr(self, field_name)
             if not isinstance(value, str) or not value.strip():
                 raise ValueError(f"{field_name} must be a non-empty string")
+        if not isinstance(self.description, str):
+            raise ValueError("description must be a string")
 
 
 @dataclass(frozen=True)
@@ -60,8 +62,10 @@ class FeatureManifest:
                 datetime.fromisoformat(self.fit_data_cutoff.replace("Z", "+00:00"))
             except ValueError as exc:
                 raise ValueError("fit_data_cutoff must be a valid ISO-8601 timestamp") from exc
-        if self.code_revision is not None and not self.code_revision.strip():
-            raise ValueError("code_revision must be non-empty when supplied")
+        if self.code_revision is not None and (
+            not isinstance(self.code_revision, str) or not self.code_revision.strip()
+        ):
+            raise ValueError("code_revision must be a non-empty string when supplied")
         object.__setattr__(self, "features", features)
 
     def to_dict(self) -> dict[str, object]:
@@ -87,14 +91,41 @@ class FeatureManifest:
         for item in raw_features:
             if not isinstance(item, dict):
                 raise ValueError("each feature definition must be a dictionary")
-            features.append(FeatureDefinition(**item))
+            required = ("name", "dtype", "source", "transformation")
+            values = [item.get(key) for key in required]
+            if not all(isinstance(value, str) for value in values):
+                raise ValueError("each feature definition needs string name, dtype, source and transformation")
+            description = item.get("description", "")
+            if not isinstance(description, str):
+                raise ValueError("feature description must be a string")
+            features.append(
+                FeatureDefinition(
+                    name=values[0],
+                    dtype=values[1],
+                    source=values[2],
+                    transformation=values[3],
+                    description=description,
+                )
+            )
+
+        name = payload.get("name")
+        version = payload.get("version")
+        source_snapshot = payload.get("source_snapshot")
+        fit_data_cutoff = payload.get("fit_data_cutoff")
+        code_revision = payload.get("code_revision")
+        if not all(isinstance(value, str) for value in (name, version, source_snapshot)):
+            raise ValueError("manifest name, version and source_snapshot must be strings")
+        if fit_data_cutoff is not None and not isinstance(fit_data_cutoff, str):
+            raise ValueError("fit_data_cutoff must be a string or None")
+        if code_revision is not None and not isinstance(code_revision, str):
+            raise ValueError("code_revision must be a string or None")
         return cls(
-            name=payload.get("name"),  # type: ignore[arg-type]
-            version=payload.get("version"),  # type: ignore[arg-type]
-            source_snapshot=payload.get("source_snapshot"),  # type: ignore[arg-type]
+            name=name,
+            version=version,
+            source_snapshot=source_snapshot,
             features=tuple(features),
-            fit_data_cutoff=payload.get("fit_data_cutoff"),  # type: ignore[arg-type]
-            code_revision=payload.get("code_revision"),  # type: ignore[arg-type]
+            fit_data_cutoff=fit_data_cutoff,
+            code_revision=code_revision,
         )
 
     @property

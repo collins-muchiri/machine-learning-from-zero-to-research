@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import math
-import re
 from collections import Counter
 from typing import Sequence
 
@@ -25,6 +24,8 @@ def _validate_frame(
     if not frame.columns.is_unique:
         raise ValueError("X must not contain duplicate column names")
 
+    if isinstance(columns, str):
+        raise ValueError("columns must be a sequence of names, not a single string")
     selected = tuple(frame.columns if columns is None else columns)
     if not selected:
         raise ValueError("at least one feature column must be selected")

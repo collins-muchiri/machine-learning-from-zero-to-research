@@ -87,5 +87,5 @@ def test_preprocessor_rejects_invalid_options() -> None:
         make_preprocessor(sample_schema(), polynomial_degree=0)
     with pytest.raises(ValueError, match="text_max_features"):
         make_preprocessor(sample_schema(), text_max_features=0)
-    with pytest.raises(ValueError, match="at least one feature group"):
-        make_preprocessor(FeatureSchema(numeric=("x",)) if False else sample_schema())
+    with pytest.raises(TypeError, match="FeatureSchema"):
+        make_preprocessor(None)

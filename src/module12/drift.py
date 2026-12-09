@@ -52,8 +52,10 @@ def population_stability_index(
         raise ValueError("epsilon must be finite and positive")
 
     if feature_type == "numeric":
-        ref_numeric = pd.to_numeric(pd.Series(ref), errors="raise").to_numpy(dtype=float)
-        cur_numeric = pd.to_numeric(pd.Series(cur), errors="raise").to_numpy(dtype=float)
+        ref_series = pd.to_numeric(pd.Series(ref), errors="raise")
+        cur_series = pd.to_numeric(pd.Series(cur), errors="raise")
+        ref_numeric = ref_series.to_numpy(dtype=float, na_value=np.nan)
+        cur_numeric = cur_series.to_numpy(dtype=float, na_value=np.nan)
         ref_missing = np.isnan(ref_numeric)
         cur_missing = np.isnan(cur_numeric)
         if np.isinf(ref_numeric[~ref_missing]).any() or np.isinf(cur_numeric[~cur_missing]).any():

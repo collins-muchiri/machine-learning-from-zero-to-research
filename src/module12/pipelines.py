@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
-from collections.abc import Sequence
+from typing import Any
 
-from sklearn.base import BaseEstimator, clone
+import pandas as pd
+from sklearn.base import BaseEstimator, TransformerMixin, clone
 from sklearn.compose import ColumnTransformer
 from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -42,7 +43,7 @@ def make_preprocessor(
     if text_max_features < 1:
         raise ValueError("text_max_features must be a positive integer")
 
-    branches: list[tuple[str, object, object]] = []
+    branches: list[tuple[str, Any, Any]] = []
 
     if schema.numeric:
         numeric_steps: list[tuple[str, object]] = [
@@ -117,7 +118,11 @@ def make_preprocessor(
 def make_model_pipeline(
     schema: FeatureSchema,
     estimator: BaseEstimator,
-    **preprocessor_kwargs: object,
+    *,
+    scale_numeric: bool = True,
+    polynomial_degree: int = 1,
+    categorical_min_frequency: int | float | None = None,
+    text_max_features: int = 2_000,
 ) -> Pipeline:
     """Combine train-fitted preprocessing and a cloned estimator.
 
@@ -126,7 +131,13 @@ def make_model_pipeline(
     """
     if not hasattr(estimator, "fit") or not hasattr(estimator, "predict"):
         raise TypeError("estimator must provide fit and predict methods")
-    preprocessor = make_preprocessor(schema, **preprocessor_kwargs)
+    preprocessor = make_preprocessor(
+        schema,
+        scale_numeric=scale_numeric,
+        polynomial_degree=polynomial_degree,
+        categorical_min_frequency=categorical_min_frequency,
+        text_max_features=text_max_features,
+    )
     return Pipeline(
         [
             ("preprocessing", preprocessor),
@@ -154,17 +165,17 @@ def make_text_embedding_pipeline(
     )
 
 
-class _SchemaValidator(BaseEstimator):
+class _SchemaValidator(BaseEstimator, TransformerMixin):
     """Validate DataFrame columns before a ColumnTransformer uses them."""
 
     def __init__(self, schema: FeatureSchema) -> None:
         self.schema = schema
 
-    def fit(self, X, y=None):
+    def fit(self, X: pd.DataFrame, y: object = None) -> "_SchemaValidator":
         self.schema.validate_frame(X)
         self.feature_names_in_ = X.columns.to_numpy(dtype=object)
         return self
 
-    def transform(self, X):
+    def transform(self, X: pd.DataFrame) -> pd.DataFrame:
         self.schema.validate_frame(X)
         return X
