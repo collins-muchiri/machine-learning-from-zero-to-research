@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Constrained optimisation feasible region</title><desc id="desc">A triangular feasible region defined by non-negative variables and a shared resource constraint.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Feasible region for a resource allocation</text>
+<path d="M130 420V105 M130 420H850" class="axis"/>
+<path d="M130 110 L610 420" stroke="#ea580c" stroke-width="5"/>
+<path d="M130 420 L130 110 L610 420 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="3" opacity="0.9"/>
+<path d="M180 370 Q310 270 440 260 Q560 255 670 285" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M200 330 Q330 230 460 220 Q580 215 700 245" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="360" cy="280" r="8" fill="#0f766e"/>
+<text x="250" y="160" class="body">Feasible region</text><text x="585" y="390" class="body">x₁ + x₂ ≤ 100</text>
+<text x="820" y="445" class="small">x₁</text><text x="95" y="110" class="small">x₂</text>
+<text x="140" y="455" class="small">Both allocations must be non-negative.</text>
+</svg>

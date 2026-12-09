@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative optimisation paths</title><desc id="desc">A contour landscape with three illustrative paths showing smooth, momentum-influenced and noisy adaptive updates.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Different update rules create different paths</text>
+<g transform="translate(500 300)">
+<ellipse rx="55" ry="28" transform="rotate(-30)" fill="none" stroke="#bfdbfe" stroke-width="3"/>
+<ellipse rx="110" ry="55" transform="rotate(-30)" fill="none" stroke="#93c5fd" stroke-width="3"/>
+<ellipse rx="170" ry="85" transform="rotate(-30)" fill="none" stroke="#60a5fa" stroke-width="3"/>
+<ellipse rx="245" ry="125" transform="rotate(-30)" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="0" cy="0" r="9" fill="#0f766e"/><text x="16" y="25" class="body">Minimum</text>
+</g>
+<path d="M170 120 L260 185 L315 235 L365 265 L415 285 L455 295" class="blue" marker-end="url(#arrow)"/>
+<path d="M170 120 L300 210 L240 265 L365 285 L335 305 L455 300" class="orange" marker-end="url(#arrow)"/>
+<path d="M170 120 L275 150 L325 245 L395 240 L420 290 L470 305" class="teal" marker-end="url(#arrow)"/>
+<circle cx="170" cy="120" r="9" fill="#7c3aed" class="dot"/><text x="185" y="112" class="body">Start</text>
+<g transform="translate(80 455)"><path d="M0 0H35" class="blue"/><text x="45" y="6" class="small">Gradient descent</text><path d="M225 0H260" class="orange"/><text x="270" y="6" class="small">Momentum</text><path d="M425 0H460" class="teal"/><text x="470" y="6" class="small">Adaptive / noisy path</text></g>
+</svg>

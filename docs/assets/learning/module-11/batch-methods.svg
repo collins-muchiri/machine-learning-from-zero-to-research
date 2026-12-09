@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Batch, stochastic and mini-batch gradient behaviour</title><desc id="desc">Three illustrative objective histories. Full batch is smoother, stochastic updates fluctuate more, and mini-batch behaviour lies between them.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Gradient estimates differ by batch size</text>
+<path d="M100 420V110 M100 420H880" class="axis"/>
+<path d="M100 190H880 M100 270H880 M100 350H880" class="grid"/>
+<text x="55" y="125" class="small">Higher</text><text x="58" y="410" class="small">Lower</text><text x="440" y="470" class="body">Training updates →</text>
+<path d="M110 140 C200 220 260 275 350 320 S550 380 870 395" class="blue"/>
+<path d="M110 150 L160 225 L205 190 L250 280 L300 240 L350 325 L400 290 L450 355 L500 320 L550 375 L600 350 L650 390 L700 368 L750 398 L800 382 L870 408" class="orange"/>
+<path d="M110 145 L165 220 L220 205 L275 270 L330 280 L385 315 L440 320 L495 348 L550 345 L605 365 L660 365 L715 382 L770 375 L825 395 L870 390" class="teal"/>
+<g transform="translate(130 95)"><path d="M0 0H40" class="blue"/><text x="50" y="6" class="body">Full batch</text><path d="M210 0H250" class="teal"/><text x="260" y="6" class="body">Mini-batch</text><path d="M440 0H480" class="orange"/><text x="490" y="6" class="body">Stochastic</text></g>
+<text x="100" y="445" class="small">Illustrative curves, not measured benchmark results.</text>
+</svg>

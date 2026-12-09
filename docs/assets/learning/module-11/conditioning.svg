@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Well-conditioned and ill-conditioned quadratic contours</title><desc id="desc">The left contours are nearly circular. The right contours are narrow ellipses with different curvature by direction.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Conditioning changes the geometry of optimisation</text>
+<rect x="45" y="85" width="415" height="370" rx="14" class="panel"/><rect x="500" y="85" width="415" height="370" rx="14" class="panel"/>
+<text x="85" y="120" class="ink">Similar curvature</text><text x="540" y="120" class="ink">Very different curvature</text>
+<g transform="translate(250 280)"><circle r="35" fill="none" stroke="#93c5fd" stroke-width="3"/><circle r="70" fill="none" stroke="#60a5fa" stroke-width="3"/><circle r="105" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M-135 0H135 M0 -135V135" class="axis"/></g>
+<g transform="translate(710 280)"><ellipse rx="25" ry="88" fill="none" stroke="#fbbf24" stroke-width="3"/><ellipse rx="55" ry="150" fill="none" stroke="#f59e0b" stroke-width="3"/><ellipse rx="85" ry="190" fill="none" stroke="#ea580c" stroke-width="3"/><path d="M-150 0H150 M0 -195V195" class="axis"/></g>
+<text x="85" y="430" class="body">Curvature is comparable across directions.</text><text x="540" y="430" class="body">A long, narrow valley can cause zigzagging.</text>
+</svg>

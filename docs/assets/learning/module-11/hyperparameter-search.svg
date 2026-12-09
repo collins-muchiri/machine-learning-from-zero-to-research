@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Hyperparameter search strategies</title><desc id="desc">Grid search samples an evenly spaced grid, random search samples scattered configurations, and Bayesian optimisation uses a surrogate to select promising candidates.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Three ways to search a hyperparameter space</text>
+<rect x="45" y="95" width="275" height="340" rx="12" class="panel"/><rect x="342" y="95" width="275" height="340" rx="12" class="panel"/><rect x="639" y="95" width="275" height="340" rx="12" class="panel"/>
+<text x="130" y="130" class="ink">Grid</text><text x="415" y="130" class="ink">Random</text><text x="700" y="130" class="ink">Bayesian</text>
+<g fill="#2563eb"><circle cx="95" cy="180" r="7"/><circle cx="150" cy="180" r="7"/><circle cx="205" cy="180" r="7"/><circle cx="260" cy="180" r="7"/><circle cx="95" cy="235" r="7"/><circle cx="150" cy="235" r="7"/><circle cx="205" cy="235" r="7"/><circle cx="260" cy="235" r="7"/><circle cx="95" cy="290" r="7"/><circle cx="150" cy="290" r="7"/><circle cx="205" cy="290" r="7"/><circle cx="260" cy="290" r="7"/><circle cx="95" cy="345" r="7"/><circle cx="150" cy="345" r="7"/><circle cx="205" cy="345" r="7"/><circle cx="260" cy="345" r="7"/></g>
+<g fill="#0f766e"><circle cx="390" cy="190" r="8"/><circle cx="510" cy="215" r="8"/><circle cx="455" cy="285" r="8"/><circle cx="560" cy="350" r="8"/><circle cx="390" cy="385" r="8"/><circle cx="520" cy="170" r="8"/><circle cx="480" cy="365" r="8"/><circle cx="565" cy="265" r="8"/></g>
+<path d="M675 330 Q725 165 880 245" fill="none" stroke="#93c5fd" stroke-width="4"/><path d="M675 220 Q755 145 880 205" fill="none" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 6"/>
+<g fill="#ea580c"><circle cx="710" cy="300" r="8"/><circle cx="780" cy="215" r="8"/><circle cx="840" cy="185" r="8"/></g>
+<text x="70" y="410" class="small">Evaluates fixed combinations</text><text x="365" y="410" class="small">Samples the search space</text><text x="660" y="410" class="small">Uses past trials to guide next</text>
+</svg>

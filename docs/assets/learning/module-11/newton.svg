@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Newton and gradient-descent local models</title><desc id="desc">A quadratic objective and tangent information illustrate how Newton's method uses curvature.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#315b86"/></marker>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .axis{stroke:#475569;stroke-width:2}.grid{stroke:#e2e8f0;stroke-width:1}
+    .ink{fill:#172b4d;font:600 22px Arial,sans-serif}.body{fill:#334155;font:17px Arial,sans-serif}
+    .small{fill:#475569;font:14px Arial,sans-serif}.blue{stroke:#2563eb;fill:none;stroke-width:5}
+    .teal{stroke:#0f766e;fill:none;stroke-width:5}.orange{stroke:#ea580c;fill:none;stroke-width:5}
+    .purple{stroke:#7c3aed;fill:none;stroke-width:4}.dot{stroke:#fff;stroke-width:2}
+  </style>
+</defs><rect class="bg" x="0" y="0" width="960" height="520"/>
+<text x="48" y="48" class="ink">Curvature changes the optimisation step</text>
+<path d="M100 415H870 M120 430V100" class="axis"/>
+<path d="M155 385 Q480 -120 820 385" fill="none" stroke="#2563eb" stroke-width="6"/>
+<path d="M310 300 L650 300" stroke="#ea580c" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M480 120V390" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 7"/>
+<circle cx="480" cy="300" r="9" fill="#0f766e"/>
+<path d="M480 300 Q540 230 590 180" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="500" y="285" class="body">Current point</text>
+<text x="590" y="160" class="body">Curvature-informed step</text>
+<text x="160" y="110" class="body">Local quadratic model</text>
+<text x="420" y="455" class="small">Conceptual drawing; solver steps also depend on line search or trust region.</text>
+</svg>
