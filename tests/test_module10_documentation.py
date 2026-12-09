@@ -64,4 +64,5 @@ def test_modules_10_and_11_are_marked_as_published():
     assert "| 10 | Advanced Statistical and Probabilistic Learning | Teaching package published |" in status
     assert "| 11 | Advanced Optimisation | Teaching package published |" in status
     assert "Published through [pull request #19]" in status
-    assert "Modules 12–28 remain curriculum outlines" in status
+    assert "Module 12 implementation candidate" in status
+    assert "Modules 13–28 remain curriculum outlines" in status

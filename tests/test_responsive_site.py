@@ -34,6 +34,9 @@ SITE_PATHS = (
     "/module-11/",
     "/module-11/lessons/",
     "/module-11/references/",
+    "/module-12/",
+    "/module-12/lessons/",
+    "/module-12/references/",
 )
 VIEWPORTS = (
     (320, 568),   # narrow legacy phone
@@ -112,6 +115,29 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
           const overflowingImages = [...document.querySelectorAll(".md-typeset img")]
             .filter((image) => image.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
             .map((image) => image.getAttribute("src"));
+          const overflowingTable = document.querySelector(".md-typeset table:not([class])");
+          const tableAncestors = [];
+          let ancestor = overflowingTable;
+          while (ancestor && tableAncestors.length < 10) {
+            const rect = ancestor.getBoundingClientRect();
+            const style = getComputedStyle(ancestor);
+            tableAncestors.push({
+              tag: ancestor.tagName,
+              className: typeof ancestor.className === "string" ? ancestor.className : "",
+              left: Math.round(rect.left * 100) / 100,
+              right: Math.round(rect.right * 100) / 100,
+              width: Math.round(rect.width * 100) / 100,
+              clientWidth: ancestor.clientWidth,
+              scrollWidth: ancestor.scrollWidth,
+              overflowX: style.overflowX,
+              boxSizing: style.boxSizing,
+              paddingLeft: style.paddingLeft,
+              paddingRight: style.paddingRight,
+              marginLeft: style.marginLeft,
+              marginRight: style.marginRight
+            });
+            ancestor = ancestor.parentElement;
+          }
           const overflowingElements = [...document.querySelectorAll("body *")]
             .map((element) => {
               const rect = element.getBoundingClientRect();
@@ -140,8 +166,9 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
               right: document.body.getBoundingClientRect().right
             },
             overflowingElements,
+            tableAncestors,
             documentWidth: document.documentElement.scrollWidth,
-            bodyWidth: document.body.scrollWidth,
+            bodyWidth: document.body.getBoundingClientRect().width,
             contentLeft: contentRect.left,
             contentRight: contentRect.right,
             textSize: Number.parseFloat(getComputedStyle(typeset).fontSize),

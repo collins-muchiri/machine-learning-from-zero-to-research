@@ -9,6 +9,10 @@
 
 The website has published teaching packages for Modules 00–10 and a complete Module 11 implementation candidate under review. Modules 00–10 have dedicated teaching pages and practical assets. Module 11 has ten lesson guides, practical notebooks, reusable code, tests, worked examples, visual diagrams, assessment and a capstone, but it must remain marked as a candidate until CI, review, merge and deployment succeed. Modules 12–28 remain curriculum outlines and do not yet have equivalent full teaching packages.
 
+## Release update: Module 12 implementation candidate
+
+The Module 11 release is now published. A complete Module 12: Feature Engineering and Representation Learning package is being developed on `feat/module-12-feature-engineering`. It contains ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three synthetic-data notebooks, reusable preprocessing and representation utilities, unit tests and original SVG learning visuals. The candidate is integrated into the branch's MkDocs navigation and CI workflow but remains **In review** and is not included in the published lesson or notebook totals. Its release depends on green tests, notebook execution, strict documentation build, responsive-browser checks, PR review and deployment.
+
 ## Evidence by published module
 
 | Module | Lesson count | Teaching materials found | Review note |

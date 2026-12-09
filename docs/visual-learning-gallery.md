@@ -1,6 +1,6 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from published Modules 00–11. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together the main teaching visuals from published Modules 00–11 and the Module 12 implementation candidate. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
 
 
 <section class="visual-learning-card" markdown>
@@ -91,6 +91,28 @@ This gallery brings together the main teaching visuals from published Modules 00
 **Revision prompt:** Explain why a lower objective value alone is not enough to declare an optimisation experiment successful.
 
 [Open the Module 11 notes](module-11/index.md) · [Read the lessons](module-11/lessons.md) · [Run Notebook 31](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/31_first_order_stochastic_optimisation.ipynb)
+
+</section>
+
+<section class="visual-learning-card" markdown>
+
+## Module 12: Feature Engineering and Representation Learning
+
+![Feature engineering pathway from raw observations to a monitored representation.](assets/learning/module-12/feature-engineering-pipeline.svg)
+
+**What to notice:** The workflow starts with feature meaning and availability, then applies transformations fitted from training data. The final feature matrix is a contract shared by training and inference.
+
+![Leakage-safe training and evaluation sequence.](assets/learning/module-12/leakage-safe-pipeline.svg)
+
+**What to notice:** Splitting precedes fitting. Validation and test data use the fitted preprocessing rules but never influence imputation, scaling, vocabulary or feature selection.
+
+![Illustrative reference and current feature distributions.](assets/learning/module-12/feature-drift.svg)
+
+**What to notice:** The current distribution differs from the reference period under the same bins. This is a monitoring signal to investigate, not proof that predictive performance has degraded.
+
+**Revision prompt:** Identify one learned transformation in the diagram. Explain which rows may be used to fit it and what must be persisted for inference.
+
+[Open the Module 12 candidate notes](module-12/index.md) · [Read the lessons](module-12/lessons.md) · [Run Notebook 34](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/34_feature_types_missingness_and_encoding.ipynb)
 
 </section>
 

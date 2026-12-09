@@ -9,9 +9,9 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–11 have published teaching packages with lessons and practical work. Modules 12–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–11 have published teaching packages with lessons and practical work. Module 12 is a complete implementation candidate in review. Modules 13–28 remain curriculum outlines.
 
-This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [published Module 11: Advanced Optimisation teaching package](docs/module-11/index.md) contains ten lesson guides, three executable notebooks, tested utilities, assessments and a practical benchmarking capstone.
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [published Module 11: Advanced Optimisation teaching package](docs/module-11/index.md) contains ten lesson guides, three executable notebooks, tested utilities, assessments and a practical benchmarking capstone. The [Module 12: Feature Engineering and Representation Learning candidate](docs/module-12/index.md) is in review and is not yet included in published counts.
 
 Learners will work with:
 - Python, NumPy, pandas, SciPy and scientific computing

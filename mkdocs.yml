@@ -149,7 +149,7 @@ nav:
               - Case study: module-05/case-study.md
               - Assessment: module-05/assessment.md
               - Data investigation project: module-05/project.md
-      - Classical ML (Modules 06–11):
+      - Classical ML (Modules 06–12):
           - Module 06:
               - Overview: module-06/index.md
               - Lessons 1–12: module-06/lessons.md
@@ -204,6 +204,15 @@ nav:
               - Case study: module-11/case-study.md
               - Assessment: module-11/assessment.md
               - Optimisation benchmarking capstone: module-11/project.md
+          - Module 12:
+              - Overview: module-12/index.md
+              - Lessons 1–10: module-12/lessons.md
+              - References and source map: module-12/references.md
+              - Worked examples: module-12/worked-examples.md
+              - Exercises and solutions: module-12/exercises-solutions.md
+              - Case study: module-12/case-study.md
+              - Assessment: module-12/assessment.md
+              - Feature engineering capstone: module-12/project.md
       - Future curriculum outlines:
           - Classical machine learning: curriculum/classical-ml.md
           - Deep learning: curriculum/deep-learning.md

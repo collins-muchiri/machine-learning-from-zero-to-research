@@ -20,7 +20,7 @@
 
 </div>
 
-**Course status:** Modules 00–11 have published teaching packages. Modules 12–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–11 have published teaching packages. Module 12 is a complete teaching candidate in review. Modules 13–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -126,6 +126,12 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
     ---
 
     Explore [numerical conditioning, stochastic optimisation, momentum, proximal and second-order methods, constraints, Pareto analysis and hyperparameter search](module-11/index.md). The complete teaching package is published with ten lessons, three notebooks and an optimisation benchmarking capstone.
+
+-   :material-table-cog: **Module 12: Feature Engineering and Representation Learning (in review)**
+
+    ---
+
+    Explore [feature types, missingness, encoding, transformations, feature selection, text and temporal features, leakage-safe pipelines, embeddings and drift](module-12/index.md). The complete candidate includes ten lessons, three notebooks, tested utilities and a reproducible feature-engineering capstone. It is not yet counted as published.
     
 </div>
 
