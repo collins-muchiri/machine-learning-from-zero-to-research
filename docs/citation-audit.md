@@ -2,7 +2,7 @@
 
 **Audit date:** 7 December 2026  
 **Scope:** Published teaching packages in Modules 00–10  
-**Audit phase:** First-pass bibliographic verification and lesson-level source mapping
+**Audit phase:** First-pass bibliographic verification and lesson-level source mapping, with a second-pass version-traceability check on 9 December 2026
 
 ## Executive result
 
@@ -35,13 +35,23 @@ This is a source map, not a claim that every statement in every lesson has alrea
 5. Added a source-basis link under every published lesson heading and exposed all reference pages in the course navigation.
 6. Corrected two coverage mismatches discovered during the pass: multivariable calculus now points to OpenStax Calculus Volume 3, and statistical power analysis now has a dedicated source.
 
+## Second-pass version traceability check (9 December 2026)
+
+The Module 01 software references were compared with the repository's committed CI dependency lock and primary project documentation. Two moving documentation aliases were replaced with versioned references where an exact versioned documentation path was verifiable:
+
+- Matplotlib now points to its 3.11.2 documentation rather than the `stable` alias; the CI lock also pins Matplotlib 3.11.2.
+- pytest now points to the 8.4.x documentation. The CI lock pins pytest 8.4.2, and the official release notes record that patch release on 3 September 2025.
+- The Python reference identifies the published Python 3.12.16 documentation. The NumPy and pandas records already name the relevant versions and the CI lock pins NumPy 2.5.5 and pandas 3.1.2; their links still use the projects' current documentation routes and should be checked again when those projects publish a new documentation version.
+
+This is a bounded documentation-version check, not a complete claim-level source verification.
+
 ## Priority follow-up work
 
 The following work remains necessary before calling the citation audit complete.
 
 ### 1. Claim-level citations
 
-Review each lesson paragraph for definitions, non-trivial factual claims, assumptions, named theorems and algorithmic guarantees. Place a citation immediately after the exact claim it supports. When possible, record chapter, section, equation, figure or page numbers. The current lesson-level source notes are a navigation aid, not a substitute for this step.
+Review each lesson paragraph for definitions, non-trivial factual claims, assumptions, named theorems and algorithmic guarantees. Place a citation immediately after the exact claim it supports. When possible, record chapter, section, equation, figure or page numbers. The current lesson-level source notes are a navigation aid, not a substitute for paragraph-level citations.
 
 ### 2. Mathematical derivations and worked examples
 
@@ -61,7 +71,7 @@ Review imports, copied snippets, reusable algorithms, code templates, pretrained
 
 ### 6. Version and policy maintenance
 
-The reference entries that identify software documentation use the versions checked on 7 December 2026. Recheck version-sensitive API links when requirements change. The NIST AI RMF citation names version 1.0 (2023) explicitly; do not treat it as an unversioned or permanently current policy statement. OpenStax Calculus Volume 3 is licensed CC BY-NC-SA 4.0; the course links to the source and does not reproduce that book's content.
+The reference entries that identify software documentation use the versions checked on 7 December 2026, with the Module 01 version traceability update dated 9 December 2026. Recheck version-sensitive API links when requirements change. The NIST AI RMF citation names version 1.0 (2023) explicitly; do not treat it as an unversioned or permanently current policy statement. OpenStax Calculus Volume 3 is licensed CC BY-NC-SA 4.0; the course links to the source and does not reproduce that book's content.
 
 ## Acceptance checklist for final audit closure
 
