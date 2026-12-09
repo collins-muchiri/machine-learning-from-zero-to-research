@@ -55,6 +55,8 @@ The roadmap contains 29 modules across six stages. **Modules 00–11 have publis
 
 **Module 11 (published):** [Ten lessons, three optimisation notebooks, tested numerical optimisation utilities, worked derivations, exercises, research audit framework, accessible diagrams, assessment and benchmarking capstone](../module-11/index.md).
 
+**Module 12 (in review):** [Ten lessons, three feature-engineering notebooks, tested preprocessing and representation utilities, a leakage-safe pipeline, a synthetic case study, assessment and reproducible capstone](../module-12/index.md). This candidate is not yet counted among published teaching packages.
+
 ## Stage 3: Deep learning and modern model families
 
 | Module | Title | Main competency |

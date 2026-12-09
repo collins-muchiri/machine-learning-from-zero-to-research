@@ -34,6 +34,9 @@ SITE_PATHS = (
     "/module-11/",
     "/module-11/lessons/",
     "/module-11/references/",
+    "/module-12/",
+    "/module-12/lessons/",
+    "/module-12/references/",
 )
 VIEWPORTS = (
     (320, 568),   # narrow legacy phone

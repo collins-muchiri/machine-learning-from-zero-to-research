@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–11 have published teaching packages. Modules 12–13 remain curriculum outlines only. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–11 have published teaching packages. Module 12 is a complete implementation candidate in review. Module 13 remains a curriculum outline only. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -186,6 +186,8 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 
 ## Module 12: Feature Engineering and Representation Learning
 
+**Status:** In review. See the [complete Module 12 teaching package](../module-12/index.md).
+
 ### Lessons
 1. Feature types and domain-informed design
 2. Missing values and categorical encoding
@@ -198,9 +200,15 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 9. Representation evaluation and drift
 10. Feature stores and reproducibility concepts
 
-**Lab:** Build a leakage-safe preprocessing and modelling pipeline.
+**Practical notebooks:** Feature types, missingness and encoding; transformations, interactions and temporal features; pipelines, embeddings, drift and manifests.
 
-**Exit evidence:** Demonstrate that feature transformations are fitted only on training data and are reusable at inference time.
+**Core methods:** Feature schemas, imputation, rare-category grouping, one-hot encoding, scaling, polynomial features, mutual information, correlation filtering, datetime features, TF-IDF, lag and rolling features, ColumnTransformer, Pipeline, truncated SVD, PSI and feature manifests.
+
+**Capstone:** Build a reproducible feature-engineering and representation review for a defined prediction task, including a leakage-safe pipeline, representation comparison, drift review and versioned feature contract.
+
+**Teaching materials:** [Ten lessons, worked examples, exercises and solutions, case study, assessment, capstone, references and three practical notebooks](../module-12/index.md).
+
+**Exit evidence:** Demonstrate that feature transformations are fitted only on training data, temporal features respect prediction time, and the complete fitted representation is reusable at inference time.
 
 ## Module 13: Causal Machine Learning
 

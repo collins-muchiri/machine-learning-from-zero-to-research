@@ -8,7 +8,9 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 **Module 11 release:** Published through [pull request #19](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19), merged on 9 December 2026. The package includes ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams.
 
-**Roadmap outlines only:** Modules 12–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Module 11 is published and included in the current lesson and notebook counts.
+**Module 12 implementation candidate:** The feature branch contains ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams. It is in review and is not included in the published lesson or notebook counts.
+
+**Roadmap outlines only:** Modules 13–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Module 12 is in review and is not yet counted as published.
 
 ## Module-by-module status
 
@@ -26,7 +28,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 09 | Ensemble Learning | Teaching package published | Twelve lessons, three executable notebooks, tested bagging/forest/boosting/stacking utilities, permutation importance, diversity analysis, assessment and capstone |
 | 10 | Advanced Statistical and Probabilistic Learning | Teaching package published | Twelve beginner-first lessons, three executed notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment, case study and capstone |
 | 11 | Advanced Optimisation | Teaching package published | Ten lesson guides, three notebooks, tested utilities, exercises, assessment, original diagrams and optimisation benchmarking capstone |
-| 12 | Feature Engineering and Representation Learning | Roadmap outline only | Build preprocessing lessons, leakage-safe labs, feature-design case study and assessment |
+| 12 | Feature Engineering and Representation Learning | In review | Ten lesson guides, three notebooks, tested preprocessing and representation utilities, synthetic case study, assessment, capstone and original diagrams; awaiting CI and PR review |
 | 13 | Causal Machine Learning | Roadmap outline only | Build causal reasoning lessons, identification exercises, reproducible case study and safeguards |
 | 14 | Neural Network Foundations | Roadmap outline only | Build mathematics, backpropagation lessons, implementation labs, exercises and capstone |
 | 15 | Computer Vision | Roadmap outline only | Build image-data lessons, vision labs, datasets, evaluation tasks and project |
@@ -74,4 +76,4 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
-Module 11 is now published. Module 12: Feature Engineering and Representation Learning is next in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+Module 12 is the current implementation candidate. After its release, Module 13: Causal Machine Learning is next in curriculum order unless a prerequisite or portfolio dependency requires otherwise. Do not mark a module as published until its lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
