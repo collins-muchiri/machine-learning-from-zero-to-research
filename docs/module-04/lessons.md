@@ -235,7 +235,7 @@ Generate a synthetic population with different waiting-time distributions across
 - Distinguish convergence of sample averages from representativeness of the data.
 
 ### Concept and intuition
-The Law of Large Numbers describes convergence of sample averages toward an expected value under suitable conditions. The Central Limit Theorem describes an approximately normal distribution for appropriately standardised sums or means under conditions such as independent observations with finite variance. The theorems concern repeated sampling from a specified process. They do not correct measurement error, selection bias, missing-not-at-random data or dependence that violates the assumptions.
+For an independent, identically distributed sequence with a finite expected value, the Law of Large Numbers states that the sample average converges to that expectation under the standard theorem. For independent, identically distributed observations with finite variance, the classical Central Limit Theorem states that the standardised sample mean approaches a standard normal distribution as sample size increases. These are statements about repeated sampling from a specified process. They do not correct measurement error, selection bias, missing-not-at-random data or dependence that violates the assumptions.
 
 ### Worked example
 A sample mean from a small sample can vary considerably between repetitions. As sample size increases, the distribution of sample means usually becomes more concentrated around the population mean. The distribution of the raw observations does not need to become normal for a central-limit approximation to be useful.
@@ -265,7 +265,7 @@ A confidence interval is produced by a procedure with a stated long-run coverage
 Type I error rejects a true null hypothesis. Type II error fails to reject a false null hypothesis. Practical importance depends on effect size, uncertainty and consequences, not only a threshold such as 0.05.
 
 ### Worked example
-Suppose a sample of waiting times has mean 42 minutes, sample standard deviation 15 minutes and n = 36 independent observations. The estimated standard error is 15 / √36 = 2.5 minutes. A t-based 95% interval uses the t critical value with 35 degrees of freedom, multiplied by 2.5 and added to or subtracted from 42. Report the interval in minutes and state the sampling assumptions.
+Suppose a random sample of waiting times has mean 42 minutes, sample standard deviation 15 minutes and n = 36 observations. The estimated standard error is 15 / √36 = 2.5 minutes. Under a normal-population model, a two-sided t-based 95% interval uses the t critical value with 35 degrees of freedom, multiplied by 2.5 and added to or subtracted from 42. For non-normal populations, treat this as an approximation only when the sample size and sampling conditions justify it. Report the interval in minutes and state the assumptions.
 
 ### Guided practice
 Use SciPy to calculate a t interval for a provided sample. State the null and alternative hypotheses before running a test. Report the estimated difference, confidence interval, test statistic and p-value. Explain whether the result is operationally important.
@@ -305,7 +305,7 @@ print({"mean": mean, "95_percent_interval": interval})
 ### Concept and intuition
 A likelihood evaluates how compatible different parameter values are with observed data under a specified model. A maximum likelihood estimate selects the parameter value that maximises that function. Bayesian inference combines a prior distribution with the likelihood to produce a posterior distribution.
 
-For Bernoulli observations with k successes in n trials, the likelihood is proportional to p^k(1 − p)^(n−k). A Beta(a,b) prior gives a Beta(a+k,b+n−k) posterior.
+For n independent Bernoulli trials with a common success probability p and k observed successes, the likelihood is proportional to p^k(1 − p)^(n−k). A Beta(a,b) prior is conjugate for this model and gives a Beta(a+k,b+n−k) posterior.
 
 ### Worked example
 Start with a Beta(2,2) prior for a completion probability. Observe 7 completed cases out of 10. The posterior is Beta(9,5), with mean 9/(9+5), approximately 0.643. The prior contributes two pseudo-counts to each outcome under this conjugate model. The posterior remains conditional on the prior and likelihood assumptions.
