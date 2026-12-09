@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 920 300">
+  <title id="title">Feature engineering pathway</title>
+  <desc id="desc">Raw observations pass through a feature audit, domain-informed transformations and a fitted representation before reaching a model and monitoring process.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#40536b" stroke-width="1.3"/></marker>
+    <style>
+      .node{fill:#eef3f8;stroke:#52677f;stroke-width:1.5;rx:12}
+      .accent{fill:#e2f2ef;stroke:#32766d}
+      .warm{fill:#fff1dc;stroke:#a56b20}
+      .text{font:16px sans-serif;fill:#1f2937;text-anchor:middle}
+      .small{font:12px sans-serif;fill:#445266;text-anchor:middle}
+      .arrow{stroke:#40536b;stroke-width:1.8;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="node" x="20" y="92" width="135" height="95"/>
+  <text class="text" x="87" y="126">Raw data</text>
+  <text class="small" x="87" y="151">Rows, events,</text>
+  <text class="small" x="87" y="169">text and time</text>
+  <path class="arrow" d="M155 139 H190"/>
+  <rect class="node warm" x="195" y="92" width="150" height="95"/>
+  <text class="text" x="270" y="125">Feature audit</text>
+  <text class="small" x="270" y="151">Type, role, units</text>
+  <text class="small" x="270" y="169">and availability</text>
+  <path class="arrow" d="M345 139 H380"/>
+  <rect class="node" x="385" y="92" width="165" height="95"/>
+  <text class="text" x="467" y="125">Transform</text>
+  <text class="small" x="467" y="151">Impute, encode,</text>
+  <text class="small" x="467" y="169">scale, construct</text>
+  <path class="arrow" d="M550 139 H585"/>
+  <rect class="node accent" x="590" y="92" width="145" height="95"/>
+  <text class="text" x="662" y="125">Representation</text>
+  <text class="small" x="662" y="151">Stable columns</text>
+  <text class="small" x="662" y="169">and fitted rules</text>
+  <path class="arrow" d="M735 139 H770"/>
+  <rect class="node" x="775" y="92" width="125" height="95"/>
+  <text class="text" x="837" y="125">Model</text>
+  <text class="small" x="837" y="151">Fit and evaluate</text>
+  <text class="small" x="837" y="169">with valid splits</text>
+  <path class="arrow" d="M662 187 V235 H837 V191"/>
+  <text class="small" x="745" y="256">Monitor drift and reproducibility</text>
+  <text class="small" x="460" y="40">Every learned transformation is fitted using training data only.</text>
+</svg>
