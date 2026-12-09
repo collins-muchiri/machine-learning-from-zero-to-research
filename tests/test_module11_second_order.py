@@ -5,9 +5,14 @@ from module11.second_order import newton_direction, newton_step
 
 
 def test_newton_step_solves_quadratic_in_one_update() -> None:
-    objective = lambda point: float((point[0] - 4.0) ** 2)
-    gradient = lambda point: np.array([2.0 * (point[0] - 4.0)])
-    hessian = lambda point: np.array([[2.0]])
+    def objective(point: np.ndarray) -> float:
+        return float((point[0] - 4.0) ** 2)
+
+    def gradient(point: np.ndarray) -> np.ndarray:
+        return np.array([2.0 * (point[0] - 4.0)])
+
+    def hessian(point: np.ndarray) -> np.ndarray:
+        return np.array([[2.0]])
     candidate, value, direction = newton_step(
         objective, gradient, hessian, [0.0]
     )

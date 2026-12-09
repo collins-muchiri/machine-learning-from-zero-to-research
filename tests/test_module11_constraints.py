@@ -26,8 +26,11 @@ def test_inequality_violation() -> None:
 
 
 def test_projected_gradient_descent_respects_box_bounds() -> None:
-    objective = lambda point: float((point[0] - 2.0) ** 2)
-    gradient = lambda point: np.array([2.0 * (point[0] - 2.0)])
+    def objective(point: np.ndarray) -> float:
+        return float((point[0] - 2.0) ** 2)
+
+    def gradient(point: np.ndarray) -> np.ndarray:
+        return np.array([2.0 * (point[0] - 2.0)])
     result = projected_gradient_descent(
         objective, gradient, [0.0], lower=[0.0], upper=[1.0], learning_rate=0.2
     )

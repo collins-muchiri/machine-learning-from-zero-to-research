@@ -7,8 +7,11 @@ from module11.search import best_cv_configuration
 
 
 def test_finite_difference_gradient_and_gradient_check() -> None:
-    objective = lambda point: float(point[0] ** 2 + 3.0 * point[1] ** 2)
-    analytical = lambda point: np.array([2.0 * point[0], 6.0 * point[1]])
+    def objective(point: np.ndarray) -> float:
+        return float(point[0] ** 2 + 3.0 * point[1] ** 2)
+
+    def analytical(point: np.ndarray) -> np.ndarray:
+        return np.array([2.0 * point[0], 6.0 * point[1]])
     numerical = finite_difference_gradient(objective, [2.0, -1.0])
     np.testing.assert_allclose(numerical, [4.0, -6.0], atol=1e-6)
     assert gradient_check(objective, analytical, [2.0, -1.0]) < 1e-7
