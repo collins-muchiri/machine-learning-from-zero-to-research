@@ -1,6 +1,6 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from the published Modules 00–10. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together the main teaching visuals from published Modules 00–10 and the Module 11 implementation candidate. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
 
 
 <section class="visual-learning-card" markdown>
@@ -28,6 +28,69 @@ This gallery brings together the main teaching visuals from the published Module
 **Revision prompt:** How is a posterior distribution different from a posterior predictive distribution? What assumption supports split-conformal coverage?
 
 [Open the module notes](module-10/index.md) · [Read the lessons](module-10/lessons.md) · [Run the calibration and conformal notebook](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/30_calibration_and_conformal.ipynb)
+
+</section>
+
+
+<section class="visual-learning-card" markdown>
+
+## Module 11: Advanced Optimisation
+
+![Learning pathway connecting conditioning, stochastic gradients, adaptive methods, schedules, proximal methods, second-order methods, constraints, Pareto analysis, hyperparameter search and reproducible experiments.](assets/learning/module-11/roadmap.svg)
+
+**What to notice:** The sequence starts with the geometry and numerical behaviour of an optimisation problem, then introduces update rules, constraints, trade-offs and finally experimental evidence.
+
+### Conditioning and gradient behaviour
+
+![Well-conditioned and ill-conditioned quadratic contours.](assets/learning/module-11/conditioning.svg)
+
+**What to notice:** A narrow valley has very different curvature in different directions. This can make gradient-based updates zigzag or progress slowly.
+
+![Batch, stochastic and mini-batch gradient behaviour.](assets/learning/module-11/batch-methods.svg)
+
+**What to notice:** Smaller batches can make gradient estimates noisier, while full batches provide a more stable average at a higher per-update data cost.
+
+### Algorithms and schedules
+
+![Momentum and adaptive optimiser comparison.](assets/learning/module-11/optimisers.svg)
+
+**What to notice:** Momentum and adaptive methods use information from earlier gradients. The paths are illustrative and do not imply that one optimiser is universally best.
+
+![Learning-rate schedules.](assets/learning/module-11/schedules.svg)
+
+**What to notice:** Constant, step, exponential, cosine and warm-up schedules change the update size in different ways. The schedule unit and parameters must be reported.
+
+### Proximal and constrained methods
+
+![Coordinate descent movement.](assets/learning/module-11/coordinate-descent.svg)
+
+**What to notice:** Coordinate descent updates one variable or block at a time while temporarily holding the others fixed.
+
+![Soft-thresholding proximal operator.](assets/learning/module-11/soft-threshold.svg)
+
+**What to notice:** Inputs inside the threshold interval map to zero; values outside it shrink towards zero.
+
+![Newton and gradient-descent local models.](assets/learning/module-11/newton.svg)
+
+**What to notice:** Newton's method uses curvature information through a local quadratic approximation.
+
+![Constrained optimisation feasible region.](assets/learning/module-11/constraints.svg)
+
+**What to notice:** A solution must satisfy all constraints as well as optimise the objective.
+
+### Trade-offs and search
+
+![Pareto frontier for prediction error and latency.](assets/learning/module-11/pareto.svg)
+
+**What to notice:** Several candidates may be non-dominated. The final choice depends on operational requirements and constraints.
+
+![Grid, random and Bayesian hyperparameter search.](assets/learning/module-11/hyperparameter-search.svg)
+
+**What to notice:** Search methods use different strategies to explore a declared hyperparameter space. Keep the final test set out of the search.
+
+**Revision prompt:** Explain why a lower objective value alone is not enough to declare an optimisation experiment successful.
+
+[Open the Module 11 release-candidate notes](module-11/index.md) · [Read the lessons](module-11/lessons.md) · [Run Notebook 31](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/31_first_order_stochastic_optimisation.ipynb)
 
 </section>
 
