@@ -42,7 +42,7 @@ Baydin, A. G., Pearlmutter, B. A., Radul, A. A., & Siskind, J. M. (2018). Automa
 | 2 | Derivatives and rates of change | OpenStax Volume 1 §§3.1, 3.3–3.4 |
 | 3 | Partial derivatives and gradients | OpenStax Volume 3 §§4.3 and 4.6; Boyd and Vandenberghe, Chapters 2–3 for optimisation context |
 | 4 | Chain rule and computational graphs | OpenStax Volume 1 §3.6 and Volume 3 §4.5; Baydin et al. (2018) for automatic differentiation |
-| 5 | Jacobians and Hessians | OpenStax Volume 3 §§4.3–4.6; Nocedal and Wright for numerical optimisation context |
+| 5 | Jacobians and Hessians | OpenStax Volume 3 §§4.3, 4.6–4.7; Nocedal and Wright for numerical optimisation context |
 | 6 | Taylor approximation | OpenStax Volume 1 §4.2 and Volume 3 §4.4; Nocedal and Wright for optimisation models |
 | 7 | Gradient descent and learning rates | Boyd and Vandenberghe §§9.1–9.4; Nocedal and Wright for line-search and convergence treatment |
 | 8 | Convexity and optimisation | Boyd and Vandenberghe, Chapters 2–5; Nocedal and Wright for numerical methods |
