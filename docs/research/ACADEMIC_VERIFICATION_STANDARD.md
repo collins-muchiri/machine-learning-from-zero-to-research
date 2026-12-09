@@ -61,7 +61,7 @@ Check code against the installed dependency versions and official API documentat
 
 Record creator or publisher, original location, access date, licence, permitted use, attribution and transformations. Do not place personal or beneficiary records in public teaching materials.
 
-## Review workflow
+## Repository registers\n\nMaintain the [claim verification register](CLAIM_VERIFICATION_REGISTER.csv), [dataset provenance register](DATASET_PROVENANCE_REGISTER.csv) and [visual asset licence register](VISUAL_ASSET_LICENCE_REGISTER.csv) alongside the lesson files. Each row must describe actual repository content and its current evidence status. Do not mark a planned dataset or unreviewed asset as verified.\n\n## Review workflow
 
 1. Identify the claims in the lesson.
 2. Locate primary research or authoritative reference material.
