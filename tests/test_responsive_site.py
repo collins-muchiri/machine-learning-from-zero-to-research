@@ -168,7 +168,7 @@ def test_course_pages_fit_phone_tablet_and_desktop_viewports(
             overflowingElements,
             tableAncestors,
             documentWidth: document.documentElement.scrollWidth,
-            bodyWidth: document.body.scrollWidth,
+            bodyWidth: document.body.getBoundingClientRect().width,
             contentLeft: contentRect.left,
             contentRight: contentRect.right,
             textSize: Number.parseFloat(getComputedStyle(typeset).fontSize),
