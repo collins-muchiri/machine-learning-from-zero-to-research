@@ -94,7 +94,7 @@ def test_course_homepage_gallery_and_responsive_theme_are_integrated():
     assert "extra_css:" in mkdocs and "stylesheets/extra.css" in mkdocs
     assert "course-hero" in homepage.read_text(encoding="utf-8")
     gallery_text = gallery.read_text(encoding="utf-8")
-    assert gallery_text.count('class="visual-learning-card"') == 13
+    assert gallery_text.count('class="visual-learning-card"') == 15
 
 
 def test_module_overview_and_lesson_pages_have_next_previous_navigation():
