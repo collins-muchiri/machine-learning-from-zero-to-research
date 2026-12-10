@@ -1,4 +1,4 @@
-"""Documentation and notebook regression checks for Modules 13 and 14."""
+"""Documentation, notebook and publication regression checks for Modules 13 to 16."""
 import json
 import re
 from pathlib import Path
@@ -76,19 +76,20 @@ def test_neural_network_module_documents_its_synthetic_and_optional_framework_sc
 def test_homepage_reports_published_module_counts_and_release_status():
     """Keep the landing page consistent with the published curriculum registry."""
     home = (DOCS / "index.md").read_text(encoding="utf-8")
-    assert "<strong>15</strong><span>published modules</span>" in home
-    assert "<strong>165</strong><span>sequenced lessons</span>" in home
-    assert "<strong>44</strong><span>executable notebooks</span>" in home
+    assert "<strong>17</strong><span>published modules</span>" in home
+    assert "<strong>185</strong><span>sequenced lessons</span>" in home
+    assert "<strong>50</strong><span>executable notebooks</span>" in home
     assert "Module 13: Causal Machine Learning" in home
     assert "Module 14: Neural Network Foundations" in home
     assert "Module 13: Causal Machine Learning (in review)" not in home
     assert "Module 14: Neural Network Foundations (in review)" not in home
+    assert "Modules 00–16 have published teaching packages" in home
 
     status = (DOCS / "curriculum" / "development-status.md").read_text(encoding="utf-8")
     assert "| 13 | Causal Machine Learning | Teaching package published |" in status
     assert "| 14 | Neural Network Foundations | Teaching package published |" in status
 
-    for number in (12, 13, 14):
+    for number in (12, 13, 14, 15, 16):
         index = (DOCS / f"module-{number}" / "index.md").read_text(encoding="utf-8")
         assert "Teaching status:** Published." in index
         assert "Teaching status:** In review." not in index
