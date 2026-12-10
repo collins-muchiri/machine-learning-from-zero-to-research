@@ -28,7 +28,7 @@ The current hidden state depends on the current input and previous summary. Shar
 
 Backpropagation through time expands the recurrent computation across sequence positions. Repeated multiplication by Jacobian terms can make gradients shrink or grow, the vanishing/exploding gradient problem. Gradient clipping can bound update magnitude; gated architectures were developed to improve information flow.
 
-## Lesson 04: LSTM and GRU
+## Lesson 04: Long short-term memory (LSTM) and gated recurrent units (GRU)
 
 An LSTM maintains a cell state c_t as well as hidden state h_t. One common form is:
 
