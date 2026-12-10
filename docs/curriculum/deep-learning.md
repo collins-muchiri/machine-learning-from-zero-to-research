@@ -38,28 +38,31 @@ This stage moves from neural network fundamentals to specialist architectures. L
 9. Vision transformers
 10. Evaluation, dataset shift and responsible image use
 
-**Lab:** Train or fine-tune an image classifier using a permitted dataset. Evaluate class-wise errors and robustness.
+**Lab:** Use the three CPU-runnable notebooks to inspect image arrays, calculate convolution and pooling operations, compare image metrics and probe a controlled robustness condition.
 
-**Exit evidence:** A documented vision experiment with reproducible preprocessing and evaluation.
+**Published teaching package:** [Ten complete lessons, three notebooks, NumPy image operations, worked examples, exercises and solutions, case study, assessment, capstone and lesson-to-source map](../module-15/index.md).
+
+**Exit evidence:** Submit a documented image-model study with class-wise errors, a leakage-safe spatial or temporal split, provenance, a robustness test and clear limitations.
 
 ## Module 16: Sequence Models and Natural Language Processing
 
 ### Lessons
 1. Text normalisation and tokenisation
-2. Language modelling and n-grams
-3. Embeddings and distributional semantics
-4. Recurrent neural networks
-5. LSTM and GRU architectures
+2. Vocabulary construction, subwords and embeddings
+3. Sequence representation and recurrent neural networks
+4. Long short-term memory and gated recurrent units
+5. Language modelling and next-token prediction
 6. Attention mechanisms
-7. Transformer architecture
-8. Pretraining and fine-tuning
+7. Transformer architecture and positional information
+8. Document classification and evaluation
 9. Information retrieval and semantic search
-10. Evaluation of language systems
-11. Hallucination, bias, privacy and safety considerations
+10. Responsible language systems
 
-**Lab:** Build a text classification or retrieval baseline and compare it with a neural approach.
+**Lab:** Use the three CPU-runnable notebooks to inspect tokenisation and vectorisation, calculate recurrent and attention operations, and evaluate a traceable document-retrieval baseline.
 
-**Exit evidence:** Explain tokenisation, embeddings, attention and the limits of common NLP metrics.
+**Published teaching package:** [Ten complete lessons, three notebooks, tested tokenisation and sequence utilities, TF-IDF retrieval, attention and masking operations, worked examples, exercises and solutions, case study, assessment, capstone and lesson-to-source map](../module-16/index.md).
+
+**Exit evidence:** Submit a traceable retrieval system with held-out relevance judgements, ranking metrics, a failure review, source metadata and responsible-use safeguards.
 
 ## Module 17: Generative Modelling
 
