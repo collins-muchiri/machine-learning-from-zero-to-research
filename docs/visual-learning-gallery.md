@@ -1,6 +1,6 @@
 # Visual learning gallery
 
-This gallery brings together the main teaching visuals from published Modules 00–11 and the Module 12 implementation candidate. Each chart uses deliberately small illustrative or synthetic data. It is designed to help you build intuition before working through the full mathematical explanation and notebook.
+This gallery brings together teaching visuals from the published curriculum. Each chart uses illustrative or synthetic data. It is designed to build intuition before learners work through the full mathematical explanation, worked examples and notebook.
 
 
 <section class="visual-learning-card" markdown>
@@ -113,6 +113,35 @@ This gallery brings together the main teaching visuals from published Modules 00
 **Revision prompt:** Identify one learned transformation in the diagram. Explain which rows may be used to fit it and what must be persisted for inference.
 
 [Open the Module 12 candidate notes](module-12/index.md) · [Read the lessons](module-12/lessons.md) · [Run Notebook 34](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/34_feature_types_missingness_and_encoding.ipynb)
+
+</section>
+
+
+<section class="visual-learning-card" markdown>
+
+## Module 15: Computer Vision
+
+![A computer-vision workflow from image acquisition and metadata through preprocessing, model representation, task-specific prediction, spatial evaluation and analyst review.](assets/learning/module-15-vision-workflow.svg)
+
+**What to notice:** The workflow begins with source metadata and source-level splitting. Architecture is only one stage; spatial validation, task-specific metrics and human review determine whether the resulting evidence is defensible.
+
+**Revision prompt:** Why should spatial blocks be assigned to partitions before extracting overlapping image patches?
+
+[Open the module notes](module-15/index.md) · [Read the lessons](module-15/lessons-01-05.md) · [Run Notebook 45](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/45_vision_metrics_and_robustness.ipynb)
+
+</section>
+
+<section class="visual-learning-card" markdown>
+
+## Module 16: Sequence Models and Natural Language Processing
+
+![A language-processing workflow from authorised source documents through text cleaning, tokenisation, sequence representation, model or retrieval, ranking and source-verified analyst review.](assets/learning/module-16-language-workflow.svg)
+
+**What to notice:** Raw sources and metadata remain traceable after tokenisation and ranking. A high similarity score does not replace verification of source authority, date and passage context.
+
+**Revision prompt:** What source fields should accompany a retrieved passage before an analyst can use it?
+
+[Open the module notes](module-16/index.md) · [Read the lessons](module-16/lessons-01-05.md) · [Run Notebook 48](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/48_document_retrieval_capstone.ipynb)
 
 </section>
 
