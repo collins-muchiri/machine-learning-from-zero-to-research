@@ -55,6 +55,6 @@ Inspect missed synonyms, negation, stale documents, contradictory versions, lang
 - A screenshot or text export showing a result with its source passage and version metadata.
 - A short analyst workflow describing verification, correction and escalation.
 
-## Operational safeguards
+## Responsible use and operational safeguards
 
 Show passages with source identifiers and version dates. Prevent unauthorised private-document indexing. Require analyst review for high-consequence outputs. Provide a correction and takedown process, and monitor retrieval coverage as terminology and source collections change. Stop or restrict use after a privacy incident, systematic source-version error or severe retrieval failure. Retrieval relevance is not factual verification.
