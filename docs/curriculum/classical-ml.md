@@ -1,6 +1,6 @@
 # Stage 2: Classical machine learning
 
-> **Teaching status:** Modules 06–11 have published teaching packages. Module 12 is a complete implementation candidate in review. Module 13 remains a curriculum outline only. See the [development status](development-status.md).
+> **Teaching status:** Modules 06–13 have complete teaching packages in the repository. Modules 06–12 are published; Module 13 is under review on a feature branch. See the [development status](development-status.md).
 
 This stage develops modelling judgement. The emphasis is not on collecting algorithms, but on understanding assumptions, building baselines, choosing validation designs and interpreting model behaviour.
 
@@ -229,6 +229,8 @@ This stage develops modelling judgement. The emphasis is not on collecting algor
 **Lab:** Analyse a carefully documented observational or experimental dataset. State the estimand and identification assumptions before fitting a model.
 
 **Exit evidence:** A causal analysis that separates observed association, model-based adjustment and defensible causal claims.
+
+**Module 13 teaching package (in review):** [Twelve causal-inference lessons, worked examples, exercises and solutions, a synthetic evaluation case study, assessment, capstone, references and three executable notebooks](../module-13/index.md).
 
 ## Stage 2 integrated project: Model selection under constraints
 

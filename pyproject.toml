@@ -27,6 +27,7 @@ dev = [
   "mypy>=1.15,<2.0",
 ]
 browser-tests = ["playwright>=1.54,<2.0"]
+deep-learning = ["torch>=2.2,<3.0"]
 
 [tool.setuptools]
 package-dir = {"" = "src"}

@@ -13,14 +13,14 @@
 </div>
 
 <div class="course-stats">
-<div><strong>12</strong><span>published modules</span></div>
-<div><strong>133</strong><span>sequenced lessons</span></div>
-<div><strong>35</strong><span>executable notebooks</span></div>
+<div><strong>13</strong><span>published modules</span></div>
+<div><strong>143</strong><span>sequenced lessons</span></div>
+<div><strong>38</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
 
-**Course status:** Modules 00–11 have published teaching packages. Module 12 is a complete teaching candidate in review. Modules 13–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–12 have published teaching packages. Modules 13 and 14 have complete teaching packages under review on a feature branch. Modules 15–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -47,7 +47,7 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     ---
 
-    Review labelled teaching charts and concept maps from the published course modules, including Module 11.
+    Review labelled teaching charts and concept maps from the published course modules, including Modules 11 and 12.
 
 -   :material-flask-outline: **Build a portfolio**
 
@@ -127,11 +127,23 @@ Study the modules in sequence, or use the learning pathways to check prerequisit
 
     Explore [numerical conditioning, stochastic optimisation, momentum, proximal and second-order methods, constraints, Pareto analysis and hyperparameter search](module-11/index.md). The complete teaching package is published with ten lessons, three notebooks and an optimisation benchmarking capstone.
 
--   :material-table-cog: **Module 12: Feature Engineering and Representation Learning (in review)**
+-   :material-table-cog: **Module 12: Feature Engineering and Representation Learning**
 
     ---
 
-    Explore [feature types, missingness, encoding, transformations, feature selection, text and temporal features, leakage-safe pipelines, embeddings and drift](module-12/index.md). The complete candidate includes ten lessons, three notebooks, tested utilities and a reproducible feature-engineering capstone. It is not yet counted as published.
+    Explore [feature types, missingness, encoding, transformations, feature selection, text and temporal features, leakage-safe pipelines, embeddings and drift](module-12/index.md). The published package includes ten lessons, three notebooks, tested utilities and a reproducible feature-engineering capstone.
+
+-   :material-scale-balance: **Module 13: Causal Machine Learning (in review)**
+
+    ---
+
+    Study [potential outcomes, causal graphs, confounding, randomised experiments, propensity scores, doubly robust estimation and quasi-experimental designs](module-13/index.md). The candidate package contains twelve lessons, three notebooks, tested estimators and diagnostics, and a causal-evaluation capstone.
+
+-   :material-brain: **Module 14: Neural Network Foundations (in review)**
+
+    ---
+
+    Learn [perceptrons, multilayer networks, tensor shapes, loss functions, backpropagation, activations, optimisation and training diagnostics](module-14/index.md). The candidate package contains ten lessons, three notebooks, a tested NumPy MLP and a neural-network capstone.
     
 </div>
 
@@ -158,6 +170,6 @@ flowchart LR
 
 ## Where to begin
 
-New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md). Continue with [Data Science and Scientific Computing in Module 05](module-05/index.md), [Supervised Learning in Module 06](module-06/index.md), [Model Evaluation and Validation in Module 07](module-07/index.md), [Unsupervised Learning in Module 08](module-08/index.md), [Ensemble Learning in Module 09](module-09/index.md) and [Advanced Statistical and Probabilistic Learning in Module 10](module-10/index.md). Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
+New to the field? Begin with [Module 00](module-00/index.md), continue to [Python Programming in Module 01](module-01/index.md), study [Linear Algebra in Module 02](module-02/index.md), then move to [Calculus and Optimisation in Module 03](module-03/index.md) and [Probability and Statistics in Module 04](module-04/index.md). Continue with [Data Science and Scientific Computing in Module 05](module-05/index.md), [Supervised Learning in Module 06](module-06/index.md), [Model Evaluation and Validation in Module 07](module-07/index.md), [Unsupervised Learning in Module 08](module-08/index.md), [Ensemble Learning in Module 09](module-09/index.md), [Advanced Statistical and Probabilistic Learning in Module 10](module-10/index.md) and the published [Feature Engineering and Representation Learning in Module 12](module-12/index.md). Modules 13 and 14 are available as review candidates on the feature branch, not yet on the published site. Experienced learners can use the [pathway guide](learning-pathways.md) to identify prerequisite knowledge.
 
 **Principle:** A model is not successful merely because it runs. It must be evaluated against a meaningful problem, tested with appropriate evidence and documented honestly.
