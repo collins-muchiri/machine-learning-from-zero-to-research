@@ -41,6 +41,8 @@ jobs:
       - name: Type-check probabilistic utilities
         run: mypy src/module10/probabilistic.py src/module11 src/module12 src/module13 src/module14 src/module15 src/module16
       - name: Execute Modules 15 and 16 notebooks
+        env:
+          PYTHONPATH: ${{ github.workspace }}/src
         run: |
           mkdir -p /tmp/module-15-16-executed
           for notebook in \
