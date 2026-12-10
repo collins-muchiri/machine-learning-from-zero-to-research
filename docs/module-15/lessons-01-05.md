@@ -35,6 +35,17 @@ A red pixel is \((R,G,B)=(255,0,0)\). Its Rec. 709 grayscale value is \(0.2126(2
 ### Lab connection
 Use `normalize_image`, `rgb_to_grayscale`, `resize_nearest` and `horizontal_flip` from `module15.image_ops`. Inspect shapes and value ranges after every operation. A transformation is correct only when its output shape, range and semantic meaning are understood.
 
+### Guided activity
+Create a 2×2 RGB array with four known colours. Print its shape, convert it to grayscale with `rgb_to_grayscale`, and normalise it. Record the output shape, minimum and maximum. Explain why the channel order and expected value range must be stated.
+
+### Knowledge check
+1. What does HWC mean? 2. Why is dividing every image by 255 not always valid? 3. What information can be lost when RGB is converted to grayscale?
+
+**Answer guidance:** HWC means height, width, channels; the source may already use reflectance units or a different range; colour differences are collapsed into one luminance value.
+
+### Apply and continue
+Use Notebook 43 to compare a synthetic image before and after resizing. Link the observed change to the capstone's image-quality and provenance checks.
+
 ## Lesson 02: Convolution and pooling
 
 ### Learning objectives
@@ -68,6 +79,17 @@ For the image patch \(\begin{bmatrix}1&2\\3&4\end{bmatrix}\) and an all-ones 2-b
 ### Lab connection
 `conv2d` provides a transparent single-filter cross-correlation and `max_pool2d` provides max pooling. Compare `valid` and `same` padding and calculate the expected output shape before running the function.
 
+### Guided activity
+By hand, apply the kernel `[[1,0],[0,-1]]` to the patch `[[2,3],[5,7]]`. Then calculate the output size for a 10×10 image, 3×3 kernel, stride 2 and valid padding.
+
+### Knowledge check
+1. Why is the operation in many libraries technically cross-correlation? 2. What does stride change? 3. What information can max pooling discard?
+
+**Answer guidance:** The kernel is not reversed; stride changes the sampling step and output size; max pooling can remove exact locations and smaller responses.
+
+### Apply and continue
+In Notebook 44, compare valid and same padding. Before running the cell, predict the output shape and then explain any difference.
+
 ## Lesson 03: CNN architectures and receptive fields
 
 ### Learning objectives
@@ -95,6 +117,17 @@ LeNet-style networks establish the convolution/pooling pattern. VGG-style stacks
 ### Worked example
 A 3-by-3 convolution followed by a 2-by-2 pooling operation with stride 2 has receptive field 4 and jump 2: convolution gives \(r=3,j=1\); pooling gives \(r=3+(2-1)1=4,j=2\). A later 3-by-3 convolution expands it to \(r=4+2(2)=8\).
 
+### Guided activity
+Calculate the parameter count for a 3×3 convolution with 8 input channels, 16 output channels and one bias per output channel. Then calculate the receptive field of two 3×3 stride-one layers.
+
+### Knowledge check
+1. Why does parameter sharing reduce parameters? 2. What does receptive field measure? 3. Does a deeper feature necessarily have a simple human-readable meaning?
+
+**Answer guidance:** The same kernel weights are reused at every position; receptive field is the input region that can influence one activation; learned features are not guaranteed to have a single interpretable meaning.
+
+### Apply and continue
+Draw a two-block CNN and label the channel count, spatial size and receptive field after each block.
+
 ## Lesson 04: Transfer learning and fine-tuning
 
 ### Learning objectives
@@ -111,6 +144,17 @@ Suppose a pretrained backbone has 20 million parameters and a new two-class head
 
 ### Practical workflow
 Record the pretrained model name, checkpoint version, source training data, licence, preprocessing, trainable layers, learning rates, random seed and split identifiers. Include the baseline trained from scratch when feasible. If the source checkpoint or its training-data terms are unclear, do not assume that redistribution or commercial use is permitted.
+
+### Guided activity
+Design a split for 500 images collected from five locations. State which locations belong to training, validation and test, and explain how you would prevent neighbouring tiles from crossing partitions.
+
+### Knowledge check
+1. What is frozen during feature extraction? 2. Why might a pretrained RGB model fail on multispectral imagery? 3. Which split should guide fine-tuning choices?
+
+**Answer guidance:** The backbone parameters are held fixed while a new head is trained; bands and preprocessing may differ from the checkpoint's inputs; validation data guide model and hyperparameter choices, while test data remain reserved.
+
+### Apply and continue
+Prepare a model-card note naming the checkpoint, licence, preprocessing, trainable layers, data split and known domain differences.
 
 ## Lesson 05: Image classification
 
@@ -129,3 +173,14 @@ Accuracy can conceal failures on rare classes. Report a confusion matrix, per-cl
 
 ### Worked example
 For logits \((2,1,0)\), subtracting the maximum gives \((0,-1,-2)\). The softmax denominator is \(1+e^{-1}+e^{-2}\approx1.503\). Probabilities are approximately \((0.665,0.245,0.090)\). If the true class is the second class, its loss is \(-\log(0.245)\approx1.407\).
+
+### Guided activity
+For logits (3,1,0), subtract the maximum, calculate the three exponentials approximately, normalise them and identify the predicted class. Then explain why accuracy alone can hide a rare-class failure.
+
+### Knowledge check
+1. When is softmax appropriate? 2. What does cross-entropy penalise? 3. Why report macro-F1 for imbalanced classes?
+
+**Answer guidance:** Softmax is used for mutually exclusive classes; cross-entropy penalises low probability assigned to the observed class; macro-F1 gives each class equal weight in the average.
+
+### Apply and continue
+In Notebook 45, interpret a confusion matrix by class. State which error type matters most for the stated review task and why.
