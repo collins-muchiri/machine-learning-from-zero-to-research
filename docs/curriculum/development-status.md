@@ -4,17 +4,17 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–12 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 143 sequenced lessons and 38 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests.
+**Published teaching packages:** Modules 00–14 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 165 sequenced lessons and 44 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests. Module 13 teaches causal inference and defensible treatment-effect estimation. Module 14 introduces neural network mathematics and a tested NumPy implementation.
 
 **Module 11 release:** Published through [pull request #19](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19), merged on 9 December 2026. The package includes ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams.
 
 **Module 12 release:** Merged to main through [pull request #21](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/21). The merge added ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities and regression tests.
 
-**Module 13 candidate:** A feature-branch package contains twelve lessons, worked examples, exercises and solutions, a synthetic programme-evaluation case study, assessment, capstone, references, three notebooks, causal estimators and diagnostic utilities with tests. Awaiting PR review and CI.
+**Module 13 release:** Published through [pull request #22](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22), merged on 10 December 2026. The package contains twelve lessons, worked examples, exercises and solutions, a synthetic programme-evaluation case study, assessment, capstone, references, three notebooks, causal estimators and diagnostic utilities with tests.
 
-**Module 14 candidate:** A feature-branch package contains ten lessons, worked examples, exercises and solutions, a synthetic XOR case study, assessment, capstone, references, three notebooks, a NumPy MLP with gradient inspection and tests. PyTorch is an optional local learning path, not a default CI dependency. Awaiting PR review and CI.
+**Module 14 release:** Published through [pull request #22](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22), merged on 10 December 2026. The package contains ten lessons, worked examples, exercises and solutions, a synthetic XOR case study, assessment, capstone, references, three notebooks, a NumPy MLP with gradient inspection and tests. PyTorch is an optional local learning path, not a default CI dependency.
 
-**Roadmap outlines only:** Modules 15–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments. Modules 13 and 14 are not included in published counts until release.
+**Roadmap outlines only:** Modules 15–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
 
 ## Module-by-module status
 
@@ -33,8 +33,8 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 10 | Advanced Statistical and Probabilistic Learning | Teaching package published | Twelve beginner-first lessons, three executed notebooks, worked derivations, Bayesian and likelihood utilities, calibration and conformal prediction, assessment, case study and capstone |
 | 11 | Advanced Optimisation | Teaching package published | Ten lesson guides, three notebooks, tested utilities, exercises, assessment, original diagrams and optimisation benchmarking capstone |
 | 12 | Feature Engineering and Representation Learning | Teaching package published | Ten lesson guides, three notebooks, tested preprocessing and representation utilities, synthetic case study, assessment and capstone; merged through PR #21 |
-| 13 | Causal Machine Learning | In review | Twelve lessons, three notebooks, estimators and diagnostics with tests, synthetic programme case study, assessment and capstone |
-| 14 | Neural Network Foundations | In review | Ten lessons, three notebooks, NumPy MLP and gradient checks, synthetic XOR case study, assessment and capstone |
+| 13 | Causal Machine Learning | Teaching package published | Twelve lessons, three notebooks, estimators and diagnostics with tests, synthetic programme case study, assessment and capstone; merged through PR #22 |
+| 14 | Neural Network Foundations | Teaching package published | Ten lessons, three notebooks, NumPy MLP and gradient checks, synthetic XOR case study, assessment and capstone; merged through PR #22 |
 | 15 | Computer Vision | Roadmap outline only | Build image-data lessons, vision labs, datasets, evaluation tasks and project |
 | 16 | Sequence Models and Natural Language Processing | Roadmap outline only | Build sequence and language lessons, text-processing labs, model comparisons and assessment |
 | 17 | Generative Modelling | Roadmap outline only | Build generative-model lessons, sampling experiments, evaluation labs and project |
@@ -51,6 +51,13 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 28 | Research Methodology and Scientific Writing | Roadmap outline only | Build research-design lessons, writing workshops, reproducibility templates and final dissertation-style project |
 
 ## Release evidence
+
+**Modules 13 and 14 release evidence:**
+
+- **Merge commit:** `4af68912fc0631b6e2250e33db45014cebdc7365`
+- **Pull request:** [#22: Implement Course 2 Modules 13 and 14](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22)
+- **Pull-request CI:** [run 48494602776](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48494602776) passed unit tests, Ruff, mypy, all 44 course notebooks, math lint, strict MkDocs build and responsive browser tests.
+- **GitHub Pages deployment:** [run 48495937284](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48495937284) completed successfully for the main-branch merge.
 
 Module 09 was merged to `main` on 7 December 2026, followed by Module 10.
 
@@ -80,4 +87,4 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
-Modules 13 and 14 are being delivered together on the feature branch named feat/modules-13-14-causal-neural-foundations. They will be proposed through a pull request. Do not mark either module as published until lessons, labs, solutions, assessment, capstone and automated checks meet the [teaching standard](../module-development-standard.md).
+Modules 13 and 14 are published through PR #22. Modules 15–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).

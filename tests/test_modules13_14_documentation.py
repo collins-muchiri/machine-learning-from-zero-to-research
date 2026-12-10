@@ -9,7 +9,7 @@ NOTEBOOKS = ROOT / "notebooks"
 
 
 def test_module_13_and_14_have_complete_teaching_packages():
-    """Each candidate module must include the full course document set."""
+    """Each published module must include the full course document set."""
     required = {
         "index.md", "lessons.md", "worked-examples.md",
         "exercises-solutions.md", "case-study.md", "assessment.md",
@@ -73,12 +73,22 @@ def test_neural_network_module_documents_its_synthetic_and_optional_framework_sc
     assert "deep-learning" in index
     assert "BCEWithLogitsLoss" in refs
 
-def test_homepage_reports_published_and_candidate_module_counts():
-    """Keep the landing page consistent with the release-status register."""
+def test_homepage_reports_published_module_counts_and_release_status():
+    """Keep the landing page consistent with the published curriculum registry."""
     home = (DOCS / "index.md").read_text(encoding="utf-8")
-    assert "<strong>13</strong><span>published modules</span>" in home
-    assert "<strong>143</strong><span>sequenced lessons</span>" in home
-    assert "<strong>38</strong><span>executable notebooks</span>" in home
-    assert "Module 13: Causal Machine Learning (in review)" in home
-    assert "Module 14: Neural Network Foundations (in review)" in home
-    assert "Module 12: Feature Engineering and Representation Learning (in review)" not in home
+    assert "<strong>15</strong><span>published modules</span>" in home
+    assert "<strong>165</strong><span>sequenced lessons</span>" in home
+    assert "<strong>44</strong><span>executable notebooks</span>" in home
+    assert "Module 13: Causal Machine Learning" in home
+    assert "Module 14: Neural Network Foundations" in home
+    assert "Module 13: Causal Machine Learning (in review)" not in home
+    assert "Module 14: Neural Network Foundations (in review)" not in home
+
+    status = (DOCS / "curriculum" / "development-status.md").read_text(encoding="utf-8")
+    assert "| 13 | Causal Machine Learning | Teaching package published |" in status
+    assert "| 14 | Neural Network Foundations | Teaching package published |" in status
+
+    for number in (13, 14):
+        index = (DOCS / f"module-{number}" / "index.md").read_text(encoding="utf-8")
+        assert "Teaching status:** Published." in index
+        assert "Teaching status:** In review." not in index
