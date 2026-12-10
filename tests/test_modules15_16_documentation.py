@@ -122,3 +122,42 @@ def test_modules_15_and_16_have_accessible_visual_workflow_diagrams() -> None:
         svg = asset.read_text(encoding="utf-8")
         assert 'role="img"' in svg and "<title" in svg and "<desc" in svg
         assert filename in index
+
+
+def test_deep_learning_roadmap_matches_published_modules_15_and_16() -> None:
+    roadmap = (DOCS / "curriculum" / "deep-learning.md").read_text(encoding="utf-8")
+    start15 = roadmap.index("## Module 15: Computer Vision")
+    start16 = roadmap.index("## Module 16: Sequence Models and Natural Language Processing")
+    start17 = roadmap.index("## Module 17: Generative Modelling")
+    module15 = roadmap[start15:start16]
+    module16 = roadmap[start16:start17]
+
+    for phrase in (
+        "Image representation, colour spaces and preprocessing",
+        "Convolution and pooling",
+        "CNN architectures and receptive fields",
+        "Transfer learning and fine-tuning",
+        "Image classification",
+        "Object detection",
+        "Semantic and instance segmentation",
+        "Data augmentation and robustness",
+        "Vision transformers",
+        "Evaluation, dataset shift and responsible image use",
+        "../module-15/index.md",
+    ):
+        assert phrase in module15
+
+    for phrase in (
+        "Text normalisation and tokenisation",
+        "Vocabulary construction, subwords and embeddings",
+        "Sequence representation and recurrent neural networks",
+        "Long short-term memory and gated recurrent units",
+        "Language modelling and next-token prediction",
+        "Attention mechanisms",
+        "Transformer architecture and positional information",
+        "Document classification and evaluation",
+        "Information retrieval and semantic search",
+        "Responsible language systems",
+        "../module-16/index.md",
+    ):
+        assert phrase in module16
