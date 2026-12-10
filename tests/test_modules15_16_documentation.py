@@ -52,3 +52,15 @@ def test_published_curriculum_counts_and_status_are_current() -> None:
     for module in (15, 16):
         module_index = (DOCS / f"module-{module}" / "index.md").read_text(encoding="utf-8")
         assert "Teaching status:** Published." in module_index
+
+
+def test_modules_15_and_16_are_nested_under_deep_learning_navigation() -> None:
+    config = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    start = config.index("      - Deep learning (Modules 14–20):")
+    end = config.index("      - Future curriculum outlines:", start)
+    deep_learning = config[start:end]
+
+    for module in (15, 16):
+        assert f"          - Module {module}:" in deep_learning
+        assert config.count(f"module-{module}/index.md") == 1
+        assert f"\n  - Module {module}:" not in config
