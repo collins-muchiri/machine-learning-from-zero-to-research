@@ -245,7 +245,7 @@ nav:
   - Mathematics:
       - Mathematics roadmap: mathematics/README.md
 
-  - Module 15: Computer Vision:
+  - Module 15:
       - Overview: module-15/index.md
       - Lessons 01–05: module-15/lessons-01-05.md
       - Lessons 06–10: module-15/lessons-06-10.md
@@ -255,7 +255,7 @@ nav:
       - Assessment: module-15/assessment.md
       - Capstone: module-15/project.md
       - References: module-15/references.md
-  - Module 16: Sequence Models and NLP:
+  - Module 16:
       - Overview: module-16/index.md
       - Lessons 01–05: module-16/lessons-01-05.md
       - Lessons 06–10: module-16/lessons-06-10.md
