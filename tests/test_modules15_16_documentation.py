@@ -53,6 +53,7 @@ def test_published_curriculum_counts_and_status_are_current() -> None:
         module_index = (DOCS / f"module-{module}" / "index.md").read_text(encoding="utf-8")
         assert "Teaching status:** Published." in module_index
 
+
 def test_modules_15_and_16_are_nested_under_deep_learning_navigation() -> None:
     config = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
     start = config.index("      - Deep learning (Modules 14–20):")
