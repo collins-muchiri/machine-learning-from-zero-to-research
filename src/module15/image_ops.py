@@ -92,10 +92,10 @@ def conv2d(image: object, kernel: object, *, stride: int = 1, padding: str = "va
         total_w = max((target_w - 1) * stride + kw - x.shape[1], 0)
         top, left = total_h // 2, total_w // 2
         bottom, right = total_h - top, total_w - left
-        pad = ((top, bottom), (left, right))
+        pad_width: list[tuple[int, int]] = [(top, bottom), (left, right)]
         if x.ndim == 3:
-            pad += ((0, 0),)
-        x = np.pad(x, pad, mode="constant")
+            pad_width.append((0, 0))
+        x = np.pad(x, pad_width, mode="constant")
     out_h = (x.shape[0] - kh) // stride + 1
     out_w = (x.shape[1] - kw) // stride + 1
     if out_h <= 0 or out_w <= 0:

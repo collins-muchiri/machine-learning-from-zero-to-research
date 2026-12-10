@@ -53,8 +53,8 @@ def mean_iou(y_true: object, y_pred: object, *, n_classes: int, ignore_empty: bo
         raise ValueError("segmentation labels must be integers")
     if np.any(true < 0) or np.any(pred < 0) or np.any(true >= n_classes) or np.any(pred >= n_classes):
         raise ValueError("segmentation labels must be in [0, n_classes)")
-    confusion = np.bincount(n_classes * true.ravel() + pred.ravel(), minlength=n_classes**2)
-    confusion = confusion.reshape(n_classes, n_classes)
+    confusion_flat = np.bincount(n_classes * true.ravel() + pred.ravel(), minlength=n_classes**2)
+    confusion = confusion_flat.reshape(n_classes, n_classes)
     intersection = np.diag(confusion).astype(float)
     union = confusion.sum(axis=0) + confusion.sum(axis=1) - intersection
     present = union > 0
