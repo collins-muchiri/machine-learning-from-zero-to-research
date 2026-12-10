@@ -66,7 +66,7 @@ You should be comfortable with Python functions, NumPy indexing and matrix multi
 
 ## Reusable Python package
 
-The tested src/module14 package provides a reproducible XOR data generator and a NumPy MLP with one hidden layer, ReLU or tanh activation, sigmoid binary output, stable binary cross-entropy, mini-batch SGD or Adam, L2 penalty, training history, probability predictions and a gradient-inspection method.
+The tested src/module14 package provides a reproducible XOR data generator and a NumPy MLP with one hidden layer, ReLU or tanh activation, sigmoid binary output, stable binary cross-entropy, mini-batch SGD or Adam, L2 penalty, training history with optional validation loss and accuracy, single-row inference, probability predictions and a gradient-inspection method.
 
 The implementation is deliberately small and educational. It is not a replacement for a production framework, GPU kernels, automatic differentiation or comprehensive experiment management.
 

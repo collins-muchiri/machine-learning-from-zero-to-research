@@ -10,13 +10,13 @@ def _features(values: object) -> FloatArray:
         x = np.asarray(values, dtype=float)
     except (TypeError, ValueError) as exc:
         raise ValueError("X must be numeric") from exc
-    if x.ndim != 2 or x.shape[0] < 2 or x.shape[1] < 1:
-        raise ValueError("X must be 2D with at least two rows and one feature")
+    if x.ndim != 2 or x.shape[0] < 1 or x.shape[1] < 1:
+        raise ValueError("X must be 2D with at least one row and one feature")
     if not np.isfinite(x).all():
         raise ValueError("X must contain only finite values")
     return np.array(x, dtype=float, copy=True)
 
-def _labels(values: object, n: int) -> FloatArray:
+def _labels(values: object, n: int, *, require_both_classes: bool = False) -> FloatArray:
     """Validate a one-dimensional vector containing both binary classes."""
     try:
         y = np.asarray(values, dtype=float)
@@ -24,8 +24,8 @@ def _labels(values: object, n: int) -> FloatArray:
         raise ValueError("y must be numeric binary labels") from exc
     if y.ndim != 1 or y.size != n or not np.isfinite(y).all() or not np.isin(y, [0.0, 1.0]).all():
         raise ValueError("y must be a finite 1D vector of 0/1 labels matching X")
-    if np.unique(y).size != 2:
-        raise ValueError("y must contain both binary classes")
+    if require_both_classes and np.unique(y).size != 2:
+        raise ValueError("training y must contain both binary classes")
     return np.array(y, dtype=float, copy=True)
 
 def _sigmoid(z: FloatArray) -> FloatArray:
@@ -116,10 +116,25 @@ class NumpyMLP:
             raise ValueError("X has a different number of features from the fitted network")
         return self._loss_gradients(x, labels)
 
-    def fit(self, X: object, y: object) -> "NumpyMLP":
-        """Fit shuffled mini-batches and retain loss and accuracy by epoch."""
+    def fit(
+        self,
+        X: object,
+        y: object,
+        *,
+        validation_data: tuple[object, object] | None = None,
+    ) -> "NumpyMLP":
+        """Fit mini-batches and optionally record validation loss and accuracy."""
         x = _features(X)
-        labels = _labels(y, x.shape[0])
+        labels = _labels(y, x.shape[0], require_both_classes=True)
+        val_x: FloatArray | None = None
+        val_y: FloatArray | None = None
+        if validation_data is not None:
+            if not isinstance(validation_data, tuple) or len(validation_data) != 2:
+                raise ValueError("validation_data must be a (X_validation, y_validation) tuple")
+            val_x = _features(validation_data[0])
+            val_y = _labels(validation_data[1], val_x.shape[0])
+            if val_x.shape[1] != x.shape[1]:
+                raise ValueError("validation data must have the same number of features as X")
         rng = np.random.default_rng(self.random_state)
         scale1 = np.sqrt(2.0 / x.shape[1]) if self.activation == "relu" else np.sqrt(2.0 / (x.shape[1] + self.hidden_units))
         scale2 = np.sqrt(2.0 / (self.hidden_units + 1))
@@ -133,6 +148,7 @@ class NumpyMLP:
         first = [np.zeros_like(p) for p in params]
         second = [np.zeros_like(p) for p in params]
         step, losses, accuracies = 0, [], []
+        val_losses, val_accuracies = [], []
         for _ in range(self.epochs):
             order = rng.permutation(x.shape[0])
             for start in range(0, x.shape[0], self.batch_size):
@@ -153,7 +169,15 @@ class NumpyMLP:
             pred = self._forward(x)[3].ravel() >= 0.5
             losses.append(epoch_loss)
             accuracies.append(float(np.mean(pred == labels)))
+            if val_x is not None and val_y is not None:
+                val_loss, _ = self._loss_gradients(val_x, val_y)
+                val_pred = self._forward(val_x)[3].ravel() >= 0.5
+                val_losses.append(val_loss)
+                val_accuracies.append(float(np.mean(val_pred == val_y)))
         self.history_ = {"loss": np.asarray(losses), "accuracy": np.asarray(accuracies)}
+        if validation_data is not None:
+            self.history_["val_loss"] = np.asarray(val_losses)
+            self.history_["val_accuracy"] = np.asarray(val_accuracies)
         return self
 
     def predict_proba(self, X: object) -> FloatArray:
