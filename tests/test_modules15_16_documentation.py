@@ -64,3 +64,60 @@ def test_modules_15_and_16_are_nested_under_deep_learning_navigation() -> None:
         assert f"          - Module {module}:" in deep_learning
         assert config.count(f"module-{module}/index.md") == 1
         assert f"\n  - Module {module}:" not in config
+
+
+def _module_lesson_files(module_number: int) -> tuple[Path, Path]:
+    module = DOCS / f"module-{module_number}"
+    return module / "lessons-01-05.md", module / "lessons-06-10.md"
+
+
+def test_modules_15_and_16_follow_module14_lesson_instructional_sequence() -> None:
+    for module_number in (15, 16):
+        lesson_files = _module_lesson_files(module_number)
+        for lesson_file in lesson_files:
+            content = lesson_file.read_text(encoding="utf-8")
+            headings = list(re.finditer(r"^## Lesson \d{2}:", content, re.MULTILINE))
+            assert len(headings) == 5, f"{lesson_file} should contain five lessons"
+            for index, heading in enumerate(headings):
+                end = headings[index + 1].start() if index + 1 < len(headings) else len(content)
+                section = content[heading.start():end]
+                for required in (
+                    "### Learning objectives",
+                    "### Worked example",
+                    "### Guided activity",
+                    "### Knowledge check",
+                    "**Answer guidance:**",
+                ):
+                    assert required in section, (
+                        f"Module {module_number}, lesson {index + 1} is missing {required}"
+                    )
+
+
+def test_modules_15_and_16_have_matching_assessment_case_study_and_source_map_components() -> None:
+    for module_number in (15, 16):
+        module = DOCS / f"module-{module_number}"
+        assessment = (module / "assessment.md").read_text(encoding="utf-8")
+        case_study = (module / "case-study.md").read_text(encoding="utf-8")
+        references = (module / "references.md").read_text(encoding="utf-8")
+        project = (module / "project.md").read_text(encoding="utf-8")
+        for phrase in ("Assessment structure", "Knowledge assessment: 25 points", "Practical implementation: 40 points", "Capstone: 30 points", "Non-compensable errors", "Feedback guidance"):
+            assert phrase in assessment
+        for phrase in ("Scenario", "Investigation questions", "Required deliverables", "Responsible use"):
+            assert phrase in case_study
+        assert "Lesson-to-source map" in references
+        assert "Acceptance criteria" in project
+        assert "Suggested submission" in project
+
+
+def test_modules_15_and_16_have_accessible_visual_workflow_diagrams() -> None:
+    expected = {
+        15: "module-15-vision-workflow.svg",
+        16: "module-16-language-workflow.svg",
+    }
+    for module_number, filename in expected.items():
+        asset = DOCS / "assets" / "learning" / filename
+        index = (DOCS / f"module-{module_number}" / "index.md").read_text(encoding="utf-8")
+        assert asset.is_file()
+        svg = asset.read_text(encoding="utf-8")
+        assert 'role="img"' in svg and "<title" in svg and "<desc" in svg
+        assert filename in index
