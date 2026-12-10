@@ -158,3 +158,8 @@ If an explanation uses a term before defining it, pause and consult the earlier 
 - If a model result is surprising, check the data, assumptions, preprocessing and evaluation design before blaming the algorithm.
 
 Use the [study guide](study-guide.md), [visual learning gallery](visual-learning-gallery.md) and each module's worked-example and solution pages as companions, not replacements for the lesson itself.
+
+
+## Continuing into deep learning
+
+After Module 14, study [Module 15: Computer Vision](module-15/index.md) and [Module 16: Sequence Models and NLP](module-16/index.md) when their review release is published. Use their NumPy-first notebooks before adding optional GPU frameworks.

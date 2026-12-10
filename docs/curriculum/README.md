@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–14 have published teaching packages. Modules 15–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–14 have published teaching packages. Modules 15 and 16 are in review. Modules 17–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -94,3 +94,9 @@ The roadmap contains 29 modules across six stages. **Modules 00–14 have publis
 ## Standard module deliverables
 
 Full modules include objectives, prerequisite guidance, sequenced lessons, mathematics and visual explanations, annotated implementations, practical labs, knowledge checks, assessment criteria, case studies and further reading.
+
+
+## Modules 15 and 16 under review
+
+- [Module 15: Computer Vision](../module-15/index.md): ten lessons, three practical notebooks, tested NumPy image operations, worked metrics, assessment, case study and capstone.
+- [Module 16: Sequence Models and NLP](../module-16/index.md): ten lessons, three practical notebooks, tested sequence and attention utilities, worked examples, retrieval case study and capstone.

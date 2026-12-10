@@ -37,9 +37,24 @@ jobs:
           PYTHONPATH: src
         run: python -m pytest -q
       - name: Lint probabilistic utilities and regression tests
-        run: ruff check src/module10/probabilistic.py tests/test_module10_probabilistic.py src/module11 tests/test_module11_*.py src/module12 tests/test_module12_*.py src/module13 tests/test_module13_*.py src/module14 tests/test_module14_*.py tests/test_responsive_site.py
+        run: ruff check src/module10/probabilistic.py tests/test_module10_probabilistic.py src/module11 tests/test_module11_*.py src/module12 tests/test_module12_*.py src/module13 tests/test_module13_*.py src/module14 tests/test_module14_*.py src/module15 src/module16 tests/test_module15.py tests/test_module16.py tests/test_modules15_16_documentation.py tests/test_responsive_site.py
       - name: Type-check probabilistic utilities
-        run: mypy src/module10/probabilistic.py src/module11 src/module12 src/module13 src/module14
+        run: mypy src/module10/probabilistic.py src/module11 src/module12 src/module13 src/module14 src/module15 src/module16
+      - name: Execute Modules 15 and 16 notebooks
+        env:
+          PYTHONPATH: ${{ github.workspace }}/src
+        run: |
+          mkdir -p /tmp/module-15-16-executed
+          for notebook in \
+            notebooks/43_image_arrays_and_preprocessing.ipynb \
+            notebooks/44_convolution_pooling_and_patches.ipynb \
+            notebooks/45_vision_metrics_and_robustness.ipynb \
+            notebooks/46_text_preprocessing_and_vectorisation.ipynb \
+            notebooks/47_recurrent_networks_and_attention.ipynb \
+            notebooks/48_document_retrieval_capstone.ipynb
+          do
+            jupyter nbconvert --to notebook --execute "$notebook" --output-dir /tmp/module-15-16-executed
+          done
       - name: Execute all course notebooks
         env:
           PYTHONPATH: ${{ github.workspace }}/src

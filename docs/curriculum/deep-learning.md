@@ -1,6 +1,6 @@
 # Stage 3: Deep learning and modern model families
 
-> **Teaching status:** Module 14 has a published teaching package. Modules 15–20 remain curriculum outlines. See the [development status](development-status.md).
+> **Teaching status:** Modules 14–16 are in the active teaching-package release sequence. Modules 17–20 remain curriculum outlines. See the [development status](development-status.md).
 
 This stage moves from neural network fundamentals to specialist architectures. Learners should focus on the relationship between data, architecture, objective, optimisation, evaluation and computational cost.
 
@@ -136,3 +136,9 @@ This stage moves from neural network fundamentals to specialist architectures. L
 ## Stage 3 integrated project: Specialist model study
 
 Choose one specialist domain. Define a baseline, justify the architecture, document data permissions, run controlled experiments, compare relevant metrics, analyse failure cases and publish a reproducible technical report.
+
+
+## Teaching packages under review
+
+- **Module 15: Computer Vision:** ten lessons, three notebooks, tested NumPy image operations, detection and segmentation metrics, case study, assessment and satellite-imagery capstone.
+- **Module 16: Sequence Models and NLP:** ten lessons, three notebooks, tested tokenisation, sequence utilities, TF-IDF retrieval, scaled attention, positional encoding and an inspectable RNN, with a document-retrieval capstone.

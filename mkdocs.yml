@@ -245,6 +245,27 @@ nav:
   - Mathematics:
       - Mathematics roadmap: mathematics/README.md
 
+  - Module 15:
+      - Overview: module-15/index.md
+      - Lessons 01–05: module-15/lessons-01-05.md
+      - Lessons 06–10: module-15/lessons-06-10.md
+      - Worked examples: module-15/worked-examples.md
+      - Exercises and solutions: module-15/exercises-solutions.md
+      - Case study: module-15/case-study.md
+      - Assessment: module-15/assessment.md
+      - Capstone: module-15/project.md
+      - References: module-15/references.md
+  - Module 16:
+      - Overview: module-16/index.md
+      - Lessons 01–05: module-16/lessons-01-05.md
+      - Lessons 06–10: module-16/lessons-06-10.md
+      - Worked examples: module-16/worked-examples.md
+      - Exercises and solutions: module-16/exercises-solutions.md
+      - Case study: module-16/case-study.md
+      - Assessment: module-16/assessment.md
+      - Capstone: module-16/project.md
+      - References: module-16/references.md
+
 extra:
   social:
     - icon: fontawesome/brands/github
