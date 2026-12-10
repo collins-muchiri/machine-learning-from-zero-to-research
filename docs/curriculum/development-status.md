@@ -4,7 +4,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–14 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 165 sequenced lessons and 44 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests. Module 13 teaches causal inference and defensible treatment-effect estimation. Module 14 introduces neural network mathematics and a tested NumPy implementation.
+**Published teaching packages:** Modules 00–16 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 185 sequenced lessons and 50 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests. Module 13 teaches causal inference and defensible treatment-effect estimation. Module 14 introduces neural network mathematics and a tested NumPy implementation.
 
 **Module 11 release:** Published through [pull request #19](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19), merged on 9 December 2026. The package includes ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams.
 
@@ -14,7 +14,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 **Module 14 release:** Published through [pull request #22](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22), merged on 10 December 2026. The package contains ten lessons, worked examples, exercises and solutions, a synthetic XOR case study, assessment, capstone, references, three notebooks, a NumPy MLP with gradient inspection and tests. PyTorch is an optional local learning path, not a default CI dependency.
 
-**Roadmap outlines only:** Modules 15–16 are in review; Modules 17–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
+**Roadmap outlines only:** Modules 17–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
 
 ## Module-by-module status
 
@@ -52,6 +52,13 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Release evidence
 
+**Modules 15 and 16 release evidence:**
+
+- **Merge commit:** `e79de7b793a537fbacd8a639480b1ec2baafac48`
+- **Pull request:** [#24: Add Course 2 Modules 15 and 16](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/24)
+- **Pull-request CI:** [run 48522536563](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48522536563) passed unit tests, Ruff, mypy, all six new notebooks, the full course notebook suite, math checks, strict MkDocs and responsive browser tests.
+
+
 **Modules 13 and 14 release evidence:**
 
 - **Merge commit:** `4af68912fc0631b6e2250e33db45014cebdc7365`
@@ -87,12 +94,12 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
-Modules 13 and 14 are published through PR #22. Modules 15–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
+Modules 13 and 14 were published through PR #22. Modules 15 and 16 were published through PR #24. Modules 17–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
 
 
-## Modules 15 and 16 review status
+## Modules 15 and 16 release
 
-The complete draft teaching packages are available at [Module 15](../module-15/index.md) and [Module 16](../module-16/index.md). Each includes ten lessons, three notebooks, reusable NumPy utilities, tests, worked examples, exercises and solutions, a case study, assessment and a portfolio capstone. The six new notebooks are included in the course notebook-execution workflow. Published totals remain unchanged until review and Pages deployment have completed.
+The published teaching packages are available at [Module 15](../module-15/index.md) and [Module 16](../module-16/index.md). Each includes ten lessons, three executable notebooks, reusable NumPy utilities, automated tests, worked examples, exercises and solutions, a case study, an assessment and a portfolio capstone. All six notebooks executed successfully in CI, alongside the existing course notebooks. Strict MkDocs and responsive browser checks passed.
 
-| 15 | Computer Vision | Teaching package under review | Ten lessons, three notebooks, image operations and metrics, case study, assessment and capstone |
-| 16 | Sequence Models and Natural Language Processing | Teaching package under review | Ten lessons, three notebooks, tokenisation, TF-IDF retrieval, attention and RNN utilities, assessment and capstone |
+| 15 | Computer Vision | Teaching package published | Ten lessons, three notebooks, image operations and metrics, case study, assessment and capstone |
+| 16 | Sequence Models and Natural Language Processing | Teaching package published | Ten lessons, three notebooks, tokenisation, TF-IDF retrieval, attention and RNN utilities, assessment and capstone |

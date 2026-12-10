@@ -1,6 +1,6 @@
 # Module 15: Computer Vision
 
-> **Teaching status:** Complete teaching package proposed for review. This module follows Module 14 and uses CPU-runnable NumPy-first labs.
+> **Teaching status:** Published. This module follows Module 14 and uses CPU-runnable NumPy-first labs.
 
 ## At a glance
 

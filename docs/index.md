@@ -13,14 +13,14 @@
 </div>
 
 <div class="course-stats">
-<div><strong>15</strong><span>published modules</span></div>
-<div><strong>165</strong><span>sequenced lessons</span></div>
-<div><strong>44</strong><span>executable notebooks</span></div>
+<div><strong>17</strong><span>published modules</span></div>
+<div><strong>185</strong><span>sequenced lessons</span></div>
+<div><strong>50</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
 
-**Course status:** Modules 00–14 have published teaching packages. Modules 15–28 remain curriculum roadmaps, not completed teaching modules yet. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–16 have published teaching packages. Modules 17–28 remain curriculum roadmaps. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -175,6 +175,7 @@ New to the field? Begin with [Module 00](module-00/index.md), continue to [Pytho
 **Principle:** A model is not successful merely because it runs. It must be evaluated against a meaningful problem, tested with appropriate evidence and documented honestly.
 
 
-## Modules under review
+## Latest published specialist modules
 
-The next two Stage 3 teaching packages are being reviewed: [Module 15: Computer Vision](module-15/index.md) and [Module 16: Sequence Models and NLP](module-16/index.md). Their content is not counted in the published totals until the full validation and release process is complete.
+- [Module 15: Computer Vision](module-15/index.md) covers image representation, CNNs, transfer learning, classification, detection, segmentation, vision transformers and responsible image evaluation.
+- [Module 16: Sequence Models and NLP](module-16/index.md) covers tokenisation, embeddings, recurrent networks, attention, transformers, language modelling, document classification and semantic search.

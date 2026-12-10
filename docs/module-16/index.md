@@ -1,6 +1,6 @@
 # Module 16: Sequence Models and Natural Language Processing
 
-> **Teaching status:** Complete teaching package proposed for review. The required core uses NumPy and deterministic synthetic text; framework-specific training is an optional extension.
+> **Teaching status:** Published. The required core uses NumPy and deterministic synthetic text; framework-specific training is an optional extension.
 
 ## At a glance
 

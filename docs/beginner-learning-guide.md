@@ -24,7 +24,7 @@ Study the published modules in this order. Each module prepares you for the next
 | 14 | [13. Causal Machine Learning](module-13/index.md) | How to distinguish association from causal effects and evaluate interventions carefully |
 | 15 | [14. Neural Network Foundations](module-14/index.md) | How neurons, layers and backpropagation combine to learn nonlinear patterns |
 
-Modules 15–28 remain future curriculum outlines. Check the [development status](curriculum/development-status.md) before moving beyond Module 14.
+Modules 17–28 remain future curriculum outlines. Check the [development status](curriculum/development-status.md) before moving beyond Module 16.
 
 ## How to read a mathematical expression
 
@@ -162,4 +162,4 @@ Use the [study guide](study-guide.md), [visual learning gallery](visual-learning
 
 ## Continuing into deep learning
 
-After Module 14, study [Module 15: Computer Vision](module-15/index.md) and [Module 16: Sequence Models and NLP](module-16/index.md) when their review release is published. Use their NumPy-first notebooks before adding optional GPU frameworks.
+After Module 14, continue with [Module 15: Computer Vision](module-15/index.md) and [Module 16: Sequence Models and NLP](module-16/index.md). Begin with their NumPy-first notebooks before adding optional GPU frameworks.

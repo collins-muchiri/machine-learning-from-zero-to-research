@@ -33,3 +33,22 @@ def test_module_16_has_ten_lessons_and_all_support_pages() -> None:
 def test_six_new_notebooks_are_registered_as_files() -> None:
     for number in range(43, 49):
         assert list((ROOT / "notebooks").glob(f"{number}_*.ipynb"))
+
+
+
+def test_published_curriculum_counts_and_status_are_current() -> None:
+    homepage = (DOCS / "index.md").read_text(encoding="utf-8")
+    development = (DOCS / "curriculum" / "development-status.md").read_text(encoding="utf-8")
+    for expected in (
+        "<strong>17</strong><span>published modules",
+        "<strong>185</strong><span>sequenced lessons",
+        "<strong>50</strong><span>executable notebooks",
+    ):
+        assert expected in homepage
+    assert "Modules 00–16 have published teaching packages" in homepage
+    assert "185 sequenced lessons and 50 executable course notebooks" in development
+    assert "| 15 | Computer Vision | Teaching package published |" in development
+    assert "| 16 | Sequence Models and Natural Language Processing | Teaching package published |" in development
+    for module in (15, 16):
+        module_index = (DOCS / f"module-{module}" / "index.md").read_text(encoding="utf-8")
+        assert "Teaching status:** Published." in module_index

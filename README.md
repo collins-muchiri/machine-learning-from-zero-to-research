@@ -9,7 +9,7 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–14 have published teaching packages. Modules 15 and 16 are under review, and Modules 17–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–16 have published teaching packages. Modules 17–28 remain curriculum outlines.
 
 This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The published sequence now includes [Module 12: Feature Engineering and Representation Learning](docs/module-12/index.md), [Module 13: Causal Machine Learning](docs/module-13/index.md) and [Module 14: Neural Network Foundations](docs/module-14/index.md).
 
@@ -35,7 +35,7 @@ The published learning sequence includes [Module 07: Model Evaluation and Valida
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The fifteen published teaching packages (Modules 00–14), with Modules 15 and 16 currently under review cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning, advanced optimisation, feature engineering, causal machine learning and neural network foundations. Modules 15–28 remain curriculum outlines.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The seventeen published teaching packages (Modules 00–16) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, classical machine learning, causal inference, neural network foundations, computer vision, sequence models and natural language processing. Modules 17–28 remain curriculum outlines.
 
 ## How learning works
 
