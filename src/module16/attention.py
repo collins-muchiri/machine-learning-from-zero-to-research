@@ -53,6 +53,6 @@ def sinusoidal_position_encoding(sequence_length: int, embedding_dim: int) -> Fl
 
 def causal_attention_mask(sequence_length: int) -> NDArray[np.bool_]:
     """Return a lower-triangular mask: position t may attend to positions <= t."""
-    if isinstance(sequence_length, bool) or not instance(sequence_length, int) or sequence_length < 1:
+    if isinstance(sequence_length, bool) or not isinstance(sequence_length, int) or sequence_length < 1:
         raise ValueError("sequence_length must be a positive integer")
     return np.tril(np.ones((sequence_length, sequence_length), dtype=bool))
