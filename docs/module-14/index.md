@@ -72,7 +72,7 @@ The implementation is deliberately small and educational. It is not a replacemen
 
 ## Framework choice
 
-The core package and all three notebooks run with the repository's existing NumPy and scikit-learn environment. PyTorch is an optional framework pathway. Install the deep-learning extra described in [the setup notes](references.md#framework-documentation) only when you intend to run the optional PyTorch cells. CI does not download or install PyTorch, so the optional section is skipped when the package is absent.
+The core package and all three notebooks run with the repository's existing NumPy and scikit-learn environment. PyTorch is an optional framework pathway. Install the deep-learning extra described in [the setup notes](references.md#framework-documentation-and-optional-setup) only when you intend to run the optional PyTorch cells. CI does not download or install PyTorch, so the optional section is skipped when the package is absent.
 
 ## Assessment overview
 

@@ -36,9 +36,9 @@ Core notebooks use deterministic synthetic images. They teach the operations and
 
 | Notebook | Focus |
 |---|---|
-| [43: Image arrays and preprocessing](../../notebooks/43_image_arrays_and_preprocessing.ipynb) | Image shapes, RGB-to-grayscale, scaling, resizing and synthetic image inspection |
-| [44: Convolution, pooling and patches](../../notebooks/44_convolution_pooling_and_patches.ipynb) | Filter responses, padding, stride, pooling, receptive fields and ViT patch tokens |
-| [45: Vision metrics and robustness](../../notebooks/45_vision_metrics_and_robustness.ipynb) | Classification baseline, box IoU, mask IoU, mean IoU and controlled corruption |
+| [43: Image arrays and preprocessing](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/43_image_arrays_and_preprocessing.ipynb) | Image shapes, RGB-to-grayscale, scaling, resizing and synthetic image inspection |
+| [44: Convolution, pooling and patches](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/44_convolution_pooling_and_patches.ipynb) | Filter responses, padding, stride, pooling, receptive fields and ViT patch tokens |
+| [45: Vision metrics and robustness](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/45_vision_metrics_and_robustness.ipynb) | Classification baseline, box IoU, mask IoU, mean IoU and controlled corruption |
 
 ## Learning resources
 

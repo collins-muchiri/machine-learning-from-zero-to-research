@@ -36,9 +36,9 @@ All starter corpus examples are invented for teaching and do not represent real 
 
 ## Practical notebooks
 
-- [46: Text preprocessing and vectorisation](../../notebooks/46_text_preprocessing_and_vectorisation.ipynb)
-- [47: Recurrent networks and attention](../../notebooks/47_recurrent_networks_and_attention.ipynb)
-- [48: Document retrieval capstone](../../notebooks/48_document_retrieval_capstone.ipynb)
+- [46: Text preprocessing and vectorisation](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/46_text_preprocessing_and_vectorisation.ipynb)
+- [47: Recurrent networks and attention](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/47_recurrent_networks_and_attention.ipynb)
+- [48: Document retrieval capstone](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/48_document_retrieval_capstone.ipynb)
 
 ## Learning resources
 
