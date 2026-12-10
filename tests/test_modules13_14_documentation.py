@@ -72,3 +72,13 @@ def test_neural_network_module_documents_its_synthetic_and_optional_framework_sc
     assert "synthetic" in index.lower()
     assert "deep-learning" in index
     assert "BCEWithLogitsLoss" in refs
+
+def test_homepage_reports_published_and_candidate_module_counts():
+    """Keep the landing page consistent with the release-status register."""
+    home = (DOCS / "index.md").read_text(encoding="utf-8")
+    assert "<strong>13</strong><span>published modules</span>" in home
+    assert "<strong>143</strong><span>sequenced lessons</span>" in home
+    assert "<strong>38</strong><span>executable notebooks</span>" in home
+    assert "Module 13: Causal Machine Learning (in review)" in home
+    assert "Module 14: Neural Network Foundations (in review)" in home
+    assert "Module 12: Feature Engineering and Representation Learning (in review)" not in home
