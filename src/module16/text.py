@@ -125,8 +125,18 @@ def search_documents(query: str, documents: list[str] | tuple[str, ...], *, top_
         raise ValueError("top_k must be a positive integer")
     if not documents:
         return []
-    corpus_matrix, _, _ = tfidf_matrix(list(documents) + [query])
-    doc_matrix, query_vector = corpus_matrix[:-1], corpus_matrix[-1]
+    # Fit term weights on the indexed corpus only. The query must not
+    # change document-frequency statistics for the documents being ranked.
+    doc_matrix, vocabulary, idf = tfidf_matrix(list(documents))
+    query_counts = Counter(tokenize(query))
+    query_vector = np.zeros(len(vocabulary), dtype=float)
+    for token, count in query_counts.items():
+        column = vocabulary.get(token)
+        if column is not None:
+            query_vector[column] = count * idf[column]
+    query_norm = np.linalg.norm(query_vector)
+    if query_norm > 0.0:
+        query_vector /= query_norm
     scores = cosine_similarity(query_vector, doc_matrix)
     order = np.argsort(-scores, kind="stable")[:top_k]
     return [(int(index), float(scores[index])) for index in order]

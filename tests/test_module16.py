@@ -24,11 +24,13 @@ def test_padding_returns_mask_and_handles_empty_sequences():
     assert empty.shape == (1, 1) and empty_mask.sum() == 0
 
 
-def test_tfidf_and_semantic_search_rank_relevant_document():
+def test_tfidf_and_lexical_search_rank_relevant_document():
     documents = ["rainfall and river flooding", "urban bus transport", "drought and crop stress"]
     matrix, vocabulary, idf = tfidf_matrix(documents)
     assert matrix.shape == (3, len(vocabulary))
     assert idf.shape == (len(vocabulary),)
+    similarities = cosine_similarity(np.array([1.0, 0.0]), np.array([[1.0, 0.0], [0.0, 1.0]]))
+    np.testing.assert_allclose(similarities, [1.0, 0.0])
     ranking = search_documents("river flooding", documents, top_k=2)
     assert ranking[0][0] == 0
     assert ranking[0][1] > ranking[1][1]
