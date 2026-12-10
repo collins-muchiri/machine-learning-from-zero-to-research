@@ -88,7 +88,7 @@ def test_homepage_reports_published_module_counts_and_release_status():
     assert "| 13 | Causal Machine Learning | Teaching package published |" in status
     assert "| 14 | Neural Network Foundations | Teaching package published |" in status
 
-    for number in (13, 14):
+    for number in (12, 13, 14):
         index = (DOCS / f"module-{number}" / "index.md").read_text(encoding="utf-8")
         assert "Teaching status:** Published." in index
         assert "Teaching status:** In review." not in index
