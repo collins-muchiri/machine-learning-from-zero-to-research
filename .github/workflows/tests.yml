@@ -53,7 +53,7 @@ jobs:
             notebooks/47_recurrent_networks_and_attention.ipynb \
             notebooks/48_document_retrieval_capstone.ipynb
           do
-            PYTHONPATH=src jupyter nbconvert --to notebook --execute "$notebook" --output-dir /tmp/module-15-16-executed
+            jupyter nbconvert --to notebook --execute "$notebook" --output-dir /tmp/module-15-16-executed
           done
       - name: Execute all course notebooks
         env:
