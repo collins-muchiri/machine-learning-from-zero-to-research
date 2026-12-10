@@ -1,28 +1,62 @@
-# Module 15 portfolio capstone: Image classification with a robustness audit
+# Module 15 capstone: A reproducible image-classification study
 
-Build a reproducible study comparing a transparent baseline with a CNN or suitable pretrained image encoder. Analyse class-wise errors and test one plausible robustness condition. Demonstrate a defensible process, not merely a high score.
+## Project brief
 
-## Data requirements
-
-Use synthetic starter data for the required notebooks. For an extension, select an openly usable dataset or source imagery with documented terms. Copernicus Sentinel data are available under the [Sentinel data legal notice](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice). Check rights for labels, derived data and additional materials separately. Do not commit large, restricted or personally identifying imagery.
+Build and evaluate a reproducible image workflow that compares a transparent baseline with a CNN or suitable pretrained image encoder. Analyse class-wise errors and test one plausible robustness condition. Demonstrate a defensible process, not merely a high score. Synthetic starter data are suitable for the required course notebooks; a real-data extension must have documented rights and independent reference labels.
 
 ## Required stages
 
-1. Define task, prediction unit, users, geography, period and false-positive/false-negative consequences.
-2. Audit provenance, licence, resolution, bands, missingness, cloud handling and class balance.
-3. Create train, validation and test groups before patch extraction or augmentation; use spatial/temporal holdouts when appropriate.
-4. Establish a baseline and compare it with a CNN or adapted image encoder.
-5. Explain architecture, trainable layers and compute budget.
-6. Report confusion matrix, per-class precision/recall/F1, macro-F1 and calibration where relevant.
-7. Evaluate an independent perturbation or domain shift.
-8. Inspect representative errors, including spatial clusters and difficult classes.
-9. Review privacy, consent, location exposure, label limitations and human oversight.
-10. Publish reproducibility instructions and a statement of what the model cannot support.
+### 1. Problem framing and baseline
+Define the prediction unit, users, intended decision, geography, period and false-positive/false-negative consequences. Describe class balance and implement a simple baseline.
+
+### 2. Data provenance and preparation
+Record source, licence, product/checkpoint version, sensor, bands, acquisition time, image dimensions, pixel size, coordinate reference system, label source and missingness. Explain all resizing, normalisation and masking steps.
+
+### 3. Split and leakage control
+Create train, validation and test groups before patch extraction or augmentation. Use spatial or temporal holdouts when the intended use involves new places or future periods. Keep overlapping tiles and augmented variants of one source scene in one partition.
+
+### 4. Model and mathematical explanation
+Describe the model family, layer dimensions, trainable parameters and input assumptions. Include a convolution or receptive-field calculation and explain the output semantics.
+
+### 5. Controlled experiments
+Compare a baseline with a CNN or adapted image encoder. Keep the split fixed. Record model settings, parameter counts, metrics and elapsed time. Include a controlled shift or corruption experiment.
+
+### 6. Evaluation and error analysis
+Report confusion matrix, per-class precision/recall/F1, macro-F1 and calibration where relevant. For detection or segmentation extensions, state box matching, IoU threshold, class set and absent-class convention. Review at least ten representative errors.
+
+### 7. Responsible interpretation and reproducibility
+Discuss privacy, location exposure, label uncertainty, human review and stop-use conditions. Record seed, split manifest, software versions, hardware, commands and limitations.
 
 ## Deliverables
 
-Executable notebook/scripts and pinned environment; data provenance and split manifest without sensitive data; baseline/model comparison; class-wise metrics; robustness results; at least ten reviewed errors; a 1,500–2,500-word technical report; and a one-page deployment-readiness decision.
+Executable notebook/scripts and pinned environment; permitted data provenance and split manifest without sensitive data; baseline/model comparison; class-wise metrics; robustness results; at least ten reviewed errors; a 1,500–2,500-word technical report; and a one-page deployment-readiness decision.
 
-## Acceptance
+## Acceptance criteria
 
-Work must be reproducible, use permitted data, prevent source-level leakage, report class-wise outcomes and distinguish synthetic demonstrations from evidence on real imagery.
+- [ ] The prediction target, intended user and decision boundary are defined.
+- [ ] Data source, licence, labels and image metadata are documented.
+- [ ] A baseline is included.
+- [ ] Spatial/temporal leakage is prevented before patching and augmentation.
+- [ ] Model structure, dimensions and preprocessing are explained.
+- [ ] Class-wise metrics and relevant task-specific conventions are reported.
+- [ ] At least one robustness condition is tested.
+- [ ] Representative errors and limitations are discussed.
+- [ ] Reproduction instructions and software versions are recorded.
+- [ ] Human verification, privacy and stop-use safeguards are explicit.
+
+## Suggested submission
+
+~~~text
+computer-vision-capstone/
+├── README.md
+├── data/
+│   └── provenance-and-split-manifest.md
+├── notebooks/
+├── src/
+├── tests/
+└── reports/
+    ├── model-design.md
+    ├── evaluation.md
+    ├── error-analysis.md
+    └── deployment-readiness.md
+~~~
