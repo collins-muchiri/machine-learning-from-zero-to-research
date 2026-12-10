@@ -14,7 +14,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 **Module 14 release:** Published through [pull request #22](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22), merged on 10 December 2026. The package contains ten lessons, worked examples, exercises and solutions, a synthetic XOR case study, assessment, capstone, references, three notebooks, a NumPy MLP with gradient inspection and tests. PyTorch is an optional local learning path, not a default CI dependency.
 
-**Roadmap outlines only:** Modules 15–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
+**Roadmap outlines only:** Modules 15–16 are in review; Modules 17–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
 
 ## Module-by-module status
 
@@ -88,3 +88,11 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
 Modules 13 and 14 are published through PR #22. Modules 15–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
+
+
+## Modules 15 and 16 review status
+
+The complete draft teaching packages are available at [Module 15](../module-15/index.md) and [Module 16](../module-16/index.md). Each includes ten lessons, three notebooks, reusable NumPy utilities, tests, worked examples, exercises and solutions, a case study, assessment and a portfolio capstone. The six new notebooks are included in the course notebook-execution workflow. Published totals remain unchanged until review and Pages deployment have completed.
+
+| 15 | Computer Vision | Teaching package under review | Ten lessons, three notebooks, image operations and metrics, case study, assessment and capstone |
+| 16 | Sequence Models and Natural Language Processing | Teaching package under review | Ten lessons, three notebooks, tokenisation, TF-IDF retrieval, attention and RNN utilities, assessment and capstone |
