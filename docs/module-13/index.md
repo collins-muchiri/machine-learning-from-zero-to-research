@@ -1,6 +1,6 @@
 # Module 13: Causal Machine Learning
 
-> **Teaching status:** In review. This branch contains the complete teaching package. It is not part of the published course until review, CI, notebook execution, strict site build, responsive checks and deployment have passed.
+> **Teaching status:** Published. This complete teaching package is part of the released course on GitHub Pages and is integrated into the main branch.
 
 ## Module at a glance
 

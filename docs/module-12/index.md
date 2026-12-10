@@ -1,6 +1,6 @@
 # Module 12: Feature Engineering and Representation Learning
 
-> **Teaching status:** In review. This teaching package is on a feature branch and is not yet part of the published course. Its status will change only after tests, notebook execution, strict documentation build, responsive checks, review, merge and Pages deployment succeed.
+> **Teaching status:** Published. This complete feature-engineering and representation-learning package is part of the released course on GitHub Pages and is integrated into the main branch.
 
 ## Module at a glance
 
@@ -116,7 +116,7 @@ For each feature, write down its definition, source, unit, valid time, missing-v
 
 Complete all ten lessons, attempt the exercises, execute all three notebooks from clean kernels, pass the knowledge checks and submit a capstone with a fitted preprocessing pipeline, point-in-time-safe features, evaluation evidence, drift report and feature manifest.
 
-The module may be labelled published only after the teaching standard, automated tests, notebook execution, strict documentation build, responsive checks, review and deployment pass.
+The published package includes ten lessons, three executable notebooks, tested preprocessing and representation utilities, worked examples, exercises and solutions, a case study, assessment and a reproducible capstone.
 
 See the [module development standard](../module-development-standard.md), [academic verification standard](../research/ACADEMIC_VERIFICATION_STANDARD.md) and [instructional quality audit](../research/INSTRUCTIONAL_QUALITY_AUDIT.md).
 

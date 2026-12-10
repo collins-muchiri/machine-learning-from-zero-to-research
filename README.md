@@ -9,9 +9,9 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–12 have published teaching packages with lessons and practical work. Modules 13 and 14 are complete teaching-package candidates in review on the current feature branch. Modules 15–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–14 have published teaching packages with lessons and practical work. Modules 15–28 remain curriculum outlines.
 
-This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The [Module 12: Feature Engineering and Representation Learning package](docs/module-12/index.md) is merged into main. The new [Module 13: Causal Machine Learning](docs/module-13/index.md) and [Module 14: Neural Network Foundations](docs/module-14/index.md) packages are under review and are not counted as published until CI and review are complete.
+This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The published sequence now includes [Module 12: Feature Engineering and Representation Learning](docs/module-12/index.md), [Module 13: Causal Machine Learning](docs/module-13/index.md) and [Module 14: Neural Network Foundations](docs/module-14/index.md).
 
 Learners will work with:
 - Python, NumPy, pandas, SciPy and scientific computing
@@ -22,7 +22,7 @@ Learners will work with:
 - Data engineering, model serving, MLOps, monitoring and inference optimisation
 - Statistical learning theory, advanced research methods and scientific writing
 
-The current learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/) and [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), followed by [Module 09: Ensemble Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-09/), each with complete lessons, notebooks, assessments and capstone projects.
+The published learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/), [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), [Module 09: Ensemble Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-09/), [Module 13: Causal Machine Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-13/) and [Module 14: Neural Network Foundations](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-14/). The published packages provide complete lessons, notebooks, assessments and capstone projects.
 
 ## Curriculum map
 
@@ -35,7 +35,7 @@ The current learning sequence includes [Module 07: Model Evaluation and Validati
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The thirteen released teaching packages (Modules 00–12) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning, advanced optimisation and feature engineering. Modules 13 and 14 add candidate materials for causal inference and neural networks, pending review.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The fifteen published teaching packages (Modules 00–14) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, supervised learning, model evaluation, unsupervised learning, ensembles, probabilistic learning, advanced optimisation, feature engineering, causal machine learning and neural network foundations. Modules 15–28 remain curriculum outlines.
 
 ## How learning works
 

@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–12 have published teaching packages. Modules 13 and 14 have full candidate teaching packages under review; Modules 15–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–14 have published teaching packages. Modules 15–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -57,7 +57,7 @@ The roadmap contains 29 modules across six stages. **Modules 00–12 have publis
 
 **Module 12 (published):** [Ten lessons, three feature-engineering notebooks, tested preprocessing and representation utilities, a leakage-safe pipeline, a synthetic case study, assessment and reproducible capstone](../module-12/index.md).
 
-**Module 13 (in review):** [Twelve lessons, three causal-inference notebooks, tested estimators and diagnostics, worked examples, exercises and solutions, a programme-evaluation case study, assessment and causal-analysis capstone](../module-13/index.md). This package is on a feature branch and is not yet part of the published site.
+**Module 13 (published):** [Twelve lessons, three causal-inference notebooks, tested estimators and diagnostics, worked examples, exercises and solutions, a programme-evaluation case study, assessment and causal-analysis capstone](../module-13/index.md).
 
 ## Stage 3: Deep learning and modern model families
 
@@ -71,7 +71,7 @@ The roadmap contains 29 modules across six stages. **Modules 00–12 have publis
 | 19 | [Graph Machine Learning](deep-learning.md#module-19-graph-machine-learning) | Learn from graph-structured data |
 | 20 | [Multimodal Machine Learning](deep-learning.md#module-20-multimodal-machine-learning) | Combine multiple data modalities |
 
-**Module 14 (in review):** [Ten lessons, three neural-network notebooks, a NumPy MLP with backpropagation and gradient checks, exercises and solutions, a nonlinear classification case study, assessment and capstone](../module-14/index.md). An optional PyTorch dependency group is documented; the base course and CI do not install a deep-learning runtime.
+**Module 14 (published):** [Ten lessons, three neural-network notebooks, a NumPy MLP with backpropagation and gradient checks, exercises and solutions, a nonlinear classification case study, assessment and capstone](../module-14/index.md). An optional PyTorch dependency group is documented; the base course and CI do not install a deep-learning runtime.
 
 ## Stage 4: Engineering and deployment
 
