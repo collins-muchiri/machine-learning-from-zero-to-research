@@ -35,8 +35,8 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 12 | Feature Engineering and Representation Learning | Teaching package published | Ten lesson guides, three notebooks, tested preprocessing and representation utilities, synthetic case study, assessment and capstone; merged through PR #21 |
 | 13 | Causal Machine Learning | Teaching package published | Twelve lessons, three notebooks, estimators and diagnostics with tests, synthetic programme case study, assessment and capstone; merged through PR #22 |
 | 14 | Neural Network Foundations | Teaching package published | Ten lessons, three notebooks, NumPy MLP and gradient checks, synthetic XOR case study, assessment and capstone; merged through PR #22 |
-| 15 | Computer Vision | Roadmap outline only | Build image-data lessons, vision labs, datasets, evaluation tasks and project |
-| 16 | Sequence Models and Natural Language Processing | Roadmap outline only | Build sequence and language lessons, text-processing labs, model comparisons and assessment |
+| 15 | Computer Vision | Teaching package published | Ten lessons, three notebooks, reusable image operations and metrics, worked examples, exercises, case study, assessment and capstone |
+| 16 | Sequence Models and Natural Language Processing | Teaching package published | Ten lessons, three notebooks, reusable tokenisation, sequence and attention utilities, retrieval examples, exercises, case study, assessment and capstone |
 | 17 | Generative Modelling | Roadmap outline only | Build generative-model lessons, sampling experiments, evaluation labs and project |
 | 18 | Reinforcement Learning | Roadmap outline only | Build agent-environment lessons, simulation labs, policy evaluation and capstone |
 | 19 | Graph Machine Learning | Roadmap outline only | Build graph representation lessons, graph-learning labs, datasets and assessment |
