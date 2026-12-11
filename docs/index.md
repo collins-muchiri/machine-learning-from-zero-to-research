@@ -13,9 +13,9 @@
 </div>
 
 <div class="course-stats">
-<div><strong>17</strong><span>published modules</span></div>
+<div><strong>18</strong><span>published modules</span></div>
 <div><strong>195</strong><span>sequenced lessons</span></div>
-<div><strong>50</strong><span>executable notebooks</span></div>
+<div><strong>53</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
