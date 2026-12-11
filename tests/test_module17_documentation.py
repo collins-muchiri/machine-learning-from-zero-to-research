@@ -64,3 +64,9 @@ def test_module17_roadmap_and_status_are_consistent():
     assert "Published teaching package" in roadmap
     assert "| 17 | Generative Modelling | Teaching package published |" in status
     assert "Modules 00–17" in status
+
+def test_module17_vae_lesson_distinguishes_model_posterior_from_prior_kl():
+    lesson = (DOCS / "module-17" / "lessons-01-05.md").read_text(encoding="utf-8")
+    assert "true posterior" in lesson
+    assert "p_\\theta(z\\mid x)" in lesson
+    assert "tractable lower bound" in lesson

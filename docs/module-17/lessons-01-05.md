@@ -73,15 +73,19 @@ A plain autoencoder maps an input to a code and reconstructs it. A variational a
 ### Concept and intuition
 Let x be an observation and z a latent variable: a compact random representation intended to capture useful variation. A generative model specifies a prior p(z) and a likelihood p_θ(x|z). Its marginal likelihood is p_θ(x)=∫p_θ(x|z)p(z)dz. The integral is generally difficult to calculate for a neural decoder.
 
-A VAE introduces an approximate posterior q_φ(z|x), called the encoder. It estimates which latent values may have produced x. The decoder maps a latent value to a distribution over observations. We can derive a tractable lower bound by writing:
+A VAE introduces an approximate posterior q_φ(z|x), called the encoder. It estimates which latent values may have produced x. The decoder maps a latent value to a distribution over observations. The exact identity uses the model's true posterior, which is generally difficult to calculate:
+
 \[
-\log p_\theta(x)=\mathcal{L}(\theta,\phi;x)+D_{KL}(q_\phi(z|x)\|p(z)),
+\log p_\theta(x)=\mathcal{L}(\theta,\phi;x)+D_{KL}(q_\phi(z|x)\|p_\theta(z\mid x)).
 \]
-where the divergence is non-negative. Rearranging gives:
+
+The divergence in this identity is between the approximate posterior and the model posterior, so it is non-negative. The second distribution is usually intractable. We therefore rewrite the objective using the prior p(z), which gives the evidence lower bound (ELBO):
+
 \[
 \mathcal{L}=\mathbb{E}_{q_\phi(z|x)}[\log p_\theta(x|z)]-D_{KL}(q_\phi(z|x)\|p(z)).
 \]
-The first term rewards reconstruction probability. The second penalises an approximate posterior that moves too far from the prior. Maximising this lower bound is not the same as directly computing the exact marginal likelihood.
+
+Since this KL term is also non-negative, the ELBO cannot exceed log p_θ(x). Maximising the ELBO therefore maximises a tractable lower bound on the marginal log-likelihood.
 
 For diagonal Gaussian distributions with means μ and log variances ℓ, the KL divergence to a standard normal is:
 \[
