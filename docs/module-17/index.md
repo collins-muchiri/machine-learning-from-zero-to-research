@@ -1,6 +1,6 @@
 # Module 17: Generative Modelling
 
-> **Teaching status:** Complete teaching package prepared on a feature branch. Publication is subject to CI and review.
+> **Teaching status:** Published. This complete teaching package is part of Stage 3 of the course.
 
 ## Module at a glance
 

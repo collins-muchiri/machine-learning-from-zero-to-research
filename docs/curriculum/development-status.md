@@ -94,7 +94,7 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
-Modules 13 and 14 were published through PR #22. Modules 15 and 16 were published through PR #24. Module 17 now has a complete teaching package, pending the final PR CI and publication record. Modules 18–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
+Modules 13 and 14 were published through PR #22. Modules 15 and 16 were published through PR #24. Module 17 adds the next complete Stage 3 teaching package, with its lessons, practical code, notebooks, assessments and responsible-use controls described below. Modules 18–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
 
 
 ## Modules 15 and 16 release
@@ -106,4 +106,4 @@ The published teaching packages are available at [Module 15](../module-15/index.
 
 ## Module 17 implementation package
 
-Module 17 adds ten lessons, three CPU-runnable notebooks, tested NumPy utilities for autoregressive modelling, VAE terms, GAN objectives, affine coupling flows and diffusion schedules, sample-distribution metrics, worked examples, exercises and solutions, a synthetic service-demand case study, assessment, references and a reproducible capstone. The required notebooks demonstrate mathematical components and explicitly do not claim to train large end-to-end neural generators. Final publication remains dependent on pull-request CI, including notebook execution, unit tests, math checks, strict MkDocs and responsive browser tests.
+Module 17 adds ten lessons, three CPU-runnable notebooks, tested NumPy utilities for autoregressive modelling, VAE terms, GAN objectives, affine coupling flows and diffusion schedules, sample-distribution metrics, worked examples, exercises and solutions, a synthetic service-demand case study, assessment, references and a reproducible capstone. The required notebooks demonstrate mathematical components and explicitly do not claim to train large end-to-end neural generators. The package deliberately separates tested mathematical components from full neural-model training. Learners must report this boundary when interpreting results.
