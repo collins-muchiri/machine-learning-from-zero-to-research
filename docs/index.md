@@ -178,4 +178,5 @@ New to the field? Begin with [Module 00](module-00/index.md), continue to [Pytho
 ## Latest published specialist modules
 
 - [Module 15: Computer Vision](module-15/index.md) covers image representation, CNNs, transfer learning, classification, detection, segmentation, vision transformers and responsible image evaluation.
-- [Module 16: Sequence Models and NLP](module-16/index.md) covers tokenisation, embeddings, recurrent networks, attention, transformers, language modelling, document classification and semantic search.\n- [Module 17: Generative Modelling](module-17/index.md) compares autoregressive models, VAEs, GANs, normalising flows and diffusion, including sampling, evaluation and responsible data use.
+- [Module 16: Sequence Models and NLP](module-16/index.md) covers tokenisation, embeddings, recurrent networks, attention, transformers, language modelling, document classification and semantic search.
+- [Module 17: Generative Modelling](module-17/index.md) compares autoregressive models, VAEs, GANs, normalising flows and diffusion, including sampling, evaluation and responsible data use.
