@@ -14,13 +14,13 @@
 
 <div class="course-stats">
 <div><strong>17</strong><span>published modules</span></div>
-<div><strong>185</strong><span>sequenced lessons</span></div>
+<div><strong>195</strong><span>sequenced lessons</span></div>
 <div><strong>50</strong><span>executable notebooks</span></div>
 </div>
 
 </div>
 
-**Course status:** Modules 00–16 have published teaching packages. Modules 17–28 remain curriculum roadmaps. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
+**Course status:** Modules 00–17 have published teaching packages. Modules 18–28 remain curriculum roadmaps. Start with the [learning roadmap](roadmap.md), use the [visual learning gallery](visual-learning-gallery.md) for revision, and check the [module development status](curriculum/development-status.md) before moving to a later module.
 
 
 <div class="admonition note" markdown>
@@ -178,4 +178,4 @@ New to the field? Begin with [Module 00](module-00/index.md), continue to [Pytho
 ## Latest published specialist modules
 
 - [Module 15: Computer Vision](module-15/index.md) covers image representation, CNNs, transfer learning, classification, detection, segmentation, vision transformers and responsible image evaluation.
-- [Module 16: Sequence Models and NLP](module-16/index.md) covers tokenisation, embeddings, recurrent networks, attention, transformers, language modelling, document classification and semantic search.
+- [Module 16: Sequence Models and NLP](module-16/index.md) covers tokenisation, embeddings, recurrent networks, attention, transformers, language modelling, document classification and semantic search.\n- [Module 17: Generative Modelling](module-17/index.md) compares autoregressive models, VAEs, GANs, normalising flows and diffusion, including sampling, evaluation and responsible data use.

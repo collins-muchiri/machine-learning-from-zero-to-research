@@ -112,4 +112,4 @@ Complete all ten lessons, attempt the exercises, execute notebooks 46–48 from 
 
 [Previous: Module 15, Computer Vision](../module-15/index.md)
 
-[Next: Module 17, Generative Modelling](../curriculum/deep-learning.md#module-17-generative-modelling)
+[Next: Module 17, Generative Modelling](../module-17/index.md)

@@ -1,6 +1,6 @@
 # Complete curriculum
 
-The roadmap contains 29 modules across six stages. **Modules 00–16 have published teaching packages. Modules 17–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
+The roadmap contains 29 modules across six stages. **Modules 00–17 have published teaching packages. Modules 18–28 remain roadmap outlines.** See the [module-by-module development status](development-status.md), [teaching website audit](../teaching-website-audit.md) and [module development standard](../module-development-standard.md). The remaining modules will be built with full lessons, worked examples, practical labs, exercises and solutions, assessments and portfolio projects.
 
 ## Stage 0: Orientation
 
@@ -72,6 +72,8 @@ The roadmap contains 29 modules across six stages. **Modules 00–16 have publis
 | 20 | [Multimodal Machine Learning](deep-learning.md#module-20-multimodal-machine-learning) | Combine multiple data modalities |
 
 **Module 14 (published):** [Ten lessons, three neural-network notebooks, a NumPy MLP with backpropagation and gradient checks, exercises and solutions, a nonlinear classification case study, assessment and capstone](../module-14/index.md). An optional PyTorch dependency group is documented; the base course and CI do not install a deep-learning runtime.
+
+**Module 17 (published):** [Ten lessons, three CPU-runnable generative-modelling notebooks, tested autoregressive, VAE, GAN, flow, diffusion and sample-evaluation utilities, worked examples, exercises and solutions, case study, assessment and reproducible capstone](../module-17/index.md).
 
 ## Stage 4: Engineering and deployment
 

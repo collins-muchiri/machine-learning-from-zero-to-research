@@ -255,6 +255,16 @@ nav:
               - Assessment: module-16/assessment.md
               - Capstone: module-16/project.md
               - References: module-16/references.md
+          - Module 17:
+              - Overview: module-17/index.md
+              - Lessons 01–05: module-17/lessons-01-05.md
+              - Lessons 06–10: module-17/lessons-06-10.md
+              - Worked examples: module-17/worked-examples.md
+              - Exercises and solutions: module-17/exercises-solutions.md
+              - Case study: module-17/case-study.md
+              - Assessment: module-17/assessment.md
+              - Capstone: module-17/project.md
+              - References: module-17/references.md
           - Specialist curriculum outlines: curriculum/deep-learning.md
       - Future curriculum outlines:
           - Classical machine learning: curriculum/classical-ml.md

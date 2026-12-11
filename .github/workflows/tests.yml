@@ -32,14 +32,14 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements-ci-py312-linux.lock
           python -m pip check
-      - name: Run unit tests for Modules 00 to 14
+      - name: Run unit tests for all published modules
         env:
           PYTHONPATH: src
         run: python -m pytest -q
       - name: Lint probabilistic utilities and regression tests
-        run: ruff check src/module10/probabilistic.py tests/test_module10_probabilistic.py src/module11 tests/test_module11_*.py src/module12 tests/test_module12_*.py src/module13 tests/test_module13_*.py src/module14 tests/test_module14_*.py src/module15 src/module16 tests/test_module15.py tests/test_module16.py tests/test_modules15_16_documentation.py tests/test_responsive_site.py
+        run: ruff check src/module10/probabilistic.py tests/test_module10_probabilistic.py src/module11 tests/test_module11_*.py src/module12 tests/test_module12_*.py src/module13 tests/test_module13_*.py src/module14 tests/test_module14_*.py src/module15 src/module16 src/module17 tests/test_module15.py tests/test_module16.py tests/test_module17.py tests/test_module17_documentation.py tests/test_modules15_16_documentation.py tests/test_responsive_site.py
       - name: Type-check probabilistic utilities
-        run: mypy src/module10/probabilistic.py src/module11 src/module12 src/module13 src/module14 src/module15 src/module16
+        run: mypy src/module10/probabilistic.py src/module11 src/module12 src/module13 src/module14 src/module15 src/module16 src/module17
       - name: Execute Modules 15 and 16 notebooks
         env:
           PYTHONPATH: ${{ github.workspace }}/src
@@ -55,13 +55,26 @@ jobs:
           do
             jupyter nbconvert --to notebook --execute "$notebook" --output-dir /tmp/module-15-16-executed
           done
+      - name: Execute Module 17 notebooks
+        env:
+          PYTHONPATH: ${{ github.workspace }}/src
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/module-17-executed
+          for notebook in \
+            notebooks/49_generative_objectives_and_autoregression.ipynb \
+            notebooks/50_vae_gan_and_normalising_flows.ipynb \
+            notebooks/51_diffusion_evaluation_and_provenance.ipynb
+          do
+            jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 "$notebook" --output-dir /tmp/module-17-executed
+          done
       - name: Execute all course notebooks
         env:
           PYTHONPATH: ${{ github.workspace }}/src
         run: |
           set -euo pipefail
           mkdir -p /tmp/course-notebooks
-          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb notebooks/04_linear_algebra_basics.ipynb notebooks/05_linear_systems_eigen_svd.ipynb notebooks/06_regression_and_pca_project.ipynb notebooks/07_functions_and_derivatives.ipynb notebooks/08_gradients_and_computational_graphs.ipynb notebooks/09_gradient_descent_linear_regression.ipynb notebooks/10_probability_fundamentals.ipynb notebooks/11_distributions_sampling_inference.ipynb notebooks/12_bayesian_probabilistic_modeling_project.ipynb notebooks/13_data_acquisition_and_provenance.ipynb notebooks/14_data_quality_cleaning_and_eda.ipynb notebooks/15_reproducible_scientific_data_pipeline.ipynb notebooks/16_supervised_regression.ipynb notebooks/17_supervised_classification.ipynb notebooks/18_supervised_learning_capstone.ipynb notebooks/19_validation_designs.ipynb notebooks/20_metrics_and_calibration.ipynb notebooks/21_robustness_evaluation_capstone.ipynb notebooks/22_clustering_methods.ipynb notebooks/23_dimensionality_reduction.ipynb notebooks/24_unsupervised_capstone.ipynb notebooks/25_bagging_random_forests.ipynb notebooks/26_boosting_stacking.ipynb notebooks/27_ensemble_capstone.ipynb notebooks/28_likelihood_and_mle.ipynb notebooks/29_bayesian_updating.ipynb notebooks/30_calibration_and_conformal.ipynb notebooks/31_first_order_stochastic_optimisation.ipynb notebooks/32_proximal_second_order_constrained.ipynb notebooks/33_multiobjective_hyperparameter_experiments.ipynb notebooks/34_feature_types_missingness_and_encoding.ipynb notebooks/35_transformations_interactions_and_temporal_features.ipynb notebooks/36_pipelines_embeddings_drift_and_manifests.ipynb notebooks/37_potential_outcomes_and_confounding.ipynb notebooks/38_propensity_scores_and_doubly_robust_estimation.ipynb notebooks/39_quasi_experimental_designs.ipynb notebooks/40_neurons_forward_pass_and_backpropagation.ipynb notebooks/41_numpy_mlp_and_xor_classification.ipynb notebooks/42_training_diagnostics_and_framework_comparison.ipynb; do
+          for notebook in notebooks/00_framing_and_regression_baseline.ipynb notebooks/01_data_splits_and_leakage.ipynb notebooks/01_python_foundations.ipynb notebooks/02_numpy_pandas_visualisation.ipynb notebooks/03_data_quality_project.ipynb notebooks/04_linear_algebra_basics.ipynb notebooks/05_linear_systems_eigen_svd.ipynb notebooks/06_regression_and_pca_project.ipynb notebooks/07_functions_and_derivatives.ipynb notebooks/08_gradients_and_computational_graphs.ipynb notebooks/09_gradient_descent_linear_regression.ipynb notebooks/10_probability_fundamentals.ipynb notebooks/11_distributions_sampling_inference.ipynb notebooks/12_bayesian_probabilistic_modeling_project.ipynb notebooks/13_data_acquisition_and_provenance.ipynb notebooks/14_data_quality_cleaning_and_eda.ipynb notebooks/15_reproducible_scientific_data_pipeline.ipynb notebooks/16_supervised_regression.ipynb notebooks/17_supervised_classification.ipynb notebooks/18_supervised_learning_capstone.ipynb notebooks/19_validation_designs.ipynb notebooks/20_metrics_and_calibration.ipynb notebooks/21_robustness_evaluation_capstone.ipynb notebooks/22_clustering_methods.ipynb notebooks/23_dimensionality_reduction.ipynb notebooks/24_unsupervised_capstone.ipynb notebooks/25_bagging_random_forests.ipynb notebooks/26_boosting_stacking.ipynb notebooks/27_ensemble_capstone.ipynb notebooks/28_likelihood_and_mle.ipynb notebooks/29_bayesian_updating.ipynb notebooks/30_calibration_and_conformal.ipynb notebooks/31_first_order_stochastic_optimisation.ipynb notebooks/32_proximal_second_order_constrained.ipynb notebooks/33_multiobjective_hyperparameter_experiments.ipynb notebooks/34_feature_types_missingness_and_encoding.ipynb notebooks/35_transformations_interactions_and_temporal_features.ipynb notebooks/36_pipelines_embeddings_drift_and_manifests.ipynb notebooks/37_potential_outcomes_and_confounding.ipynb notebooks/38_propensity_scores_and_doubly_robust_estimation.ipynb notebooks/39_quasi_experimental_designs.ipynb notebooks/40_neurons_forward_pass_and_backpropagation.ipynb notebooks/41_numpy_mlp_and_xor_classification.ipynb notebooks/42_training_diagnostics_and_framework_comparison.ipynb notebooks/49_generative_objectives_and_autoregression.ipynb notebooks/50_vae_gan_and_normalising_flows.ipynb notebooks/51_diffusion_evaluation_and_provenance.ipynb; do
             jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 --output-dir=/tmp/course-notebooks "$notebook"
           done
       - name: Lint math delimiters in teaching pages
