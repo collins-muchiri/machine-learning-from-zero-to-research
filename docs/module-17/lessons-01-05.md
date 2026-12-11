@@ -73,19 +73,51 @@ A plain autoencoder maps an input to a code and reconstructs it. A variational a
 ### Concept and intuition
 Let x be an observation and z a latent variable: a compact random representation intended to capture useful variation. A generative model specifies a prior p(z) and a likelihood p_θ(x|z). Its marginal likelihood is p_θ(x)=∫p_θ(x|z)p(z)dz. The integral is generally difficult to calculate for a neural decoder.
 
-A VAE introduces an approximate posterior q_φ(z|x), called the encoder. It estimates which latent values may have produced x. The decoder maps a latent value to a distribution over observations. The exact identity uses the model's true posterior, which is generally difficult to calculate:
+A VAE introduces an approximate posterior q_φ(z|x), called the encoder. It estimates which latent values may have produced x. The decoder maps a latent value to a probability distribution over observations. The central problem is that the marginal likelihood involves an integral over every possible latent value:
 
 \[
-\log p_\theta(x)=\mathcal{L}(\theta,\phi;x)+D_{KL}(q_\phi(z|x)\|p_\theta(z\mid x)).
+p_\theta(x)=\int p_\theta(x,z)\,dz
+=\int p_\theta(x\mid z)p(z)\,dz.
 \]
 
-The divergence in this identity is between the approximate posterior and the model posterior, so it is non-negative. The second distribution is usually intractable. We therefore rewrite the objective using the prior p(z), which gives the evidence lower bound (ELBO):
+For a neural decoder, this integral is usually too difficult to calculate exactly. The encoder supplies a tractable approximation q_φ(z|x). We multiply and divide the integrand by q_φ(z|x), then recognise an expectation under that distribution:
 
 \[
-\mathcal{L}=\mathbb{E}_{q_\phi(z|x)}[\log p_\theta(x|z)]-D_{KL}(q_\phi(z|x)\|p(z)).
+p_\theta(x)=
+\mathbb E_{q_\phi(z|x)}
+\left[
+\frac{p_\theta(x\mid z)p(z)}{q_\phi(z|x)}
+\right].
 \]
 
-Since this KL term is also non-negative, the ELBO cannot exceed log p_θ(x). Maximising the ELBO therefore maximises a tractable lower bound on the marginal log-likelihood.
+Now take the logarithm. The logarithm is concave, so Jensen's inequality says that the logarithm of an expectation is at least the expectation of the logarithm:
+
+\[
+\log p_\theta(x)\geq
+\mathbb E_{q_\phi(z|x)}
+\left[
+\log\frac{p_\theta(x\mid z)p(z)}{q_\phi(z|x)}
+\right].
+\]
+
+Separate the logarithm of the product into a sum:
+
+\[
+\log p_\theta(x)\geq
+\mathbb E_{q_\phi(z|x)}[\log p_\theta(x\mid z)]
+-D_{KL}(q_\phi(z|x)\|p(z)).
+\]
+
+The right-hand side is the evidence lower bound (ELBO), denoted \(\mathcal L(\theta,\phi;x)\). The first term rewards the decoder for assigning probability to the observed x. The KL term penalises the approximate posterior for moving too far from the prior. Because KL divergence is non-negative, the expression is a lower bound.
+
+The exact gap between the marginal log-likelihood and the ELBO is:
+
+\[
+\log p_\theta(x)=\mathcal L(\theta,\phi;x)
++D_{KL}(q_\phi(z|x)\|p_\theta(z\mid x)).
+\]
+
+This identity uses the model's true posterior p_θ(z|x), which is generally intractable. The Jensen derivation gives the computable lower bound using the prior p(z). Maximising the ELBO therefore maximises a tractable lower bound, not the exact marginal likelihood directly.
 
 For diagonal Gaussian distributions with means μ and log variances ℓ, the KL divergence to a standard normal is:
 \[
