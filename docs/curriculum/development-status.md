@@ -4,7 +4,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 ## Current release
 
-**Published teaching packages:** Modules 00–16 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 185 sequenced lessons and 50 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests. Module 13 teaches causal inference and defensible treatment-effect estimation. Module 14 introduces neural network mathematics and a tested NumPy implementation.
+**Published teaching packages:** Modules 00–17 have dedicated teaching pages, practical notebooks, assessments and applied work. The current published release contains 195 sequenced lessons and 53 executable course notebooks. Module 03 includes expanded beginner-first explanations of mathematical function families. Module 10 adds likelihood estimation, Bayesian updating, predictive uncertainty, calibration and conformal prediction. Module 11 adds numerical stability, stochastic and adaptive optimisation, proximal and constrained methods, Pareto analysis and reproducible hyperparameter experiments. Module 12 adds leakage-safe feature schemas, transformations, temporal features, embeddings, drift diagnostics and feature manifests. Module 13 teaches causal inference and defensible treatment-effect estimation. Module 14 introduces neural network mathematics and a tested NumPy implementation.
 
 **Module 11 release:** Published through [pull request #19](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/19), merged on 9 December 2026. The package includes ten lesson guides, worked examples, exercises and solutions, a case study, assessment, capstone, references, three notebooks, reusable Python utilities, regression tests and original SVG learning diagrams.
 
@@ -14,7 +14,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 
 **Module 14 release:** Published through [pull request #22](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/pull/22), merged on 10 December 2026. The package contains ten lessons, worked examples, exercises and solutions, a synthetic XOR case study, assessment, capstone, references, three notebooks, a NumPy MLP with gradient inspection and tests. PyTorch is an optional local learning path, not a default CI dependency.
 
-**Roadmap outlines only:** Modules 17–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
+**Roadmap outlines only:** Modules 18–28 remain curriculum outlines. Their topic lists are planning material, not completed lessons, labs or assessments.
 
 ## Module-by-module status
 
@@ -37,7 +37,7 @@ The programme roadmap contains 29 modules. This page distinguishes material lear
 | 14 | Neural Network Foundations | Teaching package published | Ten lessons, three notebooks, NumPy MLP and gradient checks, synthetic XOR case study, assessment and capstone; merged through PR #22 |
 | 15 | Computer Vision | Teaching package published | Ten lessons, three notebooks, reusable image operations and metrics, worked examples, exercises, case study, assessment and capstone |
 | 16 | Sequence Models and Natural Language Processing | Teaching package published | Ten lessons, three notebooks, reusable tokenisation, sequence and attention utilities, retrieval examples, exercises, case study, assessment and capstone |
-| 17 | Generative Modelling | Roadmap outline only | Build generative-model lessons, sampling experiments, evaluation labs and project |
+| 17 | Generative Modelling | Teaching package published | Ten lessons, three executable notebooks, tested autoregressive, VAE, GAN, flow, diffusion and sample-evaluation utilities, worked examples, exercises, synthetic case study, assessment, references and reproducible capstone |
 | 18 | Reinforcement Learning | Roadmap outline only | Build agent-environment lessons, simulation labs, policy evaluation and capstone |
 | 19 | Graph Machine Learning | Roadmap outline only | Build graph representation lessons, graph-learning labs, datasets and assessment |
 | 20 | Multimodal Machine Learning | Roadmap outline only | Build modality-alignment lessons, fusion labs, evaluation and project |
@@ -94,7 +94,7 @@ See the [teaching website audit](../teaching-website-audit.md) for the findings 
 - **GitHub Pages deployment:** [run 48287107475](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107475) completed successfully for the merge commit.
 - **Main-branch test workflow:** [run 48287107390](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/actions/runs/48287107390) was still running when this status was recorded.
 
-Modules 13 and 14 were published through PR #22. Modules 15 and 16 were published through PR #24. Modules 17–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
+Modules 13 and 14 were published through PR #22. Modules 15 and 16 were published through PR #24. Module 17 adds the next complete Stage 3 teaching package, with its lessons, practical code, notebooks, assessments and responsible-use controls described below. Modules 18–28 remain roadmap outlines until their lessons, labs, solutions, assessments, capstones and automated checks meet the [teaching standard](../module-development-standard.md).
 
 
 ## Modules 15 and 16 release
@@ -103,3 +103,7 @@ The published teaching packages are available at [Module 15](../module-15/index.
 
 | 15 | Computer Vision | Teaching package published | Ten lessons, three notebooks, image operations and metrics, case study, assessment and capstone |
 | 16 | Sequence Models and Natural Language Processing | Teaching package published | Ten lessons, three notebooks, tokenisation, TF-IDF retrieval, attention and RNN utilities, assessment and capstone |
+
+## Module 17 implementation package
+
+Module 17 adds ten lessons, three CPU-runnable notebooks, tested NumPy utilities for autoregressive modelling, VAE terms, GAN objectives, affine coupling flows and diffusion schedules, sample-distribution metrics, worked examples, exercises and solutions, a synthetic service-demand case study, assessment, references and a reproducible capstone. The required notebooks demonstrate mathematical components and explicitly do not claim to train large end-to-end neural generators. The package deliberately separates tested mathematical components from full neural-model training. Learners must report this boundary when interpreting results.

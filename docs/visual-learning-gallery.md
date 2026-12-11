@@ -145,6 +145,20 @@ This gallery brings together teaching visuals from the published curriculum. Eac
 
 </section>
 
+<section class="visual-learning-card" markdown>
+
+## Module 17: Generative Modelling
+
+![A governed dataset feeds autoregressive, variational autoencoder, adversarial, normalising flow and diffusion model families, followed by sample evaluation and provenance checks.](assets/learning/module-17-generative-workflow.svg)
+
+**What to notice:** Model families use different objectives and sampling processes. Fidelity, diversity, coverage and memorisation are different evaluation questions, and none replaces data rights or human oversight.
+
+**Revision prompt:** Which model family provides exact likelihood under an invertible transformation? Why is a realistic-looking sample not enough to demonstrate diversity or privacy?
+
+[Open the module notes](module-17/index.md) · [Read the lessons](module-17/lessons-01-05.md) · [Run Notebook 51](https://github.com/collins-muchiri/machine-learning-from-zero-to-research/blob/main/notebooks/51_diffusion_evaluation_and_provenance.ipynb)
+
+</section>
+
 ## How to use the visuals
 
 1. Read the title and caption first. Check whether the graphic uses illustrative or synthetic data.

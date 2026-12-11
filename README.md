@@ -9,7 +9,7 @@ A free, open, project-led learning programme that takes learners from their firs
 
 ## What this course is
 
-**Current teaching status:** Modules 00–16 have published teaching packages. Modules 17–28 remain curriculum outlines.
+**Current teaching status:** Modules 00–17 have published teaching packages. Modules 18–28 remain curriculum outlines.
 
 This is a structured curriculum, not a collection of disconnected notebooks. Each stage builds on earlier knowledge and connects mathematical foundations to practical implementations and real-world applications. The published sequence now includes [Module 12: Feature Engineering and Representation Learning](docs/module-12/index.md), [Module 13: Causal Machine Learning](docs/module-13/index.md) and [Module 14: Neural Network Foundations](docs/module-14/index.md).
 
@@ -22,7 +22,7 @@ Learners will work with:
 - Data engineering, model serving, MLOps, monitoring and inference optimisation
 - Statistical learning theory, advanced research methods and scientific writing
 
-The published learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/), [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), [Module 09: Ensemble Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-09/), [Module 13: Causal Machine Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-13/), [Module 14: Neural Network Foundations](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-14/), [Module 15: Computer Vision](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-15/) and [Module 16: Sequence Models and Natural Language Processing](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-16/). The published packages provide complete lessons, notebooks, assessments and capstone projects.
+The published learning sequence includes [Module 07: Model Evaluation and Validation](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-07/), [Module 08: Unsupervised Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-08/), [Module 09: Ensemble Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-09/), [Module 13: Causal Machine Learning](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-13/), [Module 14: Neural Network Foundations](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-14/), [Module 15: Computer Vision](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-15/), [Module 16: Sequence Models and Natural Language Processing](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-16/) and [Module 17: Generative Modelling](https://collins-muchiri.github.io/machine-learning-from-zero-to-research/module-17/). The published packages provide complete lessons, notebooks, assessments and capstone projects.
 
 ## Curriculum map
 
@@ -35,7 +35,7 @@ The published learning sequence includes [Module 07: Model Evaluation and Valida
 | 4. Engineering and deployment | 21–23 | Deliver reliable, efficient ML systems |
 | 5. Advanced theory and research | 24–28 | Read, reproduce, critique and conduct research |
 
-See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The seventeen published teaching packages (Modules 00–16) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, classical machine learning, causal inference, neural network foundations, computer vision, sequence models and natural language processing. Modules 17–28 remain curriculum outlines.
+See the [complete curriculum](docs/curriculum/README.md) and [learning roadmap](docs/roadmap.md). The eighteen published teaching packages (Modules 00–17) cover orientation, Python, mathematical foundations, probability and statistics, scientific computing, classical machine learning, causal inference, neural network foundations, computer vision, sequence models, natural language processing and generative modelling. Modules 18–28 remain curriculum outlines.
 
 ## How learning works
 

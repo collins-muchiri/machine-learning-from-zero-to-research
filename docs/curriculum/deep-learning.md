@@ -1,6 +1,6 @@
 # Stage 3: Deep learning and modern model families
 
-> **Teaching status:** Modules 14–16 have published teaching packages. Modules 17–20 remain curriculum outlines. See the [development status](development-status.md).
+> **Teaching status:** Modules 14–17 have published teaching packages. Modules 18–20 remain curriculum outlines. See the [development status](development-status.md).
 
 This stage moves from neural network fundamentals to specialist architectures. Learners should focus on the relationship between data, architecture, objective, optimisation, evaluation and computational cost.
 
@@ -78,9 +78,11 @@ This stage moves from neural network fundamentals to specialist architectures. L
 9. Evaluation of generated content
 10. Data provenance, memorisation and misuse risks
 
-**Lab:** Train or adapt a small generative model and evaluate output quality and failure modes.
+**Lab:** Use three CPU-runnable notebooks to calculate autoregressive sequence probabilities, inspect VAE and GAN objective terms, verify an invertible flow, apply a diffusion noise schedule and compare synthetic sample distributions. Optional framework work may train a small neural generator, but large pretrained models are not required.
 
-**Exit evidence:** Compare generative modelling families by objective, sampling process, strengths and limitations.
+**Published teaching package:** [Ten complete lessons, three executable notebooks, tested autoregressive, VAE, GAN, flow, diffusion and evaluation utilities, worked examples, exercises and solutions, synthetic case study, assessment, capstone and lesson-to-source map](../module-17/index.md).
+
+**Exit evidence:** Compare at least two generative modelling families by target distribution, objective, sampling process, evaluation evidence, strengths and limitations. Submit a reproducible experiment with source provenance and a responsible-use decision.
 
 ## Module 18: Reinforcement Learning
 
@@ -145,3 +147,4 @@ Choose one specialist domain. Define a baseline, justify the architecture, docum
 
 - **Module 15: Computer Vision:** ten lessons, three notebooks, tested NumPy image operations, detection and segmentation metrics, case study, assessment and satellite-imagery capstone.
 - **Module 16: Sequence Models and NLP:** ten lessons, three notebooks, tested tokenisation, sequence utilities, TF-IDF retrieval, scaled attention, positional encoding and an inspectable RNN, with a document-retrieval capstone.
+- **Module 17: Generative Modelling:** ten lessons, three CPU-runnable notebooks, tested autoregressive, VAE, GAN, flow, diffusion and sample-evaluation utilities, a synthetic case study, assessment and reproducible capstone.

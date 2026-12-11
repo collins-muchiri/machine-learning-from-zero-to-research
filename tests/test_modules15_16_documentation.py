@@ -41,13 +41,13 @@ def test_published_curriculum_counts_and_status_are_current() -> None:
     homepage = (DOCS / "index.md").read_text(encoding="utf-8")
     development = (DOCS / "curriculum" / "development-status.md").read_text(encoding="utf-8")
     for expected in (
-        "<strong>17</strong><span>published modules",
-        "<strong>185</strong><span>sequenced lessons",
-        "<strong>50</strong><span>executable notebooks",
+        "<strong>18</strong><span>published modules",
+        "<strong>195</strong><span>sequenced lessons",
+        "<strong>53</strong><span>executable notebooks",
     ):
         assert expected in homepage
-    assert "Modules 00–16 have published teaching packages" in homepage
-    assert "185 sequenced lessons and 50 executable course notebooks" in development
+    assert "Modules 00–17 have published teaching packages" in homepage
+    assert "195 sequenced lessons and 53 executable course notebooks" in development
     assert "| 15 | Computer Vision | Teaching package published |" in development
     assert "| 16 | Sequence Models and Natural Language Processing | Teaching package published |" in development
     for module in (15, 16):
